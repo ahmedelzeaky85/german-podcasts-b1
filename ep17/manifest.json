@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep17",
+ "order": 17,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Der Anruf",
+ "titleAr": "المكالمة",
+ "durationSeconds": 935.61,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22261729,
+   "sha256": "ab6c886f20cf4b5f05caa26a7862e09493c512810a76300a1239ea23a5697499"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15475650,
+   "sha256": "3c363310278b665bcc35536ff8f8cbb6db0910f8a471932e693625f5d3ec2984"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12482945,
+   "sha256": "02f3988a1d5ce0ac2ebd0534efa6c33b13da0b4f36e5e87a54816beb723d7486"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 227,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep17/lines/",
+  "ext": "mp3",
+  "count": 227,
+  "ver": "3ee90fa8",
+  "prefix": "de-b1-ep17"
+ },
+ "arVtt": "ep17.ar.vtt",
+ "arVttBytes": 19360,
+ "arVttSha256": "46ac35dc062e5bf9db7241747f58f6b8bff2c753127b5e74b729f025f3bd0225",
+ "arabicLatinLines": []
+}
