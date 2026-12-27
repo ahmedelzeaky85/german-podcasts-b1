@@ -1,0 +1,1858 @@
+{
+ "id": "de-b1-ep19",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 19,
+ "titleEn": "Die Überraschung",
+ "titleAr": "المفاجأة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 970.04,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.44
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau B1, Folge neunzehn.",
+   "ar": "هذا المستوى المتوسط الأول، الحلقة التاسعة عشرة.",
+   "start": 7.79,
+   "end": 11.79
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna ist wieder zu Hause. Drei Tage waren es. Es waren lange drei Tage.",
+   "ar": "عادت آنا إلى بيتها. كانت ثلاثة أيام. وكانت ثلاثة أيام طويلة.",
+   "start": 12.14,
+   "end": 18.82
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Frau Weber öffnet die Tür. Und ihr Sohn steht dahinter mit einem Papier in der Hand.",
+   "ar": "تفتح السيدة فيبر الباب. وابنها يقف خلفها بورقة في يده.",
+   "start": 19.17,
+   "end": 26.45
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die Überraschung».",
+   "ar": "القصة عنوانها «المفاجأة».",
+   "start": 26.8,
+   "end": 29.92
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Es ist keine große Sache. Es ist eine kleine Sache, die alles ändert.",
+   "ar": "إنه ليس شيئاً كبيراً. إنه شيء صغير يغيّر كل شيء.",
+   "start": 30.27,
+   "end": 36.19
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 36.54,
+   "end": 41.9
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 42.25,
+   "end": 47.89
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 48.24,
+   "end": 54.08
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 55.08,
+   "end": 57.44
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Bist du wieder da?",
+   "ar": "هل عدتِ؟",
+   "start": 57.79,
+   "end": 59.19
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Seit einer Stunde. Ich sitze in meiner Küche.",
+   "ar": "منذ ساعة. أجلس في مطبخي.",
+   "start": 59.54,
+   "end": 63.7
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Und wie war es?",
+   "ar": "وكيف كان؟",
+   "start": 64.05,
+   "end": 65.65
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Zu kurz. Und zu lang. Beides gleichzeitig.",
+   "ar": "قصير جداً. وطويل جداً. الاثنان في الوقت نفسه.",
+   "start": 66.0,
+   "end": 70.08
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Und deine Mutter?",
+   "ar": "وأمك؟",
+   "start": 70.43,
+   "end": 72.23
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Sie ist zu Hause. Sie isst wieder. Sie wird wieder stark.",
+   "ar": "إنها في البيت. تأكل مرة أخرى. ستصبح قوية مرة أخرى.",
+   "start": 72.58,
+   "end": 77.02
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Das freut mich.",
+   "ar": "يسعدني ذلك.",
+   "start": 77.37,
+   "end": 78.81
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Wegen des Fluges habe ich zwei Nächte nicht geschlafen.",
+   "ar": "بسبب الرحلة لم أنم ليلتين.",
+   "start": 79.16,
+   "end": 83.36
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Trotz der Müdigkeit bist du noch wach?",
+   "ar": "رغم التعب ما زلتِ مستيقظة؟",
+   "start": 83.71,
+   "end": 86.39
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Während mein Sohn schläft, sitze ich hier und rede mit dir.",
+   "ar": "بينما ينام ابني، أجلس هنا وأتحدث معك.",
+   "start": 86.74,
+   "end": 90.9
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Und was macht er?",
+   "ar": "وماذا يفعل؟",
+   "start": 91.25,
+   "end": 93.09
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Er schläft. Endlich. Er hat zwei Stunden geredet.",
+   "ar": "ينام. أخيراً. تحدث ساعتين.",
+   "start": 93.44,
+   "end": 98.76
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Worüber?",
+   "ar": "عن ماذا؟",
+   "start": 99.11,
+   "end": 100.23
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Über alles. Über die Schule, über Frau Weber, über seinen Freund.",
+   "ar": "عن كل شيء. عن المدرسة، وعن السيدة فيبر، وعن صديقه.",
+   "start": 100.58,
+   "end": 106.54
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Und über deine Reise?",
+   "ar": "وعن رحلتك؟",
+   "start": 106.89,
+   "end": 108.77
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Er hat viele Fragen gestellt. Wie das Krankenhaus aussieht. Was Oma gesagt hat.",
+   "ar": "طرح أسئلة كثيرة. كيف يبدو المستشفى. وماذا قالت الجدة.",
+   "start": 109.12,
+   "end": 115.56
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Und du hast geantwortet?",
+   "ar": "وأنت أجبتِ؟",
+   "start": 115.91,
+   "end": 118.31
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Ich habe alles erzählt. Sogar von den vier Betten und dem Foto.",
+   "ar": "أخبرته بكل شيء. حتى عن الأسرّة الأربعة والصورة.",
+   "start": 118.66,
+   "end": 124.02
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 124.37,
+   "end": 125.49
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Dann hat er gesagt: «Ich will Oma hören.»",
+   "ar": "ثم قال: «أريد أن أسمع الجدة.»",
+   "start": 125.84,
+   "end": 129.32
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Er will mit ihr telefonieren?",
+   "ar": "يريد أن يتحدث معها هاتفياً؟",
+   "start": 129.67,
+   "end": 131.91
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Ja. Er hat es dreimal gesagt.",
+   "ar": "نعم. قالها ثلاث مرات.",
+   "start": 132.26,
+   "end": 135.18
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 135.53,
+   "end": 136.53
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Morgen um fünf. Wegen der Zeitverschiebung ist es dann bei ihr sechs.",
+   "ar": "غداً في الخامسة. بسبب فارق التوقيت يكون عندها السادسة حينها.",
+   "start": 136.88,
+   "end": 142.2
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Trotz der Zeitverschiebung habt ihr einen Termin gefunden.",
+   "ar": "رغم فارق التوقيت وجدتما موعداً.",
+   "start": 142.55,
+   "end": 146.59
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Während ich weg war, hat er etwas gebastelt. Er will es mir morgen zeigen.",
+   "ar": "بينما كنت بعيدة، صنع شيئاً بيديه. يريد أن يرينيه غداً.",
+   "start": 146.94,
+   "end": 151.7
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Was?",
+   "ar": "ماذا؟",
+   "start": 152.05,
+   "end": 153.13
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Er sagt es nicht. Er sagt nur: «Es ist eine Überraschung.»",
+   "ar": "لا يقول. يقول فقط: «إنها مفاجأة.»",
+   "start": 153.48,
+   "end": 158.08
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Dann warte bis morgen.",
+   "ar": "إذاً انتظري إلى الغد.",
+   "start": 158.43,
+   "end": 160.51
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Ich hasse Überraschungen.",
+   "ar": "أكره المفاجآت.",
+   "start": 160.86,
+   "end": 163.02
+  },
+  {
+   "n": 41,
+   "speaker": "Jonas",
+   "en": "Nein, du nicht.",
+   "ar": "لا، أنت لا تكرهينها.",
+   "start": 163.37,
+   "end": 165.21
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Woher weißt du das?",
+   "ar": "كيف تعرف ذلك؟",
+   "start": 165.56,
+   "end": 167.2
+  },
+  {
+   "n": 43,
+   "speaker": "Jonas",
+   "en": "Weil du jetzt lächelst. Ich höre es.",
+   "ar": "لأنك تبتسمين الآن. أسمعه.",
+   "start": 167.55,
+   "end": 170.99
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Ich lächele nicht.",
+   "ar": "أنا لا أبتسم.",
+   "start": 171.34,
+   "end": 172.9
+  },
+  {
+   "n": 45,
+   "speaker": "Jonas",
+   "en": "Doch. Gute Nacht, Anna.",
+   "ar": "بلى. تصبحين على خير يا آنا.",
+   "start": 173.25,
+   "end": 175.49
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Gute Nacht.",
+   "ar": "تصبح على خير.",
+   "start": 176.49,
+   "end": 177.89
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 178.24,
+   "end": 182.72
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Zu kurz und zu lang. Beides gleichzeitig.",
+   "ar": "قصير جداً وطويل جداً. الاثنان معاً.",
+   "start": 183.07,
+   "end": 187.07
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Wegen des Fluges habe ich zwei Nächte nicht geschlafen.",
+   "ar": "بسبب الرحلة لم أنم ليلتين.",
+   "start": 187.42,
+   "end": 191.78
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Trotz der Müdigkeit bist du noch wach.",
+   "ar": "رغم التعب ما زلتِ مستيقظة.",
+   "start": 192.13,
+   "end": 195.09
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Während mein Sohn schläft, sitze ich hier.",
+   "ar": "بينما ينام ابني، أجلس هنا.",
+   "start": 195.44,
+   "end": 198.76
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Es ist eine Überraschung.",
+   "ar": "إنها مفاجأة.",
+   "start": 199.11,
+   "end": 201.15
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "«Wegen» zeigt den Grund: wegen des Fluges.",
+   "ar": "«wegen» تُظهر السبب: بسبب الرحلة.",
+   "start": 201.5,
+   "end": 205.86
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "«Trotz» zeigt den Gegensatz: trotz der Müdigkeit.",
+   "ar": "«trotz» تُظهر التناقض: رغم التعب.",
+   "start": 206.21,
+   "end": 210.65
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "«Während» zeigt die gleiche Zeit: während er schläft.",
+   "ar": "«während» تُظهر نفس الوقت: بينما هو نائم.",
+   "start": 211.0,
+   "end": 215.76
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Ich hasse Überraschungen.",
+   "ar": "أكره المفاجآت.",
+   "start": 216.76,
+   "end": 219.08
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Und? Was war es?",
+   "ar": "وماذا؟ ماذا كان؟",
+   "start": 219.43,
+   "end": 221.23
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Ein Kalender.",
+   "ar": "تقويم.",
+   "start": 221.58,
+   "end": 223.06
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Ein Kalender?",
+   "ar": "تقويم؟",
+   "start": 223.41,
+   "end": 224.93
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Er hat ein großes Papier genommen und zwölf Kästchen gemalt.",
+   "ar": "أخذ ورقة كبيرة ورسم اثني عشر مربعاً.",
+   "start": 225.28,
+   "end": 230.52
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Zwölf?",
+   "ar": "اثني عشر؟",
+   "start": 230.87,
+   "end": 231.99
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Zwölf Wochen. In jedes Kästchen hat er eine kleine Zeichnung gemacht.",
+   "ar": "اثني عشر أسبوعاً. في كل مربع رسم رسمة صغيرة.",
+   "start": 232.34,
+   "end": 238.1
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Was für Zeichnungen?",
+   "ar": "أي نوع من الرسوم؟",
+   "start": 238.45,
+   "end": 240.53
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Ein Telefon. Eine Blume. Ein Haus. Und ein Flugzeug.",
+   "ar": "هاتف. زهرة. بيت. وطائرة.",
+   "start": 240.88,
+   "end": 247.44
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Und was bedeutet das?",
+   "ar": "وماذا يعني ذلك؟",
+   "start": 247.79,
+   "end": 249.99
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Jede Woche ein Kästchen. Dann rufen wir Oma an.»",
+   "ar": "قال: «كل أسبوع مربع. ثم نتصل بالجدة.»",
+   "start": 250.34,
+   "end": 255.98
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Er hat meinen Kalender gebaut.",
+   "ar": "لقد بنى تقويمي.",
+   "start": 256.33,
+   "end": 259.01
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Deinen?",
+   "ar": "تقويمك؟",
+   "start": 259.36,
+   "end": 260.52
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Nicht deinen. Deinen Plan. Jede Woche anrufen.",
+   "ar": "لا تقويمك. خطتك. أن تتصل كل أسبوع.",
+   "start": 260.87,
+   "end": 265.83
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Er hat zugehört. Er hört immer zu.",
+   "ar": "لقد استمع. يستمع دائماً.",
+   "start": 266.18,
+   "end": 269.82
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Trotz seines Alters versteht er mehr, als du denkst.",
+   "ar": "رغم عمره يفهم أكثر مما تظنين.",
+   "start": 270.17,
+   "end": 273.85
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Wegen dieses Kalenders habe ich geweint.",
+   "ar": "بسبب هذا التقويم بكيت.",
+   "start": 274.2,
+   "end": 277.2
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Natürlich hast du geweint.",
+   "ar": "طبعاً بكيت.",
+   "start": 277.55,
+   "end": 279.75
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Mama, du musst nicht weinen. Es ist ein Plan.»",
+   "ar": "قال: «ماما، لا يجب أن تبكي. إنها خطة.»",
+   "start": 280.1,
+   "end": 285.06
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Kinder sind klüger als Erwachsene.",
+   "ar": "الأطفال أذكى من الكبار.",
+   "start": 285.41,
+   "end": 288.65
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Während ich über alles nachgedacht habe, hat er einfach einen Plan gemacht.",
+   "ar": "بينما كنت أفكر في كل شيء، صنع هو خطة ببساطة.",
+   "start": 289.0,
+   "end": 294.6
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Und wo hängt der Kalender?",
+   "ar": "وأين التقويم معلق؟",
+   "start": 294.95,
+   "end": 297.27
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "An der Küchentür. Mit Klebeband.",
+   "ar": "على باب المطبخ. بشريط لاصق.",
+   "start": 297.62,
+   "end": 300.7
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Der wichtigste Kalender im Haus.",
+   "ar": "أهم تقويم في البيت.",
+   "start": 301.05,
+   "end": 303.77
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Wegen des Klebebands fällt er jeden Tag herunter.",
+   "ar": "بسبب الشريط اللاصق يسقط كل يوم.",
+   "start": 304.12,
+   "end": 308.24
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "Dann kauf richtiges Klebeband.",
+   "ar": "إذاً اشتري شريطاً لاصقاً حقيقياً.",
+   "start": 308.59,
+   "end": 311.35
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Morgen. Heute nicht mehr.",
+   "ar": "غداً. ليس اليوم.",
+   "start": 311.7,
+   "end": 314.22
+  },
+  {
+   "n": 83,
+   "speaker": "Jonas",
+   "en": "Und was steht in der ersten Woche?",
+   "ar": "وماذا في الأسبوع الأول؟",
+   "start": 314.57,
+   "end": 317.25
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Ein Telefon. Mit einem kleinen Herz daneben.",
+   "ar": "هاتف. مع قلب صغير بجانبه.",
+   "start": 317.6,
+   "end": 321.68
+  },
+  {
+   "n": 85,
+   "speaker": "Jonas",
+   "en": "Dann ruft morgen um fünf das Telefon.",
+   "ar": "إذاً سيرن الهاتف غداً في الخامسة.",
+   "start": 322.03,
+   "end": 325.31
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Um fünf. Ich bin jetzt schon nervös.",
+   "ar": "في الخامسة. أنا متوترة الآن بالفعل.",
+   "start": 325.66,
+   "end": 329.26
+  },
+  {
+   "n": 87,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 329.61,
+   "end": 330.65
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Weil meine Mutter und mein Sohn sich zum ersten Mal hören.",
+   "ar": "لأن أمي وابني سيسمعان بعضهما لأول مرة.",
+   "start": 331.0,
+   "end": 335.36
+  },
+  {
+   "n": 89,
+   "speaker": "Jonas",
+   "en": "Das ist ein großer Moment.",
+   "ar": "هذه لحظة كبيرة.",
+   "start": 335.71,
+   "end": 338.11
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Ich weiß nicht, was ich sagen soll.",
+   "ar": "لا أعرف ماذا أقول.",
+   "start": 338.46,
+   "end": 340.78
+  },
+  {
+   "n": 91,
+   "speaker": "Jonas",
+   "en": "Du musst nichts sagen. Du musst nur den Anruf starten.",
+   "ar": "لا يجب أن تقولي شيئاً. يجب فقط أن تبدئي المكالمة.",
+   "start": 341.78,
+   "end": 345.42
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 345.77,
+   "end": 349.97
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Er hat einen Kalender gebastelt.",
+   "ar": "لقد صنع تقويماً.",
+   "start": 350.32,
+   "end": 353.08
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Jede Woche ein Kästchen. Dann rufen wir Oma an.",
+   "ar": "كل أسبوع مربع. ثم نتصل بالجدة.",
+   "start": 353.43,
+   "end": 357.83
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Er hat zugehört. Er hört immer zu.",
+   "ar": "لقد استمع. يستمع دائماً.",
+   "start": 358.18,
+   "end": 361.34
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Es ist ein Plan.",
+   "ar": "إنها خطة.",
+   "start": 361.69,
+   "end": 363.21
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Der Kalender hängt an der Küchentür.",
+   "ar": "التقويم معلق على باب المطبخ.",
+   "start": 363.56,
+   "end": 366.68
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "«Basteln» heißt: etwas Kleines mit den Händen machen.",
+   "ar": "«basteln» تعني: يصنع شيئاً صغيراً بيديه.",
+   "start": 367.03,
+   "end": 371.39
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "«Das Kästchen» ist ein kleines Quadrat.",
+   "ar": "«das Kästchen» مربع صغير.",
+   "start": 371.74,
+   "end": 375.38
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "«Das Klebeband» klebt Papier an der Tür.",
+   "ar": "«das Klebeband» يلصق الورق على الباب.",
+   "start": 375.73,
+   "end": 379.69
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Du musst nur den Anruf starten.",
+   "ar": "يجب فقط أن تبدئي المكالمة.",
+   "start": 380.69,
+   "end": 383.17
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Und? Wie war der Anruf?",
+   "ar": "وماذا؟ كيف كانت المكالمة؟",
+   "start": 383.52,
+   "end": 385.68
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Es war still. Die ersten zehn Sekunden.",
+   "ar": "كانت صامتة. الثواني العشر الأولى.",
+   "start": 386.03,
+   "end": 389.79
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Still?",
+   "ar": "صامتة؟",
+   "start": 390.14,
+   "end": 391.42
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Mein Sohn hat nichts gesagt. Er hat nur das Handy angeschaut.",
+   "ar": "لم يقل ابني شيئاً. نظر إلى الهاتف فقط.",
+   "start": 391.77,
+   "end": 396.49
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Und deine Mutter?",
+   "ar": "وأمك؟",
+   "start": 396.84,
+   "end": 398.4
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt: «Bist du das?» Und dann hat sie gelacht.",
+   "ar": "قالت: «هل هذا أنت؟» ثم ضحكت.",
+   "start": 398.75,
+   "end": 403.15
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 403.5,
+   "end": 404.62
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Dann hat er gesagt: «Oma, ich habe einen Kalender gemacht.»",
+   "ar": "ثم قال: «جدتي، لقد صنعت تقويماً.»",
+   "start": 404.97,
+   "end": 409.77
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Er hat mit dem Kalender angefangen.",
+   "ar": "لقد بدأ بالتقويم.",
+   "start": 410.12,
+   "end": 412.92
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Er hat ihr alles erklärt. Zwölf Wochen. Jede Woche ein Anruf.",
+   "ar": "شرح لها كل شيء. اثنا عشر أسبوعاً. مكالمة كل أسبوع.",
+   "start": 413.27,
+   "end": 418.43
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Und sie?",
+   "ar": "وهي؟",
+   "start": 418.78,
+   "end": 419.9
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt: «Dann muss ich ja gesund werden.»",
+   "ar": "قالت: «إذاً يجب أن أصبح بصحة جيدة.»",
+   "start": 420.25,
+   "end": 423.85
+  },
+  {
+   "n": 114,
+   "speaker": "Jonas",
+   "en": "Das ist ein guter Grund.",
+   "ar": "هذا سبب جيد.",
+   "start": 424.2,
+   "end": 426.4
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Dann haben sie über die Schule geredet. Zwanzig Minuten.",
+   "ar": "ثم تحدثا عن المدرسة. عشرين دقيقة.",
+   "start": 426.75,
+   "end": 431.19
+  },
+  {
+   "n": 116,
+   "speaker": "Jonas",
+   "en": "Zwanzig Minuten? Mit einer Siebenjährigen und einer kranken Frau?",
+   "ar": "عشرون دقيقة؟ مع طفل في السابعة وامرأة مريضة؟",
+   "start": 431.54,
+   "end": 436.58
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Sie haben über Hunde geredet. Meine Mutter hatte früher einen Hund.",
+   "ar": "تحدثا عن الكلاب. كان لدى أمي كلب قديماً.",
+   "start": 436.93,
+   "end": 441.41
+  },
+  {
+   "n": 118,
+   "speaker": "Jonas",
+   "en": "Und dein Sohn?",
+   "ar": "وابنك؟",
+   "start": 441.76,
+   "end": 443.36
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Er will jetzt auch einen Hund. Wegen dieses Gesprächs.",
+   "ar": "يريد كلباً الآن أيضاً. بسبب هذه المحادثة.",
+   "start": 443.71,
+   "end": 447.79
+  },
+  {
+   "n": 120,
+   "speaker": "Jonas",
+   "en": "Natürlich.",
+   "ar": "طبعاً.",
+   "start": 448.14,
+   "end": 449.42
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Trotz aller Probleme war es der beste Anruf meines Lebens.",
+   "ar": "رغم كل المشاكل كانت أفضل مكالمة في حياتي.",
+   "start": 449.77,
+   "end": 454.17
+  },
+  {
+   "n": 122,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 454.52,
+   "end": 455.68
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Weil ich nichts machen musste. Ich habe nur zugehört.",
+   "ar": "لأنني لم أكن مضطرة لفعل شيء. استمعت فقط.",
+   "start": 456.03,
+   "end": 460.23
+  },
+  {
+   "n": 124,
+   "speaker": "Jonas",
+   "en": "Das ist neu für dich.",
+   "ar": "هذا جديد عليك.",
+   "start": 460.58,
+   "end": 462.18
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Sehr neu. Ich glaube, ich lerne es langsam.",
+   "ar": "جديد جداً. أظن أنني أتعلمه ببطء.",
+   "start": 462.53,
+   "end": 466.57
+  },
+  {
+   "n": 126,
+   "speaker": "Jonas",
+   "en": "Und was macht ihr nächste Woche?",
+   "ar": "وماذا ستفعلون الأسبوع القادم؟",
+   "start": 466.92,
+   "end": 469.16
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Dasselbe. Um fünf. Und dann machen wir ein Kreuz in das Kästchen.",
+   "ar": "الشيء نفسه. في الخامسة. ثم نضع علامة في المربع.",
+   "start": 469.51,
+   "end": 474.55
+  },
+  {
+   "n": 128,
+   "speaker": "Jonas",
+   "en": "Ein Kreuz?",
+   "ar": "علامة؟",
+   "start": 474.9,
+   "end": 476.22
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Ein Kreuz bedeutet: geschafft. Er hat es so entschieden.",
+   "ar": "العلامة تعني: تم. هو قرر ذلك.",
+   "start": 476.57,
+   "end": 480.85
+  },
+  {
+   "n": 130,
+   "speaker": "Jonas",
+   "en": "Dann hat er das System verstanden.",
+   "ar": "إذاً فقد فهم النظام.",
+   "start": 481.2,
+   "end": 483.88
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Besser als ich.",
+   "ar": "أفضل مني.",
+   "start": 484.23,
+   "end": 485.83
+  },
+  {
+   "n": 132,
+   "speaker": "Jonas",
+   "en": "Anna?",
+   "ar": "آنا؟",
+   "start": 486.18,
+   "end": 487.06
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Ja?",
+   "ar": "نعم؟",
+   "start": 487.41,
+   "end": 488.33
+  },
+  {
+   "n": 134,
+   "speaker": "Jonas",
+   "en": "Du bist eine gute Mutter.",
+   "ar": "أنت أم جيدة.",
+   "start": 488.68,
+   "end": 491.08
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Heute glaube ich es.",
+   "ar": "اليوم أصدق ذلك.",
+   "start": 492.08,
+   "end": 494.08
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 494.43,
+   "end": 499.03
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Bist du das?",
+   "ar": "هل هذا أنت؟",
+   "start": 499.38,
+   "end": 500.74
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Oma, ich habe einen Kalender gemacht.",
+   "ar": "جدتي، لقد صنعت تقويماً.",
+   "start": 501.09,
+   "end": 504.53
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Dann muss ich ja gesund werden.",
+   "ar": "إذاً يجب أن أصبح بصحة جيدة.",
+   "start": 504.88,
+   "end": 507.12
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Ich habe nur zugehört.",
+   "ar": "استمعت فقط.",
+   "start": 507.47,
+   "end": 509.71
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Ein Kreuz bedeutet: geschafft.",
+   "ar": "العلامة تعني: تم.",
+   "start": 510.06,
+   "end": 513.02
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "«Gesund werden» heißt: wieder stark sein.",
+   "ar": "«gesund werden» تعني: يصبح قوياً مرة أخرى.",
+   "start": 513.37,
+   "end": 516.97
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "«Das Kreuz» macht man mit einem Stift.",
+   "ar": "«das Kreuz» يُرسم بقلم.",
+   "start": 517.32,
+   "end": 520.48
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "«Entscheiden» heißt: sagen, wie es sein soll.",
+   "ar": "«entscheiden» تعني: يقول كيف يجب أن يكون.",
+   "start": 520.83,
+   "end": 524.51
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Du bist eine gute Mutter.",
+   "ar": "أنت أم جيدة.",
+   "start": 525.51,
+   "end": 527.71
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 528.06,
+   "end": 533.78
+  },
+  {
+   "n": 147,
+   "speaker": "Jonas",
+   "en": "Was hat der Sohn gebastelt?",
+   "ar": "ماذا صنع الابن؟",
+   "start": 534.13,
+   "end": 536.69
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Einen Kalender mit zwölf Kästchen.",
+   "ar": "تقويماً فيه اثنا عشر مربعاً.",
+   "start": 537.04,
+   "end": 540.24
+  },
+  {
+   "n": 149,
+   "speaker": "Jonas",
+   "en": "Wann war der Anruf?",
+   "ar": "متى كانت المكالمة؟",
+   "start": 540.59,
+   "end": 542.47
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Um fünf Uhr nachmittags.",
+   "ar": "في الخامسة بعد الظهر.",
+   "start": 542.82,
+   "end": 545.1
+  },
+  {
+   "n": 151,
+   "speaker": "Jonas",
+   "en": "Wie lange haben sie geredet?",
+   "ar": "كم تحدثا؟",
+   "start": 545.45,
+   "end": 548.05
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Zwanzig Minuten.",
+   "ar": "عشرين دقيقة.",
+   "start": 549.05,
+   "end": 551.17
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 551.52,
+   "end": 554.4
+  },
+  {
+   "n": 154,
+   "speaker": "Jonas",
+   "en": "Was hat der Sohn gebastelt?",
+   "ar": "ماذا صنع الابن؟",
+   "start": 554.75,
+   "end": 557.27
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Einen Kalender mit zwölf Kästchen.",
+   "ar": "تقويماً فيه اثنا عشر مربعاً.",
+   "start": 557.62,
+   "end": 560.62
+  },
+  {
+   "n": 156,
+   "speaker": "Jonas",
+   "en": "Wann war der Anruf?",
+   "ar": "متى كانت المكالمة؟",
+   "start": 560.97,
+   "end": 563.01
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Um fünf Uhr nachmittags.",
+   "ar": "في الخامسة بعد الظهر.",
+   "start": 563.36,
+   "end": 565.72
+  },
+  {
+   "n": 158,
+   "speaker": "Jonas",
+   "en": "Wie lange haben sie geredet?",
+   "ar": "كم تحدثا؟",
+   "start": 566.07,
+   "end": 568.43
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Zwanzig Minuten.",
+   "ar": "عشرين دقيقة.",
+   "start": 569.43,
+   "end": 571.39
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 571.74,
+   "end": 577.42
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Was hängt an der Küchentür? Ihre Runde.",
+   "ar": "ماذا معلق على باب المطبخ؟ دوركم.",
+   "start": 577.77,
+   "end": 581.33
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Ein Kalender mit zwölf Kästchen.",
+   "ar": "تقويم فيه اثنا عشر مربعاً.",
+   "start": 587.01,
+   "end": 589.97
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Wie viele Wochen hat der Kalender? Ihre Runde.",
+   "ar": "كم أسبوعاً في التقويم؟ دوركم.",
+   "start": 590.32,
+   "end": 594.24
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Zwölf.",
+   "ar": "اثنا عشر.",
+   "start": 599.92,
+   "end": 601.04
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Worüber haben Oma und Enkel geredet? Ihre Runde.",
+   "ar": "عن ماذا تحدثت الجدة وحفيدها؟ دوركم.",
+   "start": 601.39,
+   "end": 605.91
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Über Hunde und über die Schule.",
+   "ar": "عن الكلاب وعن المدرسة.",
+   "start": 611.59,
+   "end": 614.71
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Was bedeutet ein Kreuz? Ihre Runde.",
+   "ar": "ماذا تعني العلامة؟ دوركم.",
+   "start": 615.06,
+   "end": 618.22
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Geschafft.",
+   "ar": "تم.",
+   "start": 619.22,
+   "end": 620.42
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: «wegen», «trotz» und «während» mit dem Genitiv.",
+   "ar": "نقطة أخيرة: «wegen» و«trotz» و«während» مع حالة الجر.",
+   "start": 620.77,
+   "end": 626.57
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Wegen des Fluges habe ich nicht geschlafen.",
+   "ar": "بسبب الرحلة لم أنم.",
+   "start": 626.92,
+   "end": 630.2
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Trotz der Müdigkeit bist du noch wach.",
+   "ar": "رغم التعب ما زلتِ مستيقظة.",
+   "start": 630.55,
+   "end": 633.59
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Während des Anrufs hat niemand gesprochen.",
+   "ar": "خلال المكالمة لم يتحدث أحد.",
+   "start": 633.94,
+   "end": 637.22
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Nach diesen Wörtern steht der Genitiv: des Fluges, der Müdigkeit.",
+   "ar": "بعد هذه الكلمات تأتي حالة الجر: الرحلة، التعب.",
+   "start": 637.57,
+   "end": 643.85
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Bei Männern und Neutren: wegen des. Bei Frauen: wegen der.",
+   "ar": "مع المذكر والمحايد: «wegen des». ومع المؤنث: «wegen der».",
+   "start": 644.2,
+   "end": 650.28
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Achtung: In der gesprochenen Sprache hört man oft «wegen dem». Das ist nicht Standard.",
+   "ar": "انتبهوا: في اللغة المحكية تُسمع غالباً «wegen dem». وهذا ليس فصيحاً.",
+   "start": 651.28,
+   "end": 658.16
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 658.51,
+   "end": 663.43
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Ich bin wieder zu Hause.",
+   "ar": "عدت إلى بيتي.",
+   "start": 663.78,
+   "end": 665.66
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Wegen des Fluges habe ich nicht geschlafen.",
+   "ar": "بسبب الرحلة لم أنم.",
+   "start": 666.01,
+   "end": 669.25
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Trotz der Müdigkeit bin ich noch wach.",
+   "ar": "رغم التعب ما زلت مستيقظة.",
+   "start": 669.6,
+   "end": 672.84
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Er hat einen Kalender gebastelt.",
+   "ar": "لقد صنع تقويماً.",
+   "start": 673.19,
+   "end": 675.75
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Jede Woche ein Kästchen.",
+   "ar": "كل أسبوع مربع.",
+   "start": 676.1,
+   "end": 678.66
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Ich habe nur zugehört.",
+   "ar": "استمعت فقط.",
+   "start": 679.01,
+   "end": 681.13
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Ein Kreuz bedeutet: geschafft.",
+   "ar": "العلامة تعني: تم.",
+   "start": 681.48,
+   "end": 684.2
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Du bist eine gute Mutter.",
+   "ar": "أنت أم جيدة.",
+   "start": 685.2,
+   "end": 687.36
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über einen kleinen Plan.",
+   "ar": "التمرين الأخير: ست جمل عن خطة صغيرة.",
+   "start": 687.71,
+   "end": 692.39
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Wenn ich etwas Wichtiges nicht vergessen will, mache ich einen Plan.",
+   "ar": "إذا لم أرد أن أنسى شيئاً مهماً، أصنع خطة.",
+   "start": 692.74,
+   "end": 697.02
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Ich schreibe auf, was ich jede Woche machen will.",
+   "ar": "أكتب ما أريد أن أفعله كل أسبوع.",
+   "start": 697.37,
+   "end": 701.01
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Wegen der Arbeit vergesse ich sonst alles andere.",
+   "ar": "بسبب العمل أنسى كل شيء آخر.",
+   "start": 701.36,
+   "end": 704.92
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Trotz meines vollen Tages nehme ich mir zehn Minuten dafür.",
+   "ar": "رغم يومي الممتلئ آخذ عشر دقائق لذلك.",
+   "start": 705.27,
+   "end": 709.55
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Während ich den Plan mache, denke ich an die Menschen, die mir wichtig sind.",
+   "ar": "بينما أصنع الخطة، أفكر في الناس المهمين لي.",
+   "start": 709.9,
+   "end": 715.3
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Am Ende ist der Plan klein. Aber er funktioniert.",
+   "ar": "في النهاية تكون الخطة صغيرة. لكنها تعمل.",
+   "start": 716.3,
+   "end": 720.94
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وستكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 721.29,
+   "end": 727.05
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich bin wieder zu Hause.",
+   "ar": "الجملة الأولى: عدت إلى بيتي.",
+   "start": 727.4,
+   "end": 730.84
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bin wieder zu Hause. Ihre Runde.",
+   "ar": "ومرة أخرى: عدت إلى بيتي. دوركم.",
+   "start": 731.19,
+   "end": 736.15
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Er hat einen Kalender gebastelt.",
+   "ar": "الجملة الثانية: لقد صنع تقويماً.",
+   "start": 741.83,
+   "end": 746.31
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Noch einmal: Er hat einen Kalender gebastelt. Ihre Runde.",
+   "ar": "ومرة أخرى: لقد صنع تقويماً. دوركم.",
+   "start": 746.66,
+   "end": 752.54
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Nummer drei. Jede Woche ein Kästchen.",
+   "ar": "الجملة الثالثة: كل أسبوع مربع.",
+   "start": 758.22,
+   "end": 762.62
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Noch einmal: Jede Woche ein Kästchen. Ihre Runde.",
+   "ar": "ومرة أخرى: كل أسبوع مربع. دوركم.",
+   "start": 762.97,
+   "end": 768.25
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Nummer vier. Jede Woche ein Anruf.",
+   "ar": "الجملة الرابعة: مكالمة كل أسبوع.",
+   "start": 773.93,
+   "end": 777.85
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Noch einmal: Jede Woche ein Anruf. Ihre Runde.",
+   "ar": "ومرة أخرى: مكالمة كل أسبوع. دوركم.",
+   "start": 778.2,
+   "end": 783.52
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Wegen des Fluges habe ich nicht geschlafen.",
+   "ar": "الجملة الخامسة: بسبب الرحلة لم أنم.",
+   "start": 789.2,
+   "end": 793.76
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wegen des Fluges habe ich nicht geschlafen. Ihre Runde.",
+   "ar": "ومرة أخرى: بسبب الرحلة لم أنم. دوركم.",
+   "start": 794.11,
+   "end": 800.95
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Trotz der Müdigkeit bin ich wach.",
+   "ar": "الجملة السادسة: رغم التعب ما زلت مستيقظة.",
+   "start": 806.63,
+   "end": 811.27
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Noch einmal: Trotz der Müdigkeit bin ich wach. Ihre Runde.",
+   "ar": "ومرة أخرى: رغم التعب ما زلت مستيقظة. دوركم.",
+   "start": 811.62,
+   "end": 817.38
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Während des Anrufs war es still.",
+   "ar": "الجملة السابعة: خلال المكالمة كان كل شيء صامتاً.",
+   "start": 823.06,
+   "end": 827.38
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Noch einmal: Während des Anrufs war es still. Ihre Runde.",
+   "ar": "ومرة أخرى: خلال المكالمة كان كل شيء صامتاً. دوركم.",
+   "start": 827.73,
+   "end": 833.17
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Nummer acht. Ich habe nur zugehört.",
+   "ar": "الجملة الثامنة: استمعت فقط.",
+   "start": 838.85,
+   "end": 842.21
+  },
+  {
+   "n": 208,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe nur zugehört. Ihre Runde.",
+   "ar": "ومرة أخرى: استمعت فقط. دوركم.",
+   "start": 842.56,
+   "end": 847.36
+  },
+  {
+   "n": 209,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ein Kreuz bedeutet: geschafft.",
+   "ar": "الجملة التاسعة: العلامة تعني: تم.",
+   "start": 853.04,
+   "end": 857.36
+  },
+  {
+   "n": 210,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ein Kreuz bedeutet: geschafft. Ihre Runde.",
+   "ar": "ومرة أخرى: العلامة تعني: تم. دوركم.",
+   "start": 857.71,
+   "end": 862.95
+  },
+  {
+   "n": 211,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Du bist eine gute Mutter.",
+   "ar": "الجملة العاشرة: أنت أم جيدة.",
+   "start": 868.63,
+   "end": 872.07
+  },
+  {
+   "n": 212,
+   "speaker": "Anna",
+   "en": "Noch einmal: Du bist eine gute Mutter. Ihre Runde.",
+   "ar": "ومرة أخرى: أنت أم جيدة. دوركم.",
+   "start": 873.07,
+   "end": 878.79
+  },
+  {
+   "n": 213,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 884.47,
+   "end": 887.27
+  },
+  {
+   "n": 214,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über einen Plan, den ihr gemacht habt.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن خطة صنعتموها.",
+   "start": 887.62,
+   "end": 893.66
+  },
+  {
+   "n": 215,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt je einen Satz mit «wegen», «trotz» und «während».",
+   "ar": "المهمة الثانية: اكتبوا جملة بـ«wegen» وجملة بـ«trotz» وجملة بـ«während».",
+   "start": 894.01,
+   "end": 900.61
+  },
+  {
+   "n": 216,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Ich habe nur zugehört» laut.",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «استمعت فقط» بصوت عالٍ.",
+   "start": 900.96,
+   "end": 906.56
+  },
+  {
+   "n": 217,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 906.91,
+   "end": 912.43
+  },
+  {
+   "n": 218,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 912.78,
+   "end": 918.26
+  },
+  {
+   "n": 219,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 918.61,
+   "end": 923.69
+  },
+  {
+   "n": 220,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge ist die letzte Folge dieser Staffel. Anna schaut auf das Jahr zurück.",
+   "ar": "في الحلقة القادمة الحلقة الأخيرة من هذه السلسلة. تنظر آنا إلى السنة الماضية.",
+   "start": 924.04,
+   "end": 930.24
+  },
+  {
+   "n": 221,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 930.59,
+   "end": 935.55
+  },
+  {
+   "n": 222,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 935.9,
+   "end": 942.06
+  },
+  {
+   "n": 223,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 942.41,
+   "end": 947.25
+  },
+  {
+   "n": 224,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau B1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتوسط الأول.",
+   "start": 947.6,
+   "end": 952.4
+  },
+  {
+   "n": 225,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 952.75,
+   "end": 956.67
+  },
+  {
+   "n": 226,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 957.02,
+   "end": 962.42
+  },
+  {
+   "n": 227,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 962.77,
+   "end": 966.29
+  },
+  {
+   "n": 228,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 966.64,
+   "end": 970.04
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 228,
+  "ver": "f23d41e5",
+  "prefix": "de-b1-ep19"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep19",
+ "order": 19,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Die Überraschung",
+ "titleAr": "المفاجأة",
+ "durationSeconds": 970.04,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 23367183,
+   "sha256": "e871c134c19e7e277367a80c19bd981b79951c5737ae74ce024ae703ef84ae21"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 16234660,
+   "sha256": "f579f2d9f9a9ea3951321e7043953eebb48910d7f00771a572b3895d8757cf4c"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13081051,
+   "sha256": "e9aee0b6c43a96f14ddbefd36e5d94a4d8044644bc6f41cd1fe8d709a394509c"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 228,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 228,
+  "ver": "f23d41e5",
+  "prefix": "de-b1-ep19"
+ },
+ "arVtt": "ep19.ar.vtt",
+ "arVttBytes": 19943,
+ "arVttSha256": "4987c51ebafeb01619f3f86904e8c2cabf4454640a650376d48b877939240dd2",
+ "arabicLatinLines": []
+}
