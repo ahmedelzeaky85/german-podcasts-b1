@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep01",
+ "order": 1,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Der erste Tag im B1-Kurs",
+ "titleAr": "أول يوم في دورة المستوى المتوسط",
+ "durationSeconds": 938.09,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21851939,
+   "sha256": "c6837687c0822bf713e01bce1e4da6c4e1483a21459cc7d5164571eace8e79b0"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14964574,
+   "sha256": "f3799650dd22dfe5404fd629691cb69b17ea41fd41eb8a0781547093b1cdcaba"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12039192,
+   "sha256": "73aea4445510c83e4fc51e9abb09e60161dfba73f94d43ef204819e2c43e410c"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 203,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 203,
+  "ver": "4ba66b4e",
+  "prefix": "de-b1-ep01"
+ },
+ "arVtt": "ep01.ar.vtt",
+ "arVttBytes": 19403,
+ "arVttSha256": "4b5d6f345fe76882ebeba4f474ccd613f27ad788fff7e9008b2eeeea62a46cab",
+ "arabicLatinLines": []
+}
