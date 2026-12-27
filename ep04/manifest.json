@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep04",
+ "order": 4,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Die neue Kollegin",
+ "titleAr": "الزميلة الجديدة",
+ "durationSeconds": 890.25,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20328561,
+   "sha256": "45308749a919caf74cb881edda615aceb18a5a28a1b4aa92df56d70640fbd503"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14072093,
+   "sha256": "34471a37d31ccf545d7c8ff2caeadb6ce21025569fe19e2049e7adee01a1a9ef"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11354753,
+   "sha256": "2e3dca58dafb9aa967f2b9e06a8b79871ea744b3ccb550c5cc10d6382dc701e4"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 195,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 195,
+  "ver": "32c86806",
+  "prefix": "de-b1-ep04"
+ },
+ "arVtt": "ep04.ar.vtt",
+ "arVttBytes": 18252,
+ "arVttSha256": "fb44dcff5fe4ef9231cf0e1cc5a816b51cb2b426be9607a1a6c897a5fc6c67b4",
+ "arabicLatinLines": []
+}
