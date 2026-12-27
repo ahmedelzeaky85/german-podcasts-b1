@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep06",
+ "order": 6,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Die Theorieprüfung",
+ "titleAr": "الاختبار النظري",
+ "durationSeconds": 936.81,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21759022,
+   "sha256": "86532ec8820785507af7559f76544e5cecfc0f7b26dddca09bc667782d358644"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14994883,
+   "sha256": "4a4a60be45cfa4971cace537916fc63ffff9e7bbe5e83fdb5d04cc26d69fc533"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12023558,
+   "sha256": "8e5f7da969969a4e784b58f5a2cae570192bffc065a5065c6e745cb33e4f8417"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 207,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 207,
+  "ver": "1b3486d8",
+  "prefix": "de-b1-ep06"
+ },
+ "arVtt": "ep06.ar.vtt",
+ "arVttBytes": 19287,
+ "arVttSha256": "c2b5e4713fe9de5d8626588a73aef29c38b187c4ff674e1b30aafe84886692c6",
+ "arabicLatinLines": []
+}
