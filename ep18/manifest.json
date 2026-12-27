@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep18",
+ "order": 18,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Zu Hause",
+ "titleAr": "في البلد",
+ "durationSeconds": 906.08,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21599296,
+   "sha256": "cdcec96620f95f1dc01af44cc22c22cbac3b045dad3a03b364ecc73ae722148b"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14939408,
+   "sha256": "23db2a772e6018dda1da23b68ca0e91940474db199f84229e06fc7d37be9b9e4"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12068183,
+   "sha256": "12986a1bf01370dc747e4c1c65850603d54f96052a4acce37878118d193bc7d8"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 224,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 224,
+  "ver": "b58f5ef8",
+  "prefix": "de-b1-ep18"
+ },
+ "arVtt": "ep18.ar.vtt",
+ "arVttBytes": 18717,
+ "arVttSha256": "3c337b017791fed8dcfbfac2309907a2387e79f4ed9a7e607d2cf2b70eb51a6d",
+ "arabicLatinLines": []
+}
