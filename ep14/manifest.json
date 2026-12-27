@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep14",
+ "order": 14,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Der Elternabend",
+ "titleAr": "اجتماع الآباء",
+ "durationSeconds": 919.02,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21930077,
+   "sha256": "43109f9df2f8c5d96d19082bd56808d2f726f7b13f56b2ba6ece3aaddf018303"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15130501,
+   "sha256": "55f18bf5c9125058fd2d527b4d2198c2977ca0f91625ea4ea04f1f377a6fb633"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12236550,
+   "sha256": "b9515af1afbb80dd5a28988132d17864b1bdc8fb910ddeeb425de19e55f1caf4"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 218,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 218,
+  "ver": "c1a74392",
+  "prefix": "de-b1-ep14"
+ },
+ "arVtt": "ep14.ar.vtt",
+ "arVttBytes": 19482,
+ "arVttSha256": "40a0d44d07032cc542507b0a49b39285375a600a6a1c673d7ba24428aed560e1",
+ "arabicLatinLines": []
+}
