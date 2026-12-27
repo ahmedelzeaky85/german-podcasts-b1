@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep07",
+ "order": 7,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Auf der Autobahn",
+ "titleAr": "على الطريق السريع",
+ "durationSeconds": 887.21,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20496333,
+   "sha256": "54663f104b1ae1ff28f3c3984ac023acbfc29c81238901fb36c76229a1dd2caf"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14128287,
+   "sha256": "d63342c94995d29bbd279ef214f746443e6c01f73d8812f19f0e122f37aa78de"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11335681,
+   "sha256": "33c7f9882fbda11bd2461c43124dcac2f0ea4afcc8729bb773e9f8556f975d02"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 195,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 195,
+  "ver": "156987d3",
+  "prefix": "de-b1-ep07"
+ },
+ "arVtt": "ep07.ar.vtt",
+ "arVttBytes": 19025,
+ "arVttSha256": "0b8f7bf4e4b8498b92a3dff40d1c8ce06574a0315e855f2823e5c16bcf7af157",
+ "arabicLatinLines": []
+}

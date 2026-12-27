@@ -1,0 +1,1616 @@
+{
+ "id": "de-b1-ep07",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 7,
+ "titleEn": "Auf der Autobahn",
+ "titleAr": "على الطريق السريع",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 887.21,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep07/720.mp4",
+   "bytes": 20496333,
+   "producerVerified": false,
+   "sha256": "54663f104b1ae1ff28f3c3984ac023acbfc29c81238901fb36c76229a1dd2caf"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep07/480.mp4",
+   "bytes": 14128287,
+   "producerVerified": false,
+   "sha256": "d63342c94995d29bbd279ef214f746443e6c01f73d8812f19f0e122f37aa78de"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep07/240.mp4",
+   "bytes": 11335681,
+   "producerVerified": false,
+   "sha256": "33c7f9882fbda11bd2461c43124dcac2f0ea4afcc8729bb773e9f8556f975d02"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep07/ep07.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.8
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau B1, Folge sieben.",
+   "ar": "هذا المستوى المتوسط الأول، الحلقة السابعة.",
+   "start": 7.15,
+   "end": 10.19
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna fährt zum ersten Mal auf die Autobahn. Und sie fährt viel zu langsam.",
+   "ar": "تسير آنا على الطريق السريع لأول مرة. وتسير ببطء شديد.",
+   "start": 10.54,
+   "end": 16.82
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Der Fahrlehrer sagt etwas, das sie nie vergessen wird.",
+   "ar": "يقول مدرّب القيادة شيئاً لن تنساه أبداً.",
+   "start": 17.17,
+   "end": 21.85
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Auf der Autobahn».",
+   "ar": "القصة عنوانها «على الطريق السريع».",
+   "start": 22.2,
+   "end": 25.12
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas hört am Abend zu, und Anna erzählt ihm von den Lastwagen.",
+   "ar": "يستمع يوناس في المساء، وتحكي له آنا عن الشاحنات.",
+   "start": 25.47,
+   "end": 31.39
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 31.74,
+   "end": 37.02
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 37.37,
+   "end": 43.81
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 44.16,
+   "end": 49.92
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 50.92,
+   "end": 53.64
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Jonas, ich bin heute Autobahn gefahren.",
+   "ar": "يوناس، قدت اليوم على الطريق السريع.",
+   "start": 53.99,
+   "end": 56.91
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Wirklich? Zum ersten Mal?",
+   "ar": "حقاً؟ لأول مرة؟",
+   "start": 57.26,
+   "end": 60.14
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Zum ersten Mal. Ich hatte solche Angst.",
+   "ar": "لأول مرة. كنت خائفة جداً.",
+   "start": 60.49,
+   "end": 64.21
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Erzähl. Von Anfang an.",
+   "ar": "احكي. من البداية.",
+   "start": 64.56,
+   "end": 67.28
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Der Fahrlehrer hat gesagt: «Heute fahren wir auf die Autobahn.»",
+   "ar": "قال مدرّب القيادة: «اليوم سنسير على الطريق السريع.»",
+   "start": 67.63,
+   "end": 72.51
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنت؟",
+   "start": 72.86,
+   "end": 73.9
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Muss das sein?» Er hat gelacht.",
+   "ar": "قلت: «هل هذا ضروري؟» فضحك.",
+   "start": 74.25,
+   "end": 78.89
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Natürlich muss das sein.",
+   "ar": "بالطبع هو ضروري.",
+   "start": 79.24,
+   "end": 81.28
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Dann sind wir auf die Auffahrt gefahren. Eine Kurve, und dann kommt der Verkehr.",
+   "ar": "ثم دخلنا طريق الوصول. منحنى، ثم يأتي المرور.",
+   "start": 81.63,
+   "end": 87.15
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 87.5,
+   "end": 88.54
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Auf der Auffahrt muss man beschleunigen. Er hat gesagt: «Gas!»",
+   "ar": "في طريق الوصول يجب التسريع. قال: «اضغطي البنزين!»",
+   "start": 88.89,
+   "end": 93.65
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Und du hast Gas gegeben?",
+   "ar": "وهل ضغطتِ؟",
+   "start": 94.0,
+   "end": 95.72
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Ich habe ein bisschen Gas gegeben. Sechzig.",
+   "ar": "ضغطت قليلاً. ستين.",
+   "start": 96.07,
+   "end": 99.03
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Auf der Autobahn? Sechzig?",
+   "ar": "على الطريق السريع؟ ستين؟",
+   "start": 99.38,
+   "end": 101.78
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Ich weiß. Das ist zu langsam. Die Lastwagen waren hinter mir.",
+   "ar": "أعرف. هذا بطيء جداً. كانت الشاحنات خلفي.",
+   "start": 102.13,
+   "end": 106.49
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Die Lastwagen? Hinter dir?",
+   "ar": "الشاحنات؟ خلفك؟",
+   "start": 106.84,
+   "end": 109.52
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Ein Lastwagen hat gehupt. Und dann hat er mich überholt.",
+   "ar": "شاحنة نفخت بوقها. ثم تجاوزتني.",
+   "start": 109.87,
+   "end": 114.39
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Das ist gefährlich, Anna.",
+   "ar": "هذا خطر يا آنا.",
+   "start": 114.74,
+   "end": 117.1
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Ich weiß. Der Fahrlehrer hat gesagt: «Wir sind hier nicht auf dem Land.»",
+   "ar": "أعرف. قال مدرّب القيادة: «نحن لسنا في الريف هنا.»",
+   "start": 117.45,
+   "end": 122.01
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 122.36,
+   "end": 123.36
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Dann habe ich mehr Gas gegeben. Hundert. Und es war ruhiger.",
+   "ar": "ثم ضغطت أكثر. مئة. وأصبح الأمر أهدأ.",
+   "start": 123.71,
+   "end": 128.11
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Siehst du. Schneller ist manchmal sicherer.",
+   "ar": "أرأيت؟ الأسرع أحياناً أكثر أماناً.",
+   "start": 128.46,
+   "end": 132.14
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Das habe ich nicht geglaubt. Aber es stimmt.",
+   "ar": "لم أصدق ذلك. لكنه صحيح.",
+   "start": 133.14,
+   "end": 136.86
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 137.21,
+   "end": 141.57
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Ich bin heute Autobahn gefahren.",
+   "ar": "قدت اليوم على الطريق السريع.",
+   "start": 141.92,
+   "end": 144.36
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Auf der Auffahrt muss man beschleunigen.",
+   "ar": "في طريق الوصول يجب التسريع.",
+   "start": 144.71,
+   "end": 147.47
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Ich habe ein bisschen Gas gegeben. Sechzig.",
+   "ar": "ضغطت قليلاً. ستين.",
+   "start": 147.82,
+   "end": 151.18
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Ein Lastwagen hat gehupt und mich überholt.",
+   "ar": "شاحنة نفخت بوقها وتجاوزتني.",
+   "start": 151.53,
+   "end": 155.05
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Dann habe ich mehr Gas gegeben. Hundert.",
+   "ar": "ثم ضغطت أكثر. مئة.",
+   "start": 155.4,
+   "end": 158.64
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "«Beschleunigen» heißt: schneller werden.",
+   "ar": "«beschleunigen» تعني: يصبح أسرع.",
+   "start": 158.99,
+   "end": 162.63
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "«Überholen» heißt: an einem anderen Auto vorbeifahren.",
+   "ar": "«überholen» تعني: يمر بجانب سيارة أخرى.",
+   "start": 162.98,
+   "end": 168.06
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "«Die Auffahrt» ist der Weg auf die Autobahn.",
+   "ar": "«die Auffahrt» هو الطريق الصاعد إلى الطريق السريع.",
+   "start": 168.41,
+   "end": 171.85
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Schneller ist manchmal sicherer.",
+   "ar": "الأسرع أحياناً أكثر أماناً.",
+   "start": 172.85,
+   "end": 175.33
+  },
+  {
+   "n": 44,
+   "speaker": "Jonas",
+   "en": "Und was hat der Fahrlehrer noch gesagt?",
+   "ar": "وماذا قال مدرّب القيادة أيضاً؟",
+   "start": 175.68,
+   "end": 178.48
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Viel. Er spricht viel auf der Autobahn.",
+   "ar": "كثيراً. إنه يتحدث كثيراً على الطريق السريع.",
+   "start": 178.83,
+   "end": 182.55
+  },
+  {
+   "n": 46,
+   "speaker": "Jonas",
+   "en": "Zum Beispiel?",
+   "ar": "مثلاً؟",
+   "start": 182.9,
+   "end": 184.34
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "«Rechts fahren, links überholen.»",
+   "ar": "«سيروا على اليمين، وتجاوزوا من اليسار.»",
+   "start": 184.69,
+   "end": 188.01
+  },
+  {
+   "n": 48,
+   "speaker": "Jonas",
+   "en": "Das ist die wichtigste Regel.",
+   "ar": "هذه أهم قاعدة.",
+   "start": 188.36,
+   "end": 190.8
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Und: «Sie dürfen nicht auf der mittleren Spur bleiben.»",
+   "ar": "و: «لا يجوز لكم البقاء في المسار الأوسط.»",
+   "start": 191.15,
+   "end": 195.23
+  },
+  {
+   "n": 50,
+   "speaker": "Jonas",
+   "en": "Viele machen das. Es ist trotzdem falsch.",
+   "ar": "كثيرون يفعلون ذلك. ورغم ذلك هو خطأ.",
+   "start": 195.58,
+   "end": 198.98
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Ich war auf der mittleren Spur. Er hat gesagt: «Zurück nach rechts.»",
+   "ar": "كنت في المسار الأوسط. قال: «عودة إلى اليمين.»",
+   "start": 199.33,
+   "end": 203.53
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Und du bist nach rechts gefahren.",
+   "ar": "وعدتِ إلى اليمين.",
+   "start": 203.88,
+   "end": 206.16
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Sofort. Und dann kam ein Lastwagen. Ich musste nicht bremsen.",
+   "ar": "فوراً. ثم جاءت شاحنة. لم أضطر للفرملة.",
+   "start": 206.51,
+   "end": 210.95
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "Weil du auf der richtigen Spur warst.",
+   "ar": "لأنك كنت في المسار الصحيح.",
+   "start": 211.3,
+   "end": 214.42
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Der Lehrer hat auch über die Geschwindigkeit gesprochen.",
+   "ar": "تحدث المدرّب أيضاً عن السرعة.",
+   "start": 214.77,
+   "end": 218.25
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Was hat er gesagt?",
+   "ar": "ماذا قال؟",
+   "start": 218.6,
+   "end": 220.36
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "«Sie müssen nicht so schnell fahren wie die anderen. Aber Sie dürfen auch nicht zu langsam fahren.»",
+   "ar": "«لا يجب أن تسيروا بسرعة الآخرين. لكن لا يجوز لكم أيضاً أن تسيروا ببطء شديد.»",
+   "start": 220.71,
+   "end": 226.59
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Das ist ein wichtiger Unterschied: «nicht müssen» und «nicht dürfen».",
+   "ar": "هذا فرق مهم: «لا يجب» و«لا يجوز».",
+   "start": 226.94,
+   "end": 232.3
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Ich muss nicht schnell fahren. Aber ich darf nicht zu langsam fahren.",
+   "ar": "لا يجب أن أسير بسرعة. لكن لا يجوز لي أن أسير ببطء شديد.",
+   "start": 232.65,
+   "end": 237.61
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Genau. Und was ist mit den Baustellen?",
+   "ar": "بالضبط. وماذا عن ورش البناء؟",
+   "start": 237.96,
+   "end": 241.32
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Auf der Autobahn war eine Baustelle. Die Spur war eng.",
+   "ar": "كانت هناك ورشة بناء على الطريق. كان المسار ضيقاً.",
+   "start": 241.67,
+   "end": 245.95
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 246.3,
+   "end": 247.14
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Ich bin achtzig gefahren. Und ich habe viel Abstand gehalten.",
+   "ar": "سرت بثمانين. وحافظت على مسافة كبيرة.",
+   "start": 247.49,
+   "end": 252.05
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Abstand ist alles.",
+   "ar": "المسافة هي كل شيء.",
+   "start": 252.4,
+   "end": 254.72
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Halber Tacho.» Bei hundert also fünfzig Meter.",
+   "ar": "قال: «نصف عداد السرعة.» عند مئة إذاً خمسون متراً.",
+   "start": 255.07,
+   "end": 260.43
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Du hast viel gelernt heute.",
+   "ar": "تعلمتِ كثيراً اليوم.",
+   "start": 261.43,
+   "end": 263.43
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 263.78,
+   "end": 267.78
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Rechts fahren, links überholen.",
+   "ar": "سيروا على اليمين، وتجاوزوا من اليسار.",
+   "start": 268.13,
+   "end": 271.53
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Sie dürfen nicht auf der mittleren Spur bleiben.",
+   "ar": "لا يجوز لكم البقاء في المسار الأوسط.",
+   "start": 271.88,
+   "end": 275.16
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Sie müssen nicht so schnell fahren wie die anderen.",
+   "ar": "لا يجب أن تسيروا بسرعة الآخرين.",
+   "start": 275.51,
+   "end": 278.99
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Sie dürfen nicht zu langsam fahren.",
+   "ar": "لا يجوز لكم أن تسيروا ببطء شديد.",
+   "start": 279.34,
+   "end": 282.02
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Halber Tacho: bei hundert fünfzig Meter Abstand.",
+   "ar": "نصف عداد السرعة: عند مئة، خمسون متراً مسافة.",
+   "start": 282.37,
+   "end": 286.33
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "«Nicht müssen» heißt: es ist nicht nötig. «Nicht dürfen» heißt: es ist verboten.",
+   "ar": "«nicht müssen» تعني: ليس ضرورياً. و«nicht dürfen» تعني: ممنوع.",
+   "start": 286.68,
+   "end": 293.4
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "«Der Abstand» ist die Entfernung zum Auto vor dir.",
+   "ar": "«der Abstand» هي المسافة إلى السيارة أمامك.",
+   "start": 293.75,
+   "end": 297.75
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "«Die Spur» ist der Streifen, auf dem du fährst.",
+   "ar": "«die Spur» هو المسار الذي تسير فيه.",
+   "start": 298.1,
+   "end": 301.54
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Ich habe viel Abstand gehalten.",
+   "ar": "حافظت على مسافة كبيرة.",
+   "start": 302.54,
+   "end": 305.22
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Und wie hat die Stunde geendet?",
+   "ar": "وكيف انتهى الدرس؟",
+   "start": 305.57,
+   "end": 307.93
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Wir sind von der Autobahn abgefahren. Und dann habe ich angehalten.",
+   "ar": "خرجنا من الطريق السريع. ثم توقفت.",
+   "start": 308.28,
+   "end": 313.52
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 313.87,
+   "end": 314.91
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Meine Hände waren nass. Und ich habe gelacht.",
+   "ar": "كانت يداي مبللتين. وضحكت.",
+   "start": 315.26,
+   "end": 319.38
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "Warum gelacht?",
+   "ar": "لماذا ضحكتِ؟",
+   "start": 319.73,
+   "end": 321.33
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Weil ich es geschafft habe. Weil ich Angst hatte und trotzdem gefahren bin.",
+   "ar": "لأنني نجحت. لأنني كنت خائفة وقدت رغم ذلك.",
+   "start": 321.68,
+   "end": 326.88
+  },
+  {
+   "n": 83,
+   "speaker": "Jonas",
+   "en": "Das ist der Unterschied zwischen Angst haben und Angst gewinnen.",
+   "ar": "هذا هو الفرق بين أن تخاف وأن تتغلب على الخوف.",
+   "start": 327.23,
+   "end": 331.71
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Der Lehrer hat gesagt: «Sie fahren zu langsam. Aber Sie fahren sicher.»",
+   "ar": "قال المدرّب: «أنتم تسيرون ببطء شديد. لكنكم تسيرون بأمان.»",
+   "start": 332.06,
+   "end": 338.5
+  },
+  {
+   "n": 85,
+   "speaker": "Jonas",
+   "en": "Das ist ein gutes Zeichen.",
+   "ar": "هذه علامة جيدة.",
+   "start": 338.85,
+   "end": 341.01
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Er hat gesagt, ich soll noch drei Stunden üben. Dann die Prüfung.",
+   "ar": "قال إنني يجب أن أتمرن ثلاث ساعات أخرى. ثم الاختبار.",
+   "start": 341.36,
+   "end": 346.48
+  },
+  {
+   "n": 87,
+   "speaker": "Jonas",
+   "en": "Drei Stunden. Und dann?",
+   "ar": "ثلاث ساعات. ثم ماذا؟",
+   "start": 346.83,
+   "end": 349.47
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Dann ist die praktische Prüfung.",
+   "ar": "ثم الاختبار العملي.",
+   "start": 349.82,
+   "end": 352.38
+  },
+  {
+   "n": 89,
+   "speaker": "Jonas",
+   "en": "Hast du Angst?",
+   "ar": "هل أنت خائفة؟",
+   "start": 352.73,
+   "end": 354.45
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Ja. Aber ich habe auch Angst vor der Autobahn gehabt. Und jetzt nicht mehr.",
+   "ar": "نعم. لكنني كنت خائفة من الطريق السريع أيضاً. والآن لا.",
+   "start": 354.8,
+   "end": 359.88
+  },
+  {
+   "n": 91,
+   "speaker": "Jonas",
+   "en": "Dann wird es auch mit der Prüfung so gehen.",
+   "ar": "إذاً سيكون الأمر كذلك مع الاختبار.",
+   "start": 360.23,
+   "end": 363.19
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Vielleicht. Der Lehrer hat etwas Lustiges gesagt.",
+   "ar": "ربما. قال المدرّب شيئاً مضحكاً.",
+   "start": 363.54,
+   "end": 368.66
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Was?",
+   "ar": "ماذا؟",
+   "start": 369.01,
+   "end": 370.25
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "«Die Autobahn ist einfacher als die Stadt. In der Stadt kommt alles von der Seite.»",
+   "ar": "«الطريق السريع أسهل من المدينة. في المدينة يأتي كل شيء من الجانب.»",
+   "start": 370.6,
+   "end": 376.24
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "en": "Er hat recht. In der Stadt muss man immer schauen.",
+   "ar": "معك حق. في المدينة يجب أن ينظر المرء دائماً.",
+   "start": 376.59,
+   "end": 380.95
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "In der Stadt habe ich mehr Angst als auf der Autobahn.",
+   "ar": "في المدينة أخاف أكثر من الطريق السريع.",
+   "start": 381.3,
+   "end": 384.82
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Dann übe in der Stadt.",
+   "ar": "إذاً تدرّبي في المدينة.",
+   "start": 385.17,
+   "end": 387.25
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Das mache ich. Morgen um sieben. Vor der Arbeit.",
+   "ar": "سأفعل ذلك. غداً في السابعة. قبل العمل.",
+   "start": 387.6,
+   "end": 391.52
+  },
+  {
+   "n": 99,
+   "speaker": "Jonas",
+   "en": "Um sieben ist viel Verkehr.",
+   "ar": "في السابعة المرور كثير.",
+   "start": 391.87,
+   "end": 394.47
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Genau deshalb.",
+   "ar": "لهذا السبب بالتحديد.",
+   "start": 394.82,
+   "end": 396.62
+  },
+  {
+   "n": 101,
+   "speaker": "Jonas",
+   "en": "Du bist mutiger geworden, Anna.",
+   "ar": "لقد أصبحتِ أكثر شجاعة يا آنا.",
+   "start": 396.97,
+   "end": 399.37
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Nein. Ich habe nur weniger Angst. Das ist etwas anderes.",
+   "ar": "لا. لدي خوف أقل فقط. هذا شيء آخر.",
+   "start": 400.37,
+   "end": 404.77
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 405.12,
+   "end": 409.36
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Wir sind von der Autobahn abgefahren.",
+   "ar": "خرجنا من الطريق السريع.",
+   "start": 409.71,
+   "end": 412.51
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Meine Hände waren nass. Und ich habe gelacht.",
+   "ar": "كانت يداي مبللتين. وضحكت.",
+   "start": 412.86,
+   "end": 416.98
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Sie fahren zu langsam. Aber Sie fahren sicher.",
+   "ar": "أنتم تسيرون ببطء شديد. لكنكم تسيرون بأمان.",
+   "start": 417.33,
+   "end": 421.65
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Ich soll noch drei Stunden üben.",
+   "ar": "عليّ أن أتمرن ثلاث ساعات أخرى.",
+   "start": 422.0,
+   "end": 424.96
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Dann ist die praktische Prüfung.",
+   "ar": "ثم الاختبار العملي.",
+   "start": 425.31,
+   "end": 428.07
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "«Abfahren» heißt: die Autobahn verlassen.",
+   "ar": "«abfahren» تعني: يترك الطريق السريع.",
+   "start": 428.42,
+   "end": 431.74
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "«Sicher» ist das Gegenteil von «gefährlich».",
+   "ar": "«sicher» عكس «gefährlich».",
+   "start": 432.09,
+   "end": 435.93
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "In der Stadt kommt alles von der Seite.",
+   "ar": "في المدينة يأتي كل شيء من الجانب.",
+   "start": 436.28,
+   "end": 439.08
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Ich habe nur weniger Angst. Das ist etwas anderes.",
+   "ar": "لدي خوف أقل فقط. هذا شيء آخر.",
+   "start": 440.08,
+   "end": 443.6
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 443.95,
+   "end": 449.11
+  },
+  {
+   "n": 114,
+   "speaker": "Jonas",
+   "en": "Wo ist Anna heute gefahren?",
+   "ar": "أين سارت آنا اليوم؟",
+   "start": 449.46,
+   "end": 452.18
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Auf der Autobahn. Zum ersten Mal.",
+   "ar": "على الطريق السريع. لأول مرة.",
+   "start": 452.53,
+   "end": 455.85
+  },
+  {
+   "n": 116,
+   "speaker": "Jonas",
+   "en": "Wie schnell war sie am Anfang?",
+   "ar": "كم كانت سرعتها في البداية؟",
+   "start": 456.2,
+   "end": 458.16
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Sechzig. Ein Lastwagen hat sie überholt.",
+   "ar": "ستين. شاحنة تجاوزتها.",
+   "start": 458.51,
+   "end": 462.11
+  },
+  {
+   "n": 118,
+   "speaker": "Jonas",
+   "en": "Was ist die wichtigste Regel?",
+   "ar": "ما أهم قاعدة؟",
+   "start": 462.46,
+   "end": 464.94
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Rechts fahren, links überholen.",
+   "ar": "سيروا على اليمين، وتجاوزوا من اليسار.",
+   "start": 465.94,
+   "end": 469.38
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 469.73,
+   "end": 472.41
+  },
+  {
+   "n": 121,
+   "speaker": "Jonas",
+   "en": "Wo ist Anna heute gefahren?",
+   "ar": "أين سارت آنا اليوم؟",
+   "start": 472.76,
+   "end": 475.44
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Auf der Autobahn. Zum ersten Mal.",
+   "ar": "على الطريق السريع. لأول مرة.",
+   "start": 475.79,
+   "end": 478.55
+  },
+  {
+   "n": 123,
+   "speaker": "Jonas",
+   "en": "Wie schnell war sie am Anfang?",
+   "ar": "كم كانت سرعتها في البداية؟",
+   "start": 478.9,
+   "end": 481.38
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Sechzig. Ein Lastwagen hat sie überholt.",
+   "ar": "ستين. شاحنة تجاوزتها.",
+   "start": 481.73,
+   "end": 485.53
+  },
+  {
+   "n": 125,
+   "speaker": "Jonas",
+   "en": "Was ist die wichtigste Regel?",
+   "ar": "ما أهم قاعدة؟",
+   "start": 485.88,
+   "end": 488.32
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Rechts fahren, links überholen.",
+   "ar": "سيروا على اليمين، وتجاوزوا من اليسار.",
+   "start": 489.32,
+   "end": 492.24
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 492.59,
+   "end": 498.71
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Wie schnell war Anna am Anfang? Ihre Runde.",
+   "ar": "كم كانت سرعة آنا في البداية؟ دوركم.",
+   "start": 499.06,
+   "end": 502.7
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Sechzig. Viel zu langsam.",
+   "ar": "ستين. بطيء جداً.",
+   "start": 508.38,
+   "end": 511.7
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Was hat der Lastwagen gemacht? Ihre Runde.",
+   "ar": "ماذا فعلت الشاحنة؟ دوركم.",
+   "start": 512.05,
+   "end": 515.73
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Er hat gehupt und sie überholt.",
+   "ar": "نفخت بوقها وتجاوزتها.",
+   "start": 521.41,
+   "end": 524.29
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Auf welcher Spur darf man nicht bleiben? Ihre Runde.",
+   "ar": "في أي مسار لا يجوز البقاء؟ دوركم.",
+   "start": 524.64,
+   "end": 528.88
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Auf der mittleren Spur.",
+   "ar": "في المسار الأوسط.",
+   "start": 534.56,
+   "end": 536.36
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Wie viel Abstand bei hundert? Ihre Runde.",
+   "ar": "كم مسافة عند مئة؟ دوركم.",
+   "start": 536.71,
+   "end": 540.31
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Fünfzig Meter. Halber Tacho.",
+   "ar": "خمسون متراً. نصف عداد السرعة.",
+   "start": 541.31,
+   "end": 544.11
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: «nicht müssen» und «nicht dürfen». Hört die Beispiele.",
+   "ar": "نقطة أخيرة: «nicht müssen» و«nicht dürfen». استمعوا إلى الأمثلة.",
+   "start": 544.46,
+   "end": 550.98
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Sie müssen nicht so schnell fahren.",
+   "ar": "لا يجب أن تسيروا بهذه السرعة.",
+   "start": 551.33,
+   "end": 553.69
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Sie dürfen nicht zu langsam fahren.",
+   "ar": "لا يجوز لكم أن تسيروا ببطء شديد.",
+   "start": 554.04,
+   "end": 556.72
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Ich muss nicht bremsen. Aber ich darf nicht überholen.",
+   "ar": "لا يجب أن أفرمل. لكن لا يجوز لي أن أتجاوز.",
+   "start": 557.07,
+   "end": 561.67
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "«Nicht müssen» heißt: du kannst, wenn du willst.",
+   "ar": "«nicht müssen» تعني: يمكنك، إن أردت.",
+   "start": 562.02,
+   "end": 566.02
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "«Nicht dürfen» heißt: es ist verboten.",
+   "ar": "«nicht dürfen» تعني: إنه ممنوع.",
+   "start": 566.37,
+   "end": 570.41
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Achtung: «müssen» und «dürfen» sind Modalverben. Das Verb steht am Ende.",
+   "ar": "انتبهوا: «müssen» و«dürfen» أفعال مساعدة. والفعل يأتي في النهاية.",
+   "start": 571.41,
+   "end": 578.37
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 578.72,
+   "end": 583.4
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Ich bin heute Autobahn gefahren.",
+   "ar": "قدت اليوم على الطريق السريع.",
+   "start": 583.75,
+   "end": 586.43
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Auf der Auffahrt muss man beschleunigen.",
+   "ar": "في طريق الوصول يجب التسريع.",
+   "start": 586.78,
+   "end": 589.46
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Rechts fahren, links überholen.",
+   "ar": "سيروا على اليمين، وتجاوزوا من اليسار.",
+   "start": 589.81,
+   "end": 592.89
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Ein Lastwagen hat mich überholt.",
+   "ar": "شاحنة تجاوزتني.",
+   "start": 593.24,
+   "end": 595.88
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Ich darf nicht zu langsam fahren.",
+   "ar": "لا يجوز لي أن أسير ببطء شديد.",
+   "start": 596.23,
+   "end": 598.87
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Ich habe viel Abstand gehalten.",
+   "ar": "حافظت على مسافة كبيرة.",
+   "start": 599.22,
+   "end": 601.62
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Sie fahren zu langsam. Aber Sie fahren sicher.",
+   "ar": "أنتم تسيرون ببطء شديد. لكنكم تسيرون بأمان.",
+   "start": 601.97,
+   "end": 605.77
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Ich habe nur weniger Angst. Das ist etwas anderes.",
+   "ar": "لدي خوف أقل فقط. هذا شيء آخر.",
+   "start": 606.77,
+   "end": 610.45
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über das Fahren.",
+   "ar": "التمرين الأخير: ست جمل عن القيادة.",
+   "start": 610.8,
+   "end": 614.88
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Auf der Autobahn fahre ich am liebsten rechts.",
+   "ar": "على الطريق السريع أفضل السير على اليمين.",
+   "start": 615.23,
+   "end": 618.67
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Ich halte immer viel Abstand.",
+   "ar": "أحافظ دائماً على مسافة كبيرة.",
+   "start": 619.02,
+   "end": 621.86
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "In der Stadt muss ich auf alles achten.",
+   "ar": "في المدينة يجب أن أنتبه لكل شيء.",
+   "start": 622.21,
+   "end": 625.21
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Bei Regen fahre ich langsamer.",
+   "ar": "عند المطر أسير ببطء أكثر.",
+   "start": 625.56,
+   "end": 628.4
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Vor der Prüfung bin ich noch nervös.",
+   "ar": "قبل الاختبار ما زلت متوتراً.",
+   "start": 628.75,
+   "end": 631.51
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Aber ich fahre sicher.",
+   "ar": "لكنني أسير بأمان.",
+   "start": 632.51,
+   "end": 634.39
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وستكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 634.74,
+   "end": 641.34
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich bin heute Autobahn gefahren.",
+   "ar": "الجملة الأولى: قدت اليوم على الطريق السريع.",
+   "start": 641.69,
+   "end": 645.57
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bin heute Autobahn gefahren. Ihre Runde.",
+   "ar": "ومرة أخرى: قدت اليوم على الطريق السريع. دوركم.",
+   "start": 645.92,
+   "end": 651.0
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Auf der Auffahrt muss man beschleunigen.",
+   "ar": "الجملة الثانية: في طريق الوصول يجب التسريع.",
+   "start": 656.68,
+   "end": 661.08
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Noch einmal: Auf der Auffahrt muss man beschleunigen. Ihre Runde.",
+   "ar": "ومرة أخرى: في طريق الوصول يجب التسريع. دوركم.",
+   "start": 661.43,
+   "end": 667.03
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Nummer drei. Rechts fahren, links überholen.",
+   "ar": "الجملة الثالثة: سيروا على اليمين، وتجاوزوا من اليسار.",
+   "start": 672.71,
+   "end": 677.31
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Noch einmal: Rechts fahren, links überholen. Ihre Runde.",
+   "ar": "ومرة أخرى: سيروا على اليمين، وتجاوزوا من اليسار. دوركم.",
+   "start": 677.66,
+   "end": 683.26
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Nummer vier. Ein Lastwagen hat mich überholt.",
+   "ar": "الجملة الرابعة: شاحنة تجاوزتني.",
+   "start": 688.94,
+   "end": 693.26
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ein Lastwagen hat mich überholt. Ihre Runde.",
+   "ar": "ومرة أخرى: شاحنة تجاوزتني. دوركم.",
+   "start": 693.61,
+   "end": 698.93
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Ich darf nicht zu langsam fahren.",
+   "ar": "الجملة الخامسة: لا يجوز لي أن أسير ببطء شديد.",
+   "start": 704.61,
+   "end": 708.73
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich darf nicht zu langsam fahren. Ihre Runde.",
+   "ar": "ومرة أخرى: لا يجوز لي أن أسير ببطء شديد. دوركم.",
+   "start": 709.08,
+   "end": 714.68
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Ich habe viel Abstand gehalten.",
+   "ar": "الجملة السادسة: حافظت على مسافة كبيرة.",
+   "start": 720.36,
+   "end": 723.92
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe viel Abstand gehalten. Ihre Runde.",
+   "ar": "ومرة أخرى: حافظت على مسافة كبيرة. دوركم.",
+   "start": 724.27,
+   "end": 729.47
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Meine Hände waren nass.",
+   "ar": "الجملة السابعة: كانت يداي مبللتين.",
+   "start": 735.15,
+   "end": 738.79
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Noch einmal: Meine Hände waren nass. Ihre Runde.",
+   "ar": "ومرة أخرى: كانت يداي مبللتين. دوركم.",
+   "start": 739.14,
+   "end": 744.98
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Nummer acht. Sie fahren zu langsam. Aber Sie fahren sicher.",
+   "ar": "الجملة الثامنة: أنتم تسيرون ببطء شديد. لكنكم تسيرون بأمان.",
+   "start": 750.66,
+   "end": 756.74
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Noch einmal: Sie fahren zu langsam. Aber Sie fahren sicher. Ihre Runde.",
+   "ar": "ومرة أخرى: أنتم تسيرون ببطء شديد. لكنكم تسيرون بأمان. دوركم.",
+   "start": 757.09,
+   "end": 763.89
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ich soll noch drei Stunden üben.",
+   "ar": "الجملة التاسعة: عليّ أن أتمرن ثلاث ساعات أخرى.",
+   "start": 769.57,
+   "end": 774.17
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich soll noch drei Stunden üben. Ihre Runde.",
+   "ar": "ومرة أخرى: عليّ أن أتمرن ثلاث ساعات أخرى. دوركم.",
+   "start": 774.52,
+   "end": 780.12
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Ich habe nur weniger Angst.",
+   "ar": "الجملة العاشرة: لدي خوف أقل فقط.",
+   "start": 785.8,
+   "end": 789.52
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe nur weniger Angst. Ihre Runde.",
+   "ar": "ومرة أخرى: لدي خوف أقل فقط. دوركم.",
+   "start": 790.52,
+   "end": 795.6
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 801.28,
+   "end": 804.24
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über eine Fahrt, die ihr gemacht habt.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن رحلة قمتم بها.",
+   "start": 804.59,
+   "end": 810.51
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit «nicht müssen» und drei mit «nicht dürfen».",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل بـ«nicht müssen» وثلاثاً بـ«nicht dürfen».",
+   "start": 810.86,
+   "end": 818.42
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Rechts fahren, links überholen» laut.",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «سيروا على اليمين، وتجاوزوا من اليسار» بصوت عالٍ.",
+   "start": 818.77,
+   "end": 825.49
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 825.84,
+   "end": 831.68
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 832.03,
+   "end": 837.27
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 837.62,
+   "end": 842.94
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge hat Anna ihre praktische Prüfung, und im Auto sitzt ein Fremder.",
+   "ar": "في الحلقة القادمة تخضع آنا لاختبارها العملي، وفي السيارة يجلس شخص غريب.",
+   "start": 843.29,
+   "end": 849.21
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 849.56,
+   "end": 854.2
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 854.55,
+   "end": 860.27
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 860.62,
+   "end": 864.98
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau B1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتوسط الأول.",
+   "start": 865.33,
+   "end": 869.77
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 870.12,
+   "end": 873.84
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 874.19,
+   "end": 879.63
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 879.98,
+   "end": 883.42
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 883.77,
+   "end": 887.21
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 195,
+  "ver": "156987d3",
+  "prefix": "de-b1-ep07"
+ }
+}
