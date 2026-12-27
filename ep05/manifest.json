@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep05",
+ "order": 5,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Der Führerschein",
+ "titleAr": "رخصة القيادة",
+ "durationSeconds": 910.17,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21141210,
+   "sha256": "b3da64eed5691d678aa611f6ec6bb6a428ce98cd91e1eb993d8753a74e22fefd"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14544153,
+   "sha256": "5fb270034d1cef9504ce23a6c0635f93aaa74c34aaaddeda265acc8113567e71"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11740510,
+   "sha256": "bac20c1835635ad6c80b9a1632a51b6d1137346b1fd5eea87ccd07500a7d7a5f"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 206,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 206,
+  "ver": "a4a23ccd",
+  "prefix": "de-b1-ep05"
+ },
+ "arVtt": "ep05.ar.vtt",
+ "arVttBytes": 19257,
+ "arVttSha256": "7c36499daf2dd55e848ef95ac97bed77af8bde39e8ec65d86827371789f1a454",
+ "arabicLatinLines": []
+}

@@ -1,0 +1,1704 @@
+{
+ "id": "de-b1-ep05",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 5,
+ "titleEn": "Der Führerschein",
+ "titleAr": "رخصة القيادة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 910.17,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep05/720.mp4",
+   "bytes": 21141210,
+   "producerVerified": false,
+   "sha256": "b3da64eed5691d678aa611f6ec6bb6a428ce98cd91e1eb993d8753a74e22fefd"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep05/480.mp4",
+   "bytes": 14544153,
+   "producerVerified": false,
+   "sha256": "5fb270034d1cef9504ce23a6c0635f93aaa74c34aaaddeda265acc8113567e71"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep05/240.mp4",
+   "bytes": 11740510,
+   "producerVerified": false,
+   "sha256": "bac20c1835635ad6c80b9a1632a51b6d1137346b1fd5eea87ccd07500a7d7a5f"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep05/ep05.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.96
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau B1, Folge fünf.",
+   "ar": "هذا المستوى المتوسط الأول، الحلقة الخامسة.",
+   "start": 7.31,
+   "end": 10.83
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna will den Führerschein machen. Aber zuerst kommt die Theorie.",
+   "ar": "تريد آنا أن تحصل على رخصة القيادة. لكن أولاً يأتي الاختبار النظري.",
+   "start": 11.18,
+   "end": 16.06
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Über tausend Fragen, und viele Wörter, die sie noch nie gehört hat.",
+   "ar": "أكثر من ألف سؤال، وكلمات كثيرة لم تسمعها من قبل.",
+   "start": 16.41,
+   "end": 21.85
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Der Führerschein».",
+   "ar": "القصة عنوانها «رخصة القيادة».",
+   "start": 22.2,
+   "end": 25.16
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas hilft ihr beim Üben, und am Ende sitzt sie zum ersten Mal am Steuer.",
+   "ar": "يساعدها يوناس في التمرين، وفي النهاية تجلس خلف المقود لأول مرة.",
+   "start": 25.51,
+   "end": 32.07
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 32.42,
+   "end": 38.62
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 38.97,
+   "end": 45.33
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 45.68,
+   "end": 51.24
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 52.24,
+   "end": 54.92
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Jonas, ich habe mich in einer Fahrschule angemeldet.",
+   "ar": "يوناس، سجّلت في مدرسة لتعليم القيادة.",
+   "start": 55.27,
+   "end": 59.23
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Endlich! Du sprichst seit einem Jahr davon.",
+   "ar": "أخيراً! تتحدثين عن ذلك منذ سنة.",
+   "start": 59.58,
+   "end": 62.9
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Ich weiß. Aber ich hatte Angst.",
+   "ar": "أعرف. لكنني كنت خائفة.",
+   "start": 63.25,
+   "end": 66.01
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Wovor?",
+   "ar": "من ماذا؟",
+   "start": 66.36,
+   "end": 67.44
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Vor der Theorie. Über tausend Fragen.",
+   "ar": "من النظري. أكثر من ألف سؤال.",
+   "start": 67.79,
+   "end": 71.27
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Über tausend? Wirklich?",
+   "ar": "أكثر من ألف؟ حقاً؟",
+   "start": 71.62,
+   "end": 74.5
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Tausendneunhundert. Die Frau in der Fahrschule hat es gesagt.",
+   "ar": "ألف وتسعمئة. قالتها المرأة في المدرسة.",
+   "start": 74.85,
+   "end": 79.93
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Und wie viele musst du wissen?",
+   "ar": "وكم يجب أن تعرفي؟",
+   "start": 80.28,
+   "end": 82.84
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Alle. Aber in der Prüfung kommen nur dreißig.",
+   "ar": "كلها. لكن في الاختبار تأتي ثلاثون فقط.",
+   "start": 83.19,
+   "end": 86.91
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Dreißig von tausendneunhundert. Das klingt machbar.",
+   "ar": "ثلاثون من ألف وتسعمئة. هذا يبدو ممكناً.",
+   "start": 87.26,
+   "end": 92.06
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Man muss einundzwanzig von dreißig richtig haben.",
+   "ar": "يجب أن يكون واحد وعشرون من ثلاثين صحيحة.",
+   "start": 92.41,
+   "end": 96.09
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Und die Wörter? Sind sie schwer?",
+   "ar": "والكلمات؟ هل هي صعبة؟",
+   "start": 96.44,
+   "end": 99.48
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Sehr schwer. «Vorfahrt», «Bremsweg», «Verkehrszeichen».",
+   "ar": "صعبة جداً. «أولوية المرور»، و«مسافة الفرملة»، و«علامات المرور».",
+   "start": 99.83,
+   "end": 105.75
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Vorfahrt heißt: wer zuerst fahren darf.",
+   "ar": "أولوية المرور تعني: من يحق له المرور أولاً.",
+   "start": 106.1,
+   "end": 110.1
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Das weiß ich jetzt. Vor einer Woche nicht.",
+   "ar": "أعرف ذلك الآن. قبل أسبوع لا.",
+   "start": 110.45,
+   "end": 113.85
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Wie lernst du?",
+   "ar": "كيف تتعلمين؟",
+   "start": 114.2,
+   "end": 115.92
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Mit einer App. Jeden Abend eine Stunde.",
+   "ar": "بتطبيق. كل مساء ساعة.",
+   "start": 116.27,
+   "end": 119.83
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Jeden Abend? Auch nach der Arbeit?",
+   "ar": "كل مساء؟ حتى بعد العمل؟",
+   "start": 120.18,
+   "end": 123.22
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Auch nach der Arbeit. Ich bin müde, aber ich mache es.",
+   "ar": "حتى بعد العمل. أنا متعبة، لكنني أفعلها.",
+   "start": 123.57,
+   "end": 128.05
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Und der Unterricht?",
+   "ar": "والدروس؟",
+   "start": 128.4,
+   "end": 130.24
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Zweimal pro Woche. Der Lehrer erklärt die Regeln.",
+   "ar": "مرتين في الأسبوع. يشرح المدرّس القواعد.",
+   "start": 130.59,
+   "end": 136.11
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Verstehst du ihn?",
+   "ar": "هل تفهمينه؟",
+   "start": 136.46,
+   "end": 138.02
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Meistens. Er spricht langsam. Er ist geduldig.",
+   "ar": "في الغالب. يتحدث ببطء. إنه صبور.",
+   "start": 138.37,
+   "end": 143.17
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "en": "Das ist gut. Und was kostet alles?",
+   "ar": "هذا جيد. وكم يكلّف كل ذلك؟",
+   "start": 143.52,
+   "end": 146.84
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Zweitausend Euro. Vielleicht mehr.",
+   "ar": "ألفا يورو. ربما أكثر.",
+   "start": 147.19,
+   "end": 150.67
+  },
+  {
+   "n": 36,
+   "speaker": "Jonas",
+   "en": "Das ist viel Geld.",
+   "ar": "هذا مال كثير.",
+   "start": 151.02,
+   "end": 152.74
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Ja. Aber mit dem Auto finde ich eine bessere Arbeit.",
+   "ar": "نعم. لكن بالسيارة أجد عملاً أفضل.",
+   "start": 153.09,
+   "end": 157.17
+  },
+  {
+   "n": 38,
+   "speaker": "Jonas",
+   "en": "Dann ist es eine Investition.",
+   "ar": "إذاً هو استثمار.",
+   "start": 157.52,
+   "end": 160.04
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Eine Investition in mich. So habe ich es noch nicht gesehen.",
+   "ar": "استثمار في نفسي. لم أنظر إليه بهذه الطريقة من قبل.",
+   "start": 161.04,
+   "end": 165.84
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 166.19,
+   "end": 170.59
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Ich habe mich in einer Fahrschule angemeldet.",
+   "ar": "سجّلت في مدرسة لتعليم القيادة.",
+   "start": 170.94,
+   "end": 174.14
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Über tausend Fragen. In der Prüfung kommen dreißig.",
+   "ar": "أكثر من ألف سؤال. في الاختبار تأتي ثلاثون.",
+   "start": 174.49,
+   "end": 178.53
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Man muss einundzwanzig richtig haben.",
+   "ar": "يجب أن يكون واحد وعشرون صحيحة.",
+   "start": 178.88,
+   "end": 181.72
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Vorfahrt heißt: wer zuerst fahren darf.",
+   "ar": "أولوية المرور تعني: من يحق له المرور أولاً.",
+   "start": 182.07,
+   "end": 185.23
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Jeden Abend eine Stunde mit der App.",
+   "ar": "كل مساء ساعة مع التطبيق.",
+   "start": 185.58,
+   "end": 188.78
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "«Der Führerschein» ist das Dokument, mit dem man Auto fahren darf.",
+   "ar": "«der Führerschein» هو الوثيقة التي تسمح بقيادة السيارة.",
+   "start": 189.13,
+   "end": 193.45
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "«Bestehen» heißt: den Test schaffen. «Durchfallen» heißt: nicht schaffen.",
+   "ar": "«bestehen» تعني: ينجح في الاختبار. و«durchfallen» تعني: لا ينجح.",
+   "start": 193.8,
+   "end": 199.56
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Mit dem Auto finde ich eine bessere Arbeit.",
+   "ar": "بالسيارة أجد عملاً أفضل.",
+   "start": 199.91,
+   "end": 203.71
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Eine Investition in mich.",
+   "ar": "استثمار في نفسي.",
+   "start": 204.71,
+   "end": 207.31
+  },
+  {
+   "n": 50,
+   "speaker": "Jonas",
+   "en": "Und? Wie war der Test heute?",
+   "ar": "وماذا؟ كيف كان الاختبار اليوم؟",
+   "start": 207.66,
+   "end": 210.02
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Ich habe durchgefallen. Neunzehn von dreißig.",
+   "ar": "لم أنجح. تسعة عشر من ثلاثين.",
+   "start": 210.37,
+   "end": 214.41
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Wie viele brauchst du?",
+   "ar": "كم تحتاجين؟",
+   "start": 214.76,
+   "end": 216.44
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Einundzwanzig. Zwei Punkte fehlen.",
+   "ar": "واحد وعشرون. ينقصني نقطتان.",
+   "start": 216.79,
+   "end": 219.83
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "Zwei Punkte. Das ist nichts.",
+   "ar": "نقطتان. هذا لا شيء.",
+   "start": 220.18,
+   "end": 222.86
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Es fühlt sich viel an.",
+   "ar": "أشعر أنه كثير.",
+   "start": 223.21,
+   "end": 225.25
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Welche Fragen waren falsch?",
+   "ar": "أي أسئلة كانت خاطئة؟",
+   "start": 225.6,
+   "end": 228.44
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Drei über den Bremsweg. Und zwei über die Autobahn.",
+   "ar": "ثلاثة عن مسافة الفرملة. واثنان عن الطريق السريع.",
+   "start": 228.79,
+   "end": 233.87
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Bremsweg kann man rechnen. Zeig mir die Formel.",
+   "ar": "مسافة الفرملة يمكن حسابها. أريني الصيغة.",
+   "start": 234.22,
+   "end": 238.26
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "«Geschwindigkeit durch zehn, mal Geschwindigkeit durch zehn.»",
+   "ar": "«السرعة مقسومة على عشرة، مضروبة في السرعة مقسومة على عشرة.»",
+   "start": 238.61,
+   "end": 243.33
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Bei fünfzig Stundenkilometern?",
+   "ar": "عند خمسين كيلومتراً في الساعة؟",
+   "start": 243.68,
+   "end": 246.4
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Fünf mal fünf. Fünfundzwanzig Meter.",
+   "ar": "خمسة في خمسة. خمسة وعشرون متراً.",
+   "start": 246.75,
+   "end": 250.67
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Richtig. Und bei hundert?",
+   "ar": "صحيح. وعند مئة؟",
+   "start": 251.02,
+   "end": 253.5
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Zehn mal zehn. Hundert Meter.",
+   "ar": "عشرة في عشرة. مئة متر.",
+   "start": 253.85,
+   "end": 257.17
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Siehst du. Das kannst du jetzt.",
+   "ar": "أرأيت؟ تعرفين ذلك الآن.",
+   "start": 257.52,
+   "end": 260.0
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Aber in der Prüfung habe ich es vergessen.",
+   "ar": "لكنني نسيت ذلك في الاختبار.",
+   "start": 260.35,
+   "end": 263.59
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Weil du nervös warst. Nicht weil du es nicht weißt.",
+   "ar": "لأنك كنت متوترة. لا لأنك لا تعرفين.",
+   "start": 263.94,
+   "end": 267.54
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Wie übe ich das?",
+   "ar": "كيف أتمرن على ذلك؟",
+   "start": 267.89,
+   "end": 269.93
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Je mehr du übst, desto ruhiger wirst du.",
+   "ar": "كلما تمرنت أكثر، أصبحت أهدأ.",
+   "start": 270.28,
+   "end": 273.6
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Je mehr ich übe, desto ruhiger werde ich.",
+   "ar": "كلما تمرنت أكثر، أصبحت أهدأ.",
+   "start": 273.95,
+   "end": 277.87
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Genau so. Und mach den Test jeden Abend.",
+   "ar": "بالضبط هكذا. واجعلي الاختبار كل مساء.",
+   "start": 278.22,
+   "end": 282.54
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Jeden Abend. Auch heute?",
+   "ar": "كل مساء. حتى اليوم؟",
+   "start": 282.89,
+   "end": 285.65
+  },
+  {
+   "n": 72,
+   "speaker": "Jonas",
+   "en": "Gerade heute. Nach einem Fehler lernt man am meisten.",
+   "ar": "اليوم خاصة. بعد الخطأ يتعلم المرء أكثر شيء.",
+   "start": 286.0,
+   "end": 290.64
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Dann mache ich den Test jetzt noch einmal.",
+   "ar": "إذاً سأجري الاختبار الآن مرة أخرى.",
+   "start": 290.99,
+   "end": 293.67
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Und morgen?",
+   "ar": "وغداً؟",
+   "start": 294.02,
+   "end": 295.54
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Morgen sage ich dir das Ergebnis.",
+   "ar": "غداً سأخبرك بالنتيجة.",
+   "start": 296.54,
+   "end": 299.18
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 299.53,
+   "end": 303.89
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Ich habe durchgefallen. Neunzehn von dreißig.",
+   "ar": "لم أنجح. تسعة عشر من ثلاثين.",
+   "start": 304.24,
+   "end": 308.36
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Zwei Punkte fehlen.",
+   "ar": "تنقصني نقطتان.",
+   "start": 308.71,
+   "end": 310.55
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Drei Fragen waren über den Bremsweg.",
+   "ar": "ثلاثة أسئلة كانت عن مسافة الفرملة.",
+   "start": 310.9,
+   "end": 314.06
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Bei fünfzig Stundenkilometern sind es fünfundzwanzig Meter.",
+   "ar": "عند خمسين كيلومتراً في الساعة تكون خمسة وعشرين متراً.",
+   "start": 314.41,
+   "end": 319.33
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Ich habe es vergessen, weil ich nervös war.",
+   "ar": "نسيته لأنني كنت متوترة.",
+   "start": 319.68,
+   "end": 322.76
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "«Der Bremsweg» ist die Strecke, die ein Auto zum Halten braucht.",
+   "ar": "«der Bremsweg» هي المسافة التي تحتاجها السيارة للتوقف.",
+   "start": 323.11,
+   "end": 328.47
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "«Je ... desto» verbindet zwei Veränderungen.",
+   "ar": "«je ... desto» تربط تغيرين.",
+   "start": 328.82,
+   "end": 332.98
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Je mehr du übst, desto ruhiger wirst du.",
+   "ar": "كلما تمرنت أكثر، أصبحت أهدأ.",
+   "start": 333.33,
+   "end": 337.05
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Nach einem Fehler lernt man am meisten.",
+   "ar": "بعد الخطأ يتعلم المرء أكثر شيء.",
+   "start": 338.05,
+   "end": 341.65
+  },
+  {
+   "n": 86,
+   "speaker": "Jonas",
+   "en": "Und? Wie war die erste Fahrstunde?",
+   "ar": "وماذا؟ كيف كان أول درس قيادة؟",
+   "start": 342.0,
+   "end": 345.04
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Ich habe gezittert. Am ganzen Körper.",
+   "ar": "كنت أرتجف. في كل جسدي.",
+   "start": 345.39,
+   "end": 348.59
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "Das machen alle.",
+   "ar": "الجميع يفعل ذلك.",
+   "start": 348.94,
+   "end": 350.34
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Der Fahrlehrer hat gesagt: «Atmen Sie. Und schauen Sie weit nach vorne.»",
+   "ar": "قال مدرّب القيادة: «تنفسوا. وانظروا بعيداً إلى الأمام.»",
+   "start": 350.69,
+   "end": 356.77
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Guter Rat.",
+   "ar": "نصيحة جيدة.",
+   "start": 357.12,
+   "end": 358.56
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Dann habe ich den Motor gestartet. Und das Auto ist gesprungen.",
+   "ar": "ثم شغّلت المحرك. فقفزت السيارة.",
+   "start": 358.91,
+   "end": 364.07
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Gesprungen?",
+   "ar": "قفزت؟",
+   "start": 364.42,
+   "end": 365.82
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Ich habe die Kupplung zu schnell kommen lassen. Er hat gelacht.",
+   "ar": "أفلتّ الدبرياج بسرعة. فضحك.",
+   "start": 366.17,
+   "end": 370.97
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 371.32,
+   "end": 372.28
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Dann sind wir gefahren. Zwanzig Minuten, ganz langsam.",
+   "ar": "ثم قدنا. عشرين دقيقة، ببطء شديد.",
+   "start": 372.63,
+   "end": 377.99
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Auf der Straße?",
+   "ar": "على الطريق؟",
+   "start": 378.34,
+   "end": 380.06
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "In einer ruhigen Straße. Mit dreißig.",
+   "ar": "في شارع هادئ. بسرعة ثلاثين.",
+   "start": 380.41,
+   "end": 384.53
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Und du hast es geschafft.",
+   "ar": "وقد نجحتِ.",
+   "start": 384.88,
+   "end": 386.72
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Ich habe angehalten. Ohne zu springen.",
+   "ar": "توقفت. دون أن تقفز السيارة.",
+   "start": 387.07,
+   "end": 390.43
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Das ist ein Fortschritt.",
+   "ar": "هذا تقدم.",
+   "start": 390.78,
+   "end": 392.58
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Der Lehrer hat gesagt: «Sie haben gute Augen.»",
+   "ar": "قال المدرّب: «لديكم عيون جيدة.»",
+   "start": 392.93,
+   "end": 397.25
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Was heißt das?",
+   "ar": "ماذا يعني ذلك؟",
+   "start": 397.6,
+   "end": 399.12
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Ich sehe früh, was passiert. Das ist wichtig beim Fahren.",
+   "ar": "أرى مبكراً ما يحدث. هذا مهم في القيادة.",
+   "start": 399.47,
+   "end": 403.43
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Und wann ist die Theorieprüfung?",
+   "ar": "ومتى الاختبار النظري؟",
+   "start": 403.78,
+   "end": 406.46
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "In drei Wochen. Ich habe den Termin heute gebucht.",
+   "ar": "بعد ثلاثة أسابيع. حجزت الموعد اليوم.",
+   "start": 406.81,
+   "end": 410.57
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Drei Wochen. Das reicht.",
+   "ar": "ثلاثة أسابيع. هذا يكفي.",
+   "start": 410.92,
+   "end": 413.24
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Ich hoffe es. Ich übe jeden Tag.",
+   "ar": "آمل ذلك. أتمرن كل يوم.",
+   "start": 413.59,
+   "end": 416.43
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Und wenn du durchfällst?",
+   "ar": "وإذا لم تنجحي؟",
+   "start": 416.78,
+   "end": 419.14
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Dann mache ich es noch einmal. Ich habe keine Angst mehr davor.",
+   "ar": "حينها سأفعلها مرة أخرى. لم أعد أخاف من ذلك.",
+   "start": 419.49,
+   "end": 423.81
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Das ist die größte Veränderung, Anna.",
+   "ar": "هذا أكبر تغيير يا آنا.",
+   "start": 424.16,
+   "end": 427.16
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Vor einem Jahr hätte ich nicht einmal gefragt, wie es geht.",
+   "ar": "قبل سنة لم أكن أسأل حتى كيف يكون الأمر.",
+   "start": 427.51,
+   "end": 431.23
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Und jetzt sitzt du am Steuer.",
+   "ar": "والآن تجلسين خلف المقود.",
+   "start": 431.58,
+   "end": 434.14
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Langsam. Aber ich sitze.",
+   "ar": "ببطء. لكنني أجلس.",
+   "start": 435.14,
+   "end": 437.9
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 438.25,
+   "end": 442.17
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Ich habe gezittert. Am ganzen Körper.",
+   "ar": "كنت أرتجف. في كل جسدي.",
+   "start": 442.52,
+   "end": 445.8
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Atmen Sie. Und schauen Sie weit nach vorne.",
+   "ar": "تنفسوا. وانظروا بعيداً إلى الأمام.",
+   "start": 446.15,
+   "end": 449.71
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Ich habe den Motor gestartet.",
+   "ar": "شغّلت المحرك.",
+   "start": 450.06,
+   "end": 452.66
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Wir sind zwanzig Minuten ganz langsam gefahren.",
+   "ar": "قدنا عشرين دقيقة ببطء شديد.",
+   "start": 453.01,
+   "end": 457.33
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Sie haben gute Augen.",
+   "ar": "لديكم عيون جيدة.",
+   "start": 457.68,
+   "end": 459.64
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "«Zittern» heißt: der Körper bewegt sich, weil man Angst hat.",
+   "ar": "«zittern» تعني: يتحرك الجسم لأن الإنسان خائف.",
+   "start": 459.99,
+   "end": 464.59
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "«Der Fahrlehrer» ist der Mann, der das Fahren beibringt.",
+   "ar": "«der Fahrlehrer» هو من يعلّم القيادة.",
+   "start": 464.94,
+   "end": 469.26
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "In drei Wochen ist die Theorieprüfung.",
+   "ar": "بعد ثلاثة أسابيع الاختبار النظري.",
+   "start": 469.61,
+   "end": 472.77
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Langsam. Aber ich sitze.",
+   "ar": "ببطء. لكنني أجلس.",
+   "start": 473.77,
+   "end": 476.33
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 476.68,
+   "end": 481.84
+  },
+  {
+   "n": 125,
+   "speaker": "Jonas",
+   "en": "Wie viele Fragen gibt es in der Theorie?",
+   "ar": "كم سؤالاً في النظري؟",
+   "start": 482.19,
+   "end": 485.07
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Tausendneunhundert. In der Prüfung kommen dreißig.",
+   "ar": "ألف وتسعمئة. في الاختبار تأتي ثلاثون.",
+   "start": 485.42,
+   "end": 489.34
+  },
+  {
+   "n": 127,
+   "speaker": "Jonas",
+   "en": "Wie viele Punkte braucht Anna?",
+   "ar": "كم نقطة تحتاج آنا؟",
+   "start": 489.69,
+   "end": 492.53
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Einundzwanzig von dreißig.",
+   "ar": "واحد وعشرون من ثلاثين.",
+   "start": 492.88,
+   "end": 495.6
+  },
+  {
+   "n": 129,
+   "speaker": "Jonas",
+   "en": "Wann ist die Theorieprüfung?",
+   "ar": "متى الاختبار النظري؟",
+   "start": 495.95,
+   "end": 497.99
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "In drei Wochen.",
+   "ar": "بعد ثلاثة أسابيع.",
+   "start": 498.99,
+   "end": 500.51
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 500.86,
+   "end": 503.5
+  },
+  {
+   "n": 132,
+   "speaker": "Jonas",
+   "en": "Wie viele Fragen gibt es in der Theorie?",
+   "ar": "كم سؤالاً في النظري؟",
+   "start": 503.85,
+   "end": 506.77
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Tausendneunhundert. In der Prüfung kommen dreißig.",
+   "ar": "ألف وتسعمئة. في الاختبار تأتي ثلاثون.",
+   "start": 507.12,
+   "end": 511.0
+  },
+  {
+   "n": 134,
+   "speaker": "Jonas",
+   "en": "Wie viele Punkte braucht Anna?",
+   "ar": "كم نقطة تحتاج آنا؟",
+   "start": 511.35,
+   "end": 513.99
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Einundzwanzig von dreißig.",
+   "ar": "واحد وعشرون من ثلاثين.",
+   "start": 514.34,
+   "end": 516.94
+  },
+  {
+   "n": 136,
+   "speaker": "Jonas",
+   "en": "Wann ist die Theorieprüfung?",
+   "ar": "متى الاختبار النظري؟",
+   "start": 517.29,
+   "end": 519.61
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "In drei Wochen.",
+   "ar": "بعد ثلاثة أسابيع.",
+   "start": 520.61,
+   "end": 522.25
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 522.6,
+   "end": 527.72
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Warum macht Anna den Führerschein? Ihre Runde.",
+   "ar": "لماذا تحصل آنا على الرخصة؟ دوركم.",
+   "start": 528.07,
+   "end": 531.67
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Weil sie mit dem Auto eine bessere Arbeit findet.",
+   "ar": "لأنها بالسيارة تجد عملاً أفضل.",
+   "start": 537.35,
+   "end": 541.15
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Wie oft übt sie?",
+   "ar": "كم مرة تتمرن؟",
+   "start": 541.5,
+   "end": 543.78
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Jeden Abend eine Stunde.",
+   "ar": "كل مساء ساعة.",
+   "start": 544.13,
+   "end": 547.05
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Was war in der ersten Fahrstunde schwer? Ihre Runde.",
+   "ar": "ما كان صعباً في أول درس قيادة؟ دوركم.",
+   "start": 547.4,
+   "end": 551.8
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Die Kupplung und das Zittern.",
+   "ar": "الدبرياج والارتجاف.",
+   "start": 557.48,
+   "end": 559.88
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Was hat der Fahrlehrer gelobt? Ihre Runde.",
+   "ar": "ماذا أثنى مدرّب القيادة؟ دوركم.",
+   "start": 560.23,
+   "end": 563.95
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Ihre Augen. Sie sieht früh, was passiert.",
+   "ar": "عينيها. إنها ترى مبكراً ما يحدث.",
+   "start": 564.95,
+   "end": 568.55
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: «je ... desto» und «hätte». Hört die Beispiele.",
+   "ar": "نقطة أخيرة: «je ... desto» و«hätte». استمعوا إلى الأمثلة.",
+   "start": 568.9,
+   "end": 575.34
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Je mehr ich übe, desto ruhiger werde ich.",
+   "ar": "كلما تمرنت أكثر، أصبحت أهدأ.",
+   "start": 575.69,
+   "end": 579.65
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Je länger ich warte, desto teurer wird es.",
+   "ar": "كلما انتظرت أطول، أصبح أغلى.",
+   "start": 580.0,
+   "end": 583.64
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Vor einem Jahr hätte ich nicht gefragt.",
+   "ar": "قبل سنة لم كنت أسأل.",
+   "start": 583.99,
+   "end": 586.71
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "«Je» steht am Anfang mit dem Verb am Ende, «desto» beginnt den zweiten Teil.",
+   "ar": "«je» تأتي في البداية والفعل في النهاية، و«desto» تبدأ الجزء الثاني.",
+   "start": 587.06,
+   "end": 592.7
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "«Hätte» ist der Konjunktiv von «haben»: was wäre gewesen?",
+   "ar": "«hätte» هي صيغة الشرط من «haben»: ماذا كان سيكون؟",
+   "start": 593.05,
+   "end": 597.61
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Achtung: «hätte» klingt höflicher und weicher als «habe».",
+   "ar": "انتبهوا: «hätte» أكثر تهذيباً ولطفاً من «habe».",
+   "start": 598.61,
+   "end": 603.61
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 603.96,
+   "end": 608.84
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Ich habe mich in einer Fahrschule angemeldet.",
+   "ar": "سجّلت في مدرسة لتعليم القيادة.",
+   "start": 609.19,
+   "end": 612.35
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "In der Prüfung kommen dreißig Fragen.",
+   "ar": "في الاختبار تأتي ثلاثون سؤالاً.",
+   "start": 612.7,
+   "end": 615.62
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Ich habe durchgefallen. Zwei Punkte fehlen.",
+   "ar": "لم أنجح. تنقصني نقطتان.",
+   "start": 615.97,
+   "end": 619.25
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Je mehr ich übe, desto ruhiger werde ich.",
+   "ar": "كلما تمرنت أكثر، أصبحت أهدأ.",
+   "start": 619.6,
+   "end": 623.56
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Ich habe den Motor gestartet.",
+   "ar": "شغّلت المحرك.",
+   "start": 623.91,
+   "end": 626.75
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Sie haben gute Augen.",
+   "ar": "لديكم عيون جيدة.",
+   "start": 627.1,
+   "end": 629.14
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "In drei Wochen ist die Theorieprüfung.",
+   "ar": "بعد ثلاثة أسابيع الاختبار النظري.",
+   "start": 629.49,
+   "end": 632.25
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Ich habe keine Angst mehr davor.",
+   "ar": "لم أعد أخاف من ذلك.",
+   "start": 633.25,
+   "end": 635.61
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über Prüfungen.",
+   "ar": "التمرين الأخير: ست جمل عن الاختبارات.",
+   "start": 635.96,
+   "end": 639.8
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Ich lerne jeden Abend eine Stunde.",
+   "ar": "أتعلم كل مساء ساعة.",
+   "start": 640.15,
+   "end": 643.15
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Vor der Prüfung bin ich immer nervös.",
+   "ar": "قبل الاختبار أكون متوتراً دائماً.",
+   "start": 643.5,
+   "end": 646.46
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Je ruhiger ich bin, desto besser sind meine Antworten.",
+   "ar": "كلما كنت أهدأ، كانت إجاباتي أفضل.",
+   "start": 646.81,
+   "end": 651.21
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Beim ersten Mal habe ich es nicht geschafft.",
+   "ar": "في المرة الأولى لم أنجح.",
+   "start": 651.56,
+   "end": 654.36
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Beim zweiten Mal hat es geklappt.",
+   "ar": "في المرة الثانية نجح الأمر.",
+   "start": 654.71,
+   "end": 657.55
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Ein Fehler ist kein Ende.",
+   "ar": "الخطأ ليس نهاية.",
+   "start": 658.55,
+   "end": 661.11
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وستكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 661.46,
+   "end": 667.14
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich habe mich in einer Fahrschule angemeldet.",
+   "ar": "الجملة الأولى: سجّلت في مدرسة لتعليم القيادة.",
+   "start": 667.49,
+   "end": 672.41
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe mich in einer Fahrschule angemeldet. Ihre Runde.",
+   "ar": "ومرة أخرى: سجّلت في مدرسة لتعليم القيادة. دوركم.",
+   "start": 672.76,
+   "end": 678.76
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Nummer zwei. In der Prüfung kommen dreißig Fragen.",
+   "ar": "الجملة الثانية: في الاختبار تأتي ثلاثون سؤالاً.",
+   "start": 684.44,
+   "end": 688.92
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Noch einmal: In der Prüfung kommen dreißig Fragen. Ihre Runde.",
+   "ar": "ومرة أخرى: في الاختبار تأتي ثلاثون سؤالاً. دوركم.",
+   "start": 689.27,
+   "end": 694.87
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Nummer drei. Ich habe durchgefallen.",
+   "ar": "الجملة الثالثة: لم أنجح.",
+   "start": 700.55,
+   "end": 703.83
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe durchgefallen. Ihre Runde.",
+   "ar": "ومرة أخرى: لم أنجح. دوركم.",
+   "start": 704.18,
+   "end": 709.7
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Nummer vier. Zwei Punkte fehlen.",
+   "ar": "الجملة الرابعة: تنقصني نقطتان.",
+   "start": 715.38,
+   "end": 718.74
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Noch einmal: Zwei Punkte fehlen. Ihre Runde.",
+   "ar": "ومرة أخرى: تنقصني نقطتان. دوركم.",
+   "start": 719.09,
+   "end": 723.49
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Je mehr ich übe, desto ruhiger werde ich.",
+   "ar": "الجملة الخامسة: كلما تمرنت أكثر، أصبحت أهدأ.",
+   "start": 729.17,
+   "end": 734.69
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Noch einmal: Je mehr ich übe, desto ruhiger werde ich. Ihre Runde.",
+   "ar": "ومرة أخرى: كلما تمرنت أكثر، أصبحت أهدأ. دوركم.",
+   "start": 735.04,
+   "end": 741.48
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Ich habe den Motor gestartet.",
+   "ar": "الجملة السادسة: شغّلت المحرك.",
+   "start": 747.16,
+   "end": 750.76
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe den Motor gestartet. Ihre Runde.",
+   "ar": "ومرة أخرى: شغّلت المحرك. دوركم.",
+   "start": 751.11,
+   "end": 756.87
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Wir sind ganz langsam gefahren.",
+   "ar": "الجملة السابعة: قدنا ببطء شديد.",
+   "start": 762.55,
+   "end": 766.67
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wir sind ganz langsam gefahren. Ihre Runde.",
+   "ar": "ومرة أخرى: قدنا ببطء شديد. دوركم.",
+   "start": 767.02,
+   "end": 773.42
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Nummer acht. Sie haben gute Augen.",
+   "ar": "الجملة الثامنة: لديكم عيون جيدة.",
+   "start": 779.1,
+   "end": 782.18
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Noch einmal: Sie haben gute Augen. Ihre Runde.",
+   "ar": "ومرة أخرى: لديكم عيون جيدة. دوركم.",
+   "start": 782.53,
+   "end": 786.93
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Nummer neun. In drei Wochen ist die Theorieprüfung.",
+   "ar": "الجملة التاسعة: بعد ثلاثة أسابيع الاختبار النظري.",
+   "start": 792.61,
+   "end": 797.13
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Noch einmal: In drei Wochen ist die Theorieprüfung. Ihre Runde.",
+   "ar": "ومرة أخرى: بعد ثلاثة أسابيع الاختبار النظري. دوركم.",
+   "start": 797.48,
+   "end": 803.32
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Ein Fehler ist kein Ende.",
+   "ar": "الجملة العاشرة: الخطأ ليس نهاية.",
+   "start": 809.0,
+   "end": 813.12
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ein Fehler ist kein Ende. Ihre Runde.",
+   "ar": "ومرة أخرى: الخطأ ليس نهاية. دوركم.",
+   "start": 814.12,
+   "end": 818.64
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 824.32,
+   "end": 826.96
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über eine Prüfung, die ihr gemacht habt.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن اختبار خضتموه.",
+   "start": 827.31,
+   "end": 833.15
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit «je ... desto».",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل بـ«je ... desto».",
+   "start": 833.5,
+   "end": 838.86
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Je mehr ich übe, desto ruhiger werde ich» laut.",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «كلما تمرنت أكثر، أصبحت أهدأ» بصوت عالٍ.",
+   "start": 839.21,
+   "end": 846.73
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 847.08,
+   "end": 853.0
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 853.35,
+   "end": 858.07
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 858.42,
+   "end": 863.22
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge hat Anna ihre Theorieprüfung, und sie muss eine halbe Stunde warten.",
+   "ar": "في الحلقة القادمة تخضع آنا لاختبارها النظري، وعليها أن تنتظر نصف ساعة.",
+   "start": 863.57,
+   "end": 870.21
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 870.56,
+   "end": 875.24
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 875.59,
+   "end": 881.39
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 881.74,
+   "end": 887.42
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau B1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتوسط الأول.",
+   "start": 887.77,
+   "end": 892.13
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 892.48,
+   "end": 896.4
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 896.75,
+   "end": 901.55
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 901.9,
+   "end": 906.66
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 907.01,
+   "end": 910.17
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 206,
+  "ver": "a4a23ccd",
+  "prefix": "de-b1-ep05"
+ }
+}
