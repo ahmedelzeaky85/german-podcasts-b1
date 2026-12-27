@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep02",
+ "order": 2,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Die Besprechung",
+ "titleAr": "الاجتماع",
+ "durationSeconds": 917.33,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21238706,
+   "sha256": "1f0973634da43296140bf83a608eaf3f7d75b1e29093fe66b4755c19771d2993"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14642267,
+   "sha256": "0c4b7f5f05a5f2c7ab86dde14ec2f19e88c26501ecd889ee58ce47ed3613af8b"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11753631,
+   "sha256": "07f450014eb2a56290fe7ef98ba8910ee944c27b34ccbc886280c94d4ed0be6e"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 207,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 207,
+  "ver": "85611bf1",
+  "prefix": "de-b1-ep02"
+ },
+ "arVtt": "ep02.ar.vtt",
+ "arVttBytes": 19308,
+ "arVttSha256": "4177b3897014252dd6eac814f99774b51dd5cb591b7f4537614e3d31f2a4219d",
+ "arabicLatinLines": []
+}
