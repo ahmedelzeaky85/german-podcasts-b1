@@ -1,0 +1,1674 @@
+{
+ "id": "de-b1-ep08",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 8,
+ "titleEn": "Die praktische Prüfung",
+ "titleAr": "الاختبار العملي",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 892.59,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.56
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau B1, Folge acht.",
+   "ar": "هذا المستوى المتوسط الأول، الحلقة الثامنة.",
+   "start": 6.91,
+   "end": 10.59
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Heute ist Annas praktische Prüfung. Im Auto sitzt ein Fremder.",
+   "ar": "اليوم اختبار آنا العملي. في السيارة يجلس شخص غريب.",
+   "start": 10.94,
+   "end": 15.78
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Der Prüfer sagt fast nichts. Und genau das macht Anna Angst.",
+   "ar": "الممتحن لا يقول شيئاً تقريباً. وهذا بالضبط ما يخيف آنا.",
+   "start": 16.13,
+   "end": 21.53
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die praktische Prüfung».",
+   "ar": "القصة عنوانها «الاختبار العملي».",
+   "start": 21.88,
+   "end": 25.72
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas ist am Telefon, und am Ende ruft sie ihn aus dem Auto an.",
+   "ar": "يوناس على الهاتف، وفي النهاية تتصل به من السيارة.",
+   "start": 26.07,
+   "end": 31.23
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 31.58,
+   "end": 36.94
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 37.29,
+   "end": 43.69
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 44.04,
+   "end": 49.16
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 50.16,
+   "end": 52.84
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Jonas, in zwanzig Minuten ist es so weit.",
+   "ar": "يوناس، بعد عشرين دقيقة يبدأ الأمر.",
+   "start": 53.19,
+   "end": 56.83
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Wie fühlst du dich?",
+   "ar": "كيف تشعرين؟",
+   "start": 57.18,
+   "end": 59.06
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Ruhiger als bei der Theorie. Ich weiß nicht, warum.",
+   "ar": "أهدأ من الاختبار النظري. لا أعرف لماذا.",
+   "start": 59.41,
+   "end": 63.45
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Weil du fahren kannst. Das ist kein Test mehr, das ist Übung.",
+   "ar": "لأنك تعرفين القيادة. لم يعد اختباراً، إنه تمرين.",
+   "start": 63.8,
+   "end": 68.12
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Der Prüfer ist ein Mann. Er hat nur «Guten Tag» gesagt.",
+   "ar": "الممتحن رجل. قال «نهاراً سعيداً» فقط.",
+   "start": 68.47,
+   "end": 73.67
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Das machen sie immer. Sie wollen sehen, wie du reagierst.",
+   "ar": "هم يفعلون ذلك دائماً. يريدون أن يروا كيف تتفاعلين.",
+   "start": 74.02,
+   "end": 77.74
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Der Fahrlehrer sitzt neben mir. Er darf nichts sagen.",
+   "ar": "مدرّب القيادة يجلس بجانبي. لا يجوز له أن يقول شيئاً.",
+   "start": 78.09,
+   "end": 81.89
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Nur bei Gefahr. Dann tritt er auf die Bremse.",
+   "ar": "إلا عند الخطر. حينها يضغط على الفرامل.",
+   "start": 82.24,
+   "end": 85.68
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Das macht mich noch nervöser.",
+   "ar": "هذا يجعلني أكثر توتراً.",
+   "start": 86.03,
+   "end": 87.99
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Nein. Es macht dich sicherer. Du bist nicht allein.",
+   "ar": "لا. هذا يجعلك أكثر أماناً. أنت لست وحدك.",
+   "start": 88.34,
+   "end": 92.42
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Fahren Sie wie immer. Ich sage Ihnen, wohin.»",
+   "ar": "قال: «قودوا كما تفعلون دائماً. سأخبركم إلى أين.»",
+   "start": 92.77,
+   "end": 97.57
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Und was musst du zeigen?",
+   "ar": "وماذا يجب أن تظهري؟",
+   "start": 97.92,
+   "end": 99.92
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Fahren in der Stadt, Vorfahrt, einparken und wenden.",
+   "ar": "القيادة في المدينة، وأولوية المرور، والركن، والاستدارة.",
+   "start": 100.27,
+   "end": 105.67
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Einparken ist das Schwerste.",
+   "ar": "الركن هو الأصعب.",
+   "start": 106.02,
+   "end": 108.38
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Ich habe es zwanzig Mal geübt. Zwanzig Mal.",
+   "ar": "تمرنت عليه عشرين مرة. عشرين مرة.",
+   "start": 108.73,
+   "end": 113.05
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Dann kannst du es.",
+   "ar": "إذاً تعرفينه.",
+   "start": 113.4,
+   "end": 114.8
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Und wenn ich einen Fehler mache?",
+   "ar": "وإذا أخطأت؟",
+   "start": 115.15,
+   "end": 117.51
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Ein kleiner Fehler ist nicht das Ende. Du machst weiter.",
+   "ar": "خطأ صغير ليس النهاية. تكملين.",
+   "start": 117.86,
+   "end": 121.94
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Woher weißt du das?",
+   "ar": "من أين تعرف ذلك؟",
+   "start": 122.29,
+   "end": 123.89
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Weil ich es auch gemacht habe. Zweimal.",
+   "ar": "لأنني فعلته أنا أيضاً. مرتين.",
+   "start": 124.24,
+   "end": 127.92
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Du bist zweimal durchgefallen?",
+   "ar": "رسبت مرتين؟",
+   "start": 128.27,
+   "end": 130.99
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Einmal. Und beim zweiten Mal hat es geklappt.",
+   "ar": "مرة واحدة. وفي المرة الثانية نجح الأمر.",
+   "start": 131.34,
+   "end": 135.58
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Das hast du mir nie erzählt.",
+   "ar": "لم تخبرني بذلك أبداً.",
+   "start": 135.93,
+   "end": 138.25
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "en": "Jetzt weißt du es. Und jetzt geh fahren.",
+   "ar": "الآن تعرفين. والآن اذهبي وقدي.",
+   "start": 139.25,
+   "end": 142.33
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 142.68,
+   "end": 147.48
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Heute ist die praktische Prüfung.",
+   "ar": "اليوم الاختبار العملي.",
+   "start": 147.83,
+   "end": 150.59
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Der Prüfer sagt fast nichts.",
+   "ar": "الممتحن لا يقول شيئاً تقريباً.",
+   "start": 150.94,
+   "end": 153.42
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Fahren Sie wie immer. Ich sage Ihnen, wohin.",
+   "ar": "قودوا كما تفعلون دائماً. سأخبركم إلى أين.",
+   "start": 153.77,
+   "end": 156.89
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Fahren in der Stadt, Vorfahrt, einparken und wenden.",
+   "ar": "القيادة في المدينة، وأولوية المرور، والركن، والاستدارة.",
+   "start": 157.24,
+   "end": 162.32
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Ein kleiner Fehler ist nicht das Ende.",
+   "ar": "خطأ صغير ليس النهاية.",
+   "start": 162.67,
+   "end": 165.83
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "«Einparken» heißt: das Auto in eine Parklücke stellen.",
+   "ar": "«einparken» تعني: يضع السيارة في مكان الوقوف.",
+   "start": 166.18,
+   "end": 170.7
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "«Wenden» heißt: mit dem Auto umdrehen.",
+   "ar": "«wenden» تعني: يستدير بالسيارة.",
+   "start": 171.05,
+   "end": 174.69
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "«Die Vorfahrt» heißt: wer zuerst fahren darf.",
+   "ar": "«die Vorfahrt» تعني: من يحق له المرور أولاً.",
+   "start": 175.04,
+   "end": 179.2
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Ich habe es zwanzig Mal geübt.",
+   "ar": "تمرنت عليه عشرين مرة.",
+   "start": 180.2,
+   "end": 182.92
+  },
+  {
+   "n": 45,
+   "speaker": "Jonas",
+   "en": "Und? Wie war es?",
+   "ar": "وماذا؟ كيف كان؟",
+   "start": 183.27,
+   "end": 185.23
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Vierzig Minuten. Und er hat fast nichts gesagt.",
+   "ar": "أربعون دقيقة. ولم يقل شيئاً تقريباً.",
+   "start": 185.58,
+   "end": 189.66
+  },
+  {
+   "n": 47,
+   "speaker": "Jonas",
+   "en": "Was hat er gesagt?",
+   "ar": "وماذا قال؟",
+   "start": 190.01,
+   "end": 191.65
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "«Bitte nach links.» «Bitte rechts.» «Parken Sie dort.»",
+   "ar": "«إلى اليسار من فضلكم.» «إلى اليمين من فضلكم.» «اركنوا هناك.»",
+   "start": 192.0,
+   "end": 197.12
+  },
+  {
+   "n": 49,
+   "speaker": "Jonas",
+   "en": "Das ist alles?",
+   "ar": "هذا كل شيء؟",
+   "start": 197.47,
+   "end": 198.83
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Das ist alles. Und einmal: «Warum bremsen Sie?»",
+   "ar": "هذا كل شيء. ومرة واحدة: «لماذا تفرملون؟»",
+   "start": 199.18,
+   "end": 203.1
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "en": "Und was hast du gesagt?",
+   "ar": "وماذا قلتِ؟",
+   "start": 203.45,
+   "end": 205.33
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "«Da vorne ist ein Kind am Rand.» Er hat genickt.",
+   "ar": "«هناك طفل على الحافة.» فأومأ برأسه.",
+   "start": 205.68,
+   "end": 208.96
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Sehr gut. Das war eine gute Antwort.",
+   "ar": "جيد جداً. كانت إجابة جيدة.",
+   "start": 209.31,
+   "end": 212.59
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Dann kam die Kreuzung mit der Vorfahrt. Ich war zu schnell.",
+   "ar": "ثم جاء التقاطع مع أولوية المرور. كنت سريعة جداً.",
+   "start": 212.94,
+   "end": 217.18
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Was ist passiert?",
+   "ar": "ماذا حدث؟",
+   "start": 217.53,
+   "end": 219.37
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Ein Auto kam von rechts. Ich habe gebremst und gewartet.",
+   "ar": "جاءت سيارة من اليمين. فرملت وانتظرت.",
+   "start": 219.72,
+   "end": 224.64
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 224.99,
+   "end": 226.03
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Dann habe ich geschaut und bin gefahren. Er hat nichts gesagt.",
+   "ar": "ثم نظرت وسرت. لم يقل شيئاً.",
+   "start": 226.38,
+   "end": 231.34
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Nichts sagen ist gut.",
+   "ar": "عدم القول شيء جيد.",
+   "start": 231.69,
+   "end": 233.73
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Oder es ist schlecht. Ich weiß es nicht.",
+   "ar": "أو سيئ. لا أعرف.",
+   "start": 234.08,
+   "end": 237.0
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Weiter. Was kam dann?",
+   "ar": "أكمل. ثم ماذا؟",
+   "start": 237.35,
+   "end": 240.11
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Einparken. Zwischen zwei Autos. Ich habe dreimal korrigiert.",
+   "ar": "الركن. بين سيارتين. صححت ثلاث مرات.",
+   "start": 240.46,
+   "end": 245.86
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 246.21,
+   "end": 247.13
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Beim dritten Mal war es gerade. Er hat «Danke» gesagt.",
+   "ar": "في المرة الثالثة كان مستقيماً. قال «شكراً».",
+   "start": 247.48,
+   "end": 251.96
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "«Danke» ist besser als Schweigen.",
+   "ar": "«شكراً» أفضل من الصمت.",
+   "start": 252.31,
+   "end": 255.27
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Dann musste ich wenden. In einer engen Straße.",
+   "ar": "ثم كان عليّ أن أستدير. في شارع ضيق.",
+   "start": 255.62,
+   "end": 259.66
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Das ist schwer.",
+   "ar": "هذا صعب.",
+   "start": 260.01,
+   "end": 261.73
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Ich habe vorwärts, rückwärts, vorwärts gemacht. Zweimal.",
+   "ar": "فعلتها إلى الأمام، وإلى الخلف، وإلى الأمام. مرتين.",
+   "start": 262.08,
+   "end": 266.6
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Und er?",
+   "ar": "وهو؟",
+   "start": 266.95,
+   "end": 268.11
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Er hat auf sein Blatt geschrieben. Ich habe nichts gesehen.",
+   "ar": "كتب على ورقته. لم أر شيئاً.",
+   "start": 268.46,
+   "end": 272.54
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Dann kam die letzte Frage.",
+   "ar": "ثم جاء السؤال الأخير.",
+   "start": 272.89,
+   "end": 275.13
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Ja. Er hat gesagt: «Fahren Sie zurück. Und dann sagen Sie mir etwas.»",
+   "ar": "نعم. قال: «عودوا. ثم أخبروني بشيء.»",
+   "start": 275.48,
+   "end": 281.24
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Und was hast du gesagt?",
+   "ar": "وماذا قلتِ؟",
+   "start": 281.59,
+   "end": 283.35
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Ich war am Anfang sehr nervös. Jetzt bin ich müde, aber ich bin gut gefahren.»",
+   "ar": "قلت: «كنت متوترة جداً في البداية. الآن أنا متعبة، لكنني قدت جيداً.»",
+   "start": 283.7,
+   "end": 291.58
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Und er?",
+   "ar": "وهو؟",
+   "start": 291.93,
+   "end": 293.01
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Er hat gelacht. Zum ersten Mal.",
+   "ar": "ضحك. لأول مرة.",
+   "start": 294.01,
+   "end": 296.85
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 297.2,
+   "end": 301.28
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Vierzig Minuten. Und er hat fast nichts gesagt.",
+   "ar": "أربعون دقيقة. ولم يقل شيئاً تقريباً.",
+   "start": 301.63,
+   "end": 305.51
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Bitte nach links. Bitte rechts. Parken Sie dort.",
+   "ar": "إلى اليسار من فضلكم. إلى اليمين من فضلكم. اركنوا هناك.",
+   "start": 305.86,
+   "end": 311.98
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Da vorne ist ein Kind am Rand.",
+   "ar": "هناك طفل على الحافة.",
+   "start": 312.33,
+   "end": 314.41
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Ein Auto kam von rechts. Ich habe gebremst und gewartet.",
+   "ar": "جاءت سيارة من اليمين. فرملت وانتظرت.",
+   "start": 314.76,
+   "end": 319.4
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Beim dritten Mal war es gerade.",
+   "ar": "في المرة الثالثة كان مستقيماً.",
+   "start": 319.75,
+   "end": 322.19
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "«Bremsen» heißt: das Auto langsamer machen.",
+   "ar": "«bremsen» تعني: يجعل السيارة أبطأ.",
+   "start": 322.54,
+   "end": 326.46
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "«Korrigieren» heißt: einen Fehler ausbessern.",
+   "ar": "«korrigieren» تعني: يصحح خطأً.",
+   "start": 326.81,
+   "end": 330.81
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Ich bin gut gefahren.",
+   "ar": "قدت جيداً.",
+   "start": 331.16,
+   "end": 333.04
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Er hat gelacht. Zum ersten Mal.",
+   "ar": "ضحك. لأول مرة.",
+   "start": 334.04,
+   "end": 337.28
+  },
+  {
+   "n": 87,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 337.63,
+   "end": 338.71
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Dann sind wir angehalten. Und er hat geschrieben.",
+   "ar": "ثم توقفنا. وكتب.",
+   "start": 339.06,
+   "end": 342.9
+  },
+  {
+   "n": 89,
+   "speaker": "Jonas",
+   "en": "Wie lange?",
+   "ar": "كم من الوقت؟",
+   "start": 343.25,
+   "end": 344.61
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Zwei Minuten. Es waren die längsten zwei Minuten meines Lebens.",
+   "ar": "دقيقتان. كانتا أطول دقيقتين في حياتي.",
+   "start": 344.96,
+   "end": 350.96
+  },
+  {
+   "n": 91,
+   "speaker": "Jonas",
+   "en": "Und dann hat er gesprochen?",
+   "ar": "ثم تكلم؟",
+   "start": 351.31,
+   "end": 353.31
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Sie haben einen Fehler gemacht.»",
+   "ar": "قال: «لقد ارتكبتم خطأً.»",
+   "start": 353.66,
+   "end": 357.3
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 357.65,
+   "end": 358.61
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Mein Herz ist runtergefallen.",
+   "ar": "سقط قلبي.",
+   "start": 358.96,
+   "end": 361.28
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "en": "Weiter, Anna.",
+   "ar": "أكملي يا آنا.",
+   "start": 361.63,
+   "end": 363.35
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "«Sie waren an der Kreuzung zu schnell. Aber Sie haben richtig reagiert.»",
+   "ar": "«كنتم سريعين جداً عند التقاطع. لكنكم تصرفتم بشكل صحيح.»",
+   "start": 363.7,
+   "end": 368.86
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Das klingt gut.",
+   "ar": "هذا يبدو جيداً.",
+   "start": 369.21,
+   "end": 370.89
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Dann hat er gesagt: «Glückwunsch. Sie haben bestanden.»",
+   "ar": "ثم قال: «تهانينا. لقد نجحتم.»",
+   "start": 371.24,
+   "end": 375.36
+  },
+  {
+   "n": 99,
+   "speaker": "Jonas",
+   "en": "Anna!",
+   "ar": "آنا!",
+   "start": 375.71,
+   "end": 376.59
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Ich habe geweint. Im Auto. Vor dem Fahrlehrer.",
+   "ar": "بكيت. في السيارة. أمام مدرّب القيادة.",
+   "start": 376.94,
+   "end": 381.82
+  },
+  {
+   "n": 101,
+   "speaker": "Jonas",
+   "en": "Das haben alle gemacht.",
+   "ar": "الجميع فعل ذلك.",
+   "start": 382.17,
+   "end": 384.53
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Der Fahrlehrer hat gesagt: «Jetzt fahren Sie allein.» Und ich bin allein gefahren.",
+   "ar": "قال المدرّب: «الآن تقودون وحدكم.» وقدت وحدي.",
+   "start": 384.88,
+   "end": 390.56
+  },
+  {
+   "n": 103,
+   "speaker": "Jonas",
+   "en": "Wo bist du jetzt?",
+   "ar": "أين أنت الآن؟",
+   "start": 390.91,
+   "end": 392.39
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Im Auto. Vor meinem Haus. Ich sitze und schaue aus dem Fenster.",
+   "ar": "في السيارة. أمام بيتي. أجلس وأنظر من النافذة.",
+   "start": 392.74,
+   "end": 398.58
+  },
+  {
+   "n": 105,
+   "speaker": "Jonas",
+   "en": "Und wie fühlt es sich an?",
+   "ar": "وكيف تشعرين؟",
+   "start": 398.93,
+   "end": 401.05
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Wie ein neues Zimmer. Ich darf überall hinfahren.",
+   "ar": "مثل غرفة جديدة. يمكنني الذهاب إلى أي مكان.",
+   "start": 401.4,
+   "end": 405.68
+  },
+  {
+   "n": 107,
+   "speaker": "Jonas",
+   "en": "Wohin fährst du zuerst?",
+   "ar": "إلى أين ستذهبين أولاً؟",
+   "start": 406.03,
+   "end": 408.23
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Zu meinem Sohn in die Schule. Heute um vier.",
+   "ar": "إلى ابني في المدرسة. اليوم في الرابعة.",
+   "start": 408.58,
+   "end": 412.06
+  },
+  {
+   "n": 109,
+   "speaker": "Jonas",
+   "en": "Und er?",
+   "ar": "وهو؟",
+   "start": 412.41,
+   "end": 413.65
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Er wartet vor dem Tor. Und dann fahren wir zusammen nach Hause.",
+   "ar": "سينتظر أمام البوابة. ثم نعود معاً إلى البيت.",
+   "start": 414.0,
+   "end": 418.72
+  },
+  {
+   "n": 111,
+   "speaker": "Jonas",
+   "en": "Das ist ein guter erster Weg.",
+   "ar": "هذا طريق أول جيد.",
+   "start": 419.07,
+   "end": 422.03
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Der beste Weg.",
+   "ar": "أفضل طريق.",
+   "start": 423.03,
+   "end": 424.71
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 425.06,
+   "end": 429.3
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Sie haben einen Fehler gemacht.",
+   "ar": "لقد ارتكبتم خطأً.",
+   "start": 429.65,
+   "end": 432.21
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Sie waren zu schnell. Aber Sie haben richtig reagiert.",
+   "ar": "كنتم سريعين جداً. لكنكم تصرفتم بشكل صحيح.",
+   "start": 432.56,
+   "end": 436.32
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Glückwunsch. Sie haben bestanden.",
+   "ar": "تهانينا. لقد نجحتم.",
+   "start": 436.67,
+   "end": 439.59
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Ich habe geweint. Im Auto.",
+   "ar": "بكيت. في السيارة.",
+   "start": 439.94,
+   "end": 442.78
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Jetzt fahren Sie allein.",
+   "ar": "الآن تقودون وحدكم.",
+   "start": 443.13,
+   "end": 445.21
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "«Reagieren» heißt: schnell etwas tun, wenn etwas passiert.",
+   "ar": "«reagieren» تعني: يفعل شيئاً بسرعة عندما يحدث شيء.",
+   "start": 445.56,
+   "end": 450.4
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "«Bestehen» heißt: die Prüfung schaffen.",
+   "ar": "«bestehen» تعني: ينجح في الاختبار.",
+   "start": 450.75,
+   "end": 454.03
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Ich darf überall hinfahren.",
+   "ar": "يمكنني الذهاب إلى أي مكان.",
+   "start": 454.38,
+   "end": 457.22
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Der beste Weg.",
+   "ar": "أفضل طريق.",
+   "start": 458.22,
+   "end": 459.98
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 460.33,
+   "end": 465.49
+  },
+  {
+   "n": 124,
+   "speaker": "Jonas",
+   "en": "Wie lange war die Prüfung?",
+   "ar": "كم استغرق الاختبار؟",
+   "start": 465.84,
+   "end": 468.2
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Vierzig Minuten.",
+   "ar": "أربعين دقيقة.",
+   "start": 468.55,
+   "end": 470.43
+  },
+  {
+   "n": 126,
+   "speaker": "Jonas",
+   "en": "Welchen Fehler hat Anna gemacht?",
+   "ar": "أي خطأ ارتكبت آنا؟",
+   "start": 470.78,
+   "end": 473.54
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Sie war an der Kreuzung zu schnell.",
+   "ar": "كانت سريعة جداً عند التقاطع.",
+   "start": 473.89,
+   "end": 476.41
+  },
+  {
+   "n": 128,
+   "speaker": "Jonas",
+   "en": "Was hat der Prüfer am Ende gesagt?",
+   "ar": "ماذا قال الممتحن في النهاية؟",
+   "start": 476.76,
+   "end": 479.8
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "«Glückwunsch. Sie haben bestanden.»",
+   "ar": "«تهانينا. لقد نجحتم.»",
+   "start": 480.8,
+   "end": 483.8
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 484.15,
+   "end": 487.03
+  },
+  {
+   "n": 131,
+   "speaker": "Jonas",
+   "en": "Wie lange war die Prüfung?",
+   "ar": "كم استغرق الاختبار؟",
+   "start": 487.38,
+   "end": 489.42
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Vierzig Minuten.",
+   "ar": "أربعين دقيقة.",
+   "start": 489.77,
+   "end": 491.73
+  },
+  {
+   "n": 133,
+   "speaker": "Jonas",
+   "en": "Welchen Fehler hat Anna gemacht?",
+   "ar": "أي خطأ ارتكبت آنا؟",
+   "start": 492.08,
+   "end": 494.84
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Sie war an der Kreuzung zu schnell.",
+   "ar": "كانت سريعة جداً عند التقاطع.",
+   "start": 495.19,
+   "end": 497.91
+  },
+  {
+   "n": 135,
+   "speaker": "Jonas",
+   "en": "Was hat der Prüfer am Ende gesagt?",
+   "ar": "ماذا قال الممتحن في النهاية؟",
+   "start": 498.26,
+   "end": 501.42
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "«Glückwunsch. Sie haben bestanden.»",
+   "ar": "«تهانينا. لقد نجحتم.»",
+   "start": 502.42,
+   "end": 505.18
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 505.53,
+   "end": 511.57
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Wer sitzt im Auto? Ihre Runde.",
+   "ar": "من يجلس في السيارة؟ دوركم.",
+   "start": 511.92,
+   "end": 515.08
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Der Prüfer, der Fahrlehrer und Anna.",
+   "ar": "الممتحن، ومدرّب القيادة، وآنا.",
+   "start": 520.76,
+   "end": 524.48
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Was muss Anna zeigen? Ihre Runde.",
+   "ar": "ماذا يجب أن تُظهر آنا؟ دوركم.",
+   "start": 524.83,
+   "end": 528.19
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Fahren in der Stadt, Vorfahrt, einparken und wenden.",
+   "ar": "القيادة في المدينة، وأولوية المرور، والركن، والاستدارة.",
+   "start": 533.87,
+   "end": 539.23
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Wo war der Fehler? Ihre Runde.",
+   "ar": "أين كان الخطأ؟ دوركم.",
+   "start": 539.58,
+   "end": 542.5
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "An der Kreuzung. Sie war zu schnell.",
+   "ar": "عند التقاطع. كانت سريعة جداً.",
+   "start": 548.18,
+   "end": 551.5
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Zu wem fährt Anna zuerst? Ihre Runde.",
+   "ar": "إلى من تذهب آنا أولاً؟ دوركم.",
+   "start": 551.85,
+   "end": 555.77
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Zu ihrem Sohn in die Schule.",
+   "ar": "إلى ابنها في المدرسة.",
+   "start": 556.77,
+   "end": 559.13
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: «sobald» und «während». Hört die Beispiele.",
+   "ar": "نقطة أخيرة: «sobald» و«während». استمعوا إلى الأمثلة.",
+   "start": 559.48,
+   "end": 564.4
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Sobald der Prüfer spricht, bin ich ruhig.",
+   "ar": "بمجرد أن يتكلم الممتحن، أكون هادئة.",
+   "start": 564.75,
+   "end": 567.71
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Während der Prüfung darf der Fahrlehrer nichts sagen.",
+   "ar": "أثناء الاختبار لا يجوز لمدرّب القيادة أن يقول شيئاً.",
+   "start": 568.06,
+   "end": 571.9
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Sobald ich zu Hause bin, rufe ich dich an.",
+   "ar": "بمجرد أن أكون في البيت، أتصل بك.",
+   "start": 572.25,
+   "end": 575.21
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "«Sobald» heißt: genau in dem Moment, wenn etwas anfängt.",
+   "ar": "«sobald» تعني: في اللحظة التي يبدأ فيها شيء.",
+   "start": 575.56,
+   "end": 580.36
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "«Während» heißt: zur gleichen Zeit.",
+   "ar": "«während» تعني: في الوقت نفسه.",
+   "start": 580.71,
+   "end": 584.15
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Achtung: Nach beiden Wörtern steht das Verb am Ende des Nebensatzes.",
+   "ar": "انتبهوا: بعد الكلمتين يأتي الفعل في نهاية الجملة الثانوية.",
+   "start": 585.15,
+   "end": 590.99
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 591.34,
+   "end": 596.26
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Heute ist die praktische Prüfung.",
+   "ar": "اليوم الاختبار العملي.",
+   "start": 596.61,
+   "end": 599.29
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Der Prüfer sagt fast nichts.",
+   "ar": "الممتحن لا يقول شيئاً تقريباً.",
+   "start": 599.64,
+   "end": 602.4
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Fahren Sie wie immer.",
+   "ar": "قودوا كما تفعلون دائماً.",
+   "start": 602.75,
+   "end": 604.47
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Sie waren zu schnell. Aber Sie haben richtig reagiert.",
+   "ar": "كنتم سريعين جداً. لكنكم تصرفتم بشكل صحيح.",
+   "start": 604.82,
+   "end": 608.86
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Glückwunsch. Sie haben bestanden.",
+   "ar": "تهانينا. لقد نجحتم.",
+   "start": 609.21,
+   "end": 611.61
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Jetzt fahren Sie allein.",
+   "ar": "الآن تقودون وحدكم.",
+   "start": 611.96,
+   "end": 614.04
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Ich darf überall hinfahren.",
+   "ar": "يمكنني الذهاب إلى أي مكان.",
+   "start": 614.39,
+   "end": 616.83
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Zu meinem Sohn in die Schule.",
+   "ar": "إلى ابني في المدرسة.",
+   "start": 617.83,
+   "end": 619.91
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über eine Prüfung, die ihr geschafft habt.",
+   "ar": "التمرين الأخير: ست جمل عن اختبار نجحتم فيه.",
+   "start": 620.26,
+   "end": 625.74
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Vorher war ich sehr nervös.",
+   "ar": "قبلها كنت متوتراً جداً.",
+   "start": 626.09,
+   "end": 628.57
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Während der Prüfung habe ich nur an den nächsten Schritt gedacht.",
+   "ar": "أثناء الاختبار فكرت في الخطوة التالية فقط.",
+   "start": 628.92,
+   "end": 633.6
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Ich habe einen Fehler gemacht, und ich habe weitergemacht.",
+   "ar": "أخطأت، وأكملت.",
+   "start": 633.95,
+   "end": 637.99
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Sobald es vorbei war, war ich müde und glücklich.",
+   "ar": "بمجرد أن انتهى، كنت متعباً وسعيداً.",
+   "start": 638.34,
+   "end": 642.14
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Mein Lehrer hat gesagt: «Jetzt kannst du es allein.»",
+   "ar": "قال مدرّبي: «الآن تستطيع أن تفعلها وحدك.»",
+   "start": 642.49,
+   "end": 646.09
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Das war der beste Satz des Tages.",
+   "ar": "كانت أفضل جملة في اليوم.",
+   "start": 647.09,
+   "end": 650.01
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وستكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 650.36,
+   "end": 656.4
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Nummer eins. Heute ist die praktische Prüfung.",
+   "ar": "الجملة الأولى: اليوم الاختبار العملي.",
+   "start": 656.75,
+   "end": 661.15
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Noch einmal: Heute ist die praktische Prüfung. Ihre Runde.",
+   "ar": "ومرة أخرى: اليوم الاختبار العملي. دوركم.",
+   "start": 661.5,
+   "end": 667.1
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Der Prüfer sagt fast nichts.",
+   "ar": "الجملة الثانية: الممتحن لا يقول شيئاً تقريباً.",
+   "start": 672.78,
+   "end": 677.3
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Noch einmal: Der Prüfer sagt fast nichts. Ihre Runde.",
+   "ar": "ومرة أخرى: الممتحن لا يقول شيئاً تقريباً. دوركم.",
+   "start": 677.65,
+   "end": 682.93
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Nummer drei. Fahren Sie wie immer.",
+   "ar": "الجملة الثالثة: قودوا كما تفعلون دائماً.",
+   "start": 688.61,
+   "end": 692.21
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Noch einmal: Fahren Sie wie immer. Ihre Runde.",
+   "ar": "ومرة أخرى: قودوا كما تفعلون دائماً. دوركم.",
+   "start": 692.56,
+   "end": 696.52
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Nummer vier. Ich habe an der Kreuzung gebremst.",
+   "ar": "الجملة الرابعة: فرملت عند التقاطع.",
+   "start": 702.2,
+   "end": 706.4
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe an der Kreuzung gebremst. Ihre Runde.",
+   "ar": "ومرة أخرى: فرملت عند التقاطع. دوركم.",
+   "start": 706.75,
+   "end": 712.55
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Ich habe dreimal korrigiert.",
+   "ar": "الجملة الخامسة: صححت ثلاث مرات.",
+   "start": 718.23,
+   "end": 722.51
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe dreimal korrigiert. Ihre Runde.",
+   "ar": "ومرة أخرى: صححت ثلاث مرات. دوركم.",
+   "start": 722.86,
+   "end": 727.7
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Sie haben einen Fehler gemacht.",
+   "ar": "الجملة السادسة: لقد ارتكبتم خطأً.",
+   "start": 733.38,
+   "end": 737.14
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Noch einmal: Sie haben einen Fehler gemacht. Ihre Runde.",
+   "ar": "ومرة أخرى: لقد ارتكبتم خطأً. دوركم.",
+   "start": 737.49,
+   "end": 742.65
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Aber Sie haben richtig reagiert.",
+   "ar": "الجملة السابعة: لكنكم تصرفتم بشكل صحيح.",
+   "start": 748.33,
+   "end": 752.13
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Noch einmal: Aber Sie haben richtig reagiert. Ihre Runde.",
+   "ar": "ومرة أخرى: لكنكم تصرفتم بشكل صحيح. دوركم.",
+   "start": 752.48,
+   "end": 757.0
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Nummer acht. Glückwunsch. Sie haben bestanden.",
+   "ar": "الجملة الثامنة: تهانينا. لقد نجحتم.",
+   "start": 762.68,
+   "end": 766.4
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Noch einmal: Glückwunsch. Sie haben bestanden. Ihre Runde.",
+   "ar": "ومرة أخرى: تهانينا. لقد نجحتم. دوركم.",
+   "start": 766.75,
+   "end": 771.39
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Nummer neun. Jetzt fahren Sie allein.",
+   "ar": "الجملة التاسعة: الآن تقودون وحدكم.",
+   "start": 777.07,
+   "end": 780.67
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Noch einmal: Jetzt fahren Sie allein. Ihre Runde.",
+   "ar": "ومرة أخرى: الآن تقودون وحدكم. دوركم.",
+   "start": 781.02,
+   "end": 785.7
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Ich darf überall hinfahren.",
+   "ar": "الجملة العاشرة: يمكنني الذهاب إلى أي مكان.",
+   "start": 791.38,
+   "end": 795.46
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich darf überall hinfahren. Ihre Runde.",
+   "ar": "ومرة أخرى: يمكنني الذهاب إلى أي مكان. دوركم.",
+   "start": 796.46,
+   "end": 802.26
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 807.94,
+   "end": 810.9
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über eine Prüfung, die ihr geschafft habt.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن اختبار نجحتم فيه.",
+   "start": 811.25,
+   "end": 816.89
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit «sobald».",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل بـ«sobald».",
+   "start": 817.24,
+   "end": 822.12
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Glückwunsch. Sie haben bestanden» laut.",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «تهانينا. لقد نجحتم» بصوت عالٍ.",
+   "start": 822.47,
+   "end": 828.75
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 829.1,
+   "end": 834.94
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 835.29,
+   "end": 839.97
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 840.32,
+   "end": 845.36
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge fährt Anna zum ersten Mal allein zur Arbeit, und sie parkt falsch.",
+   "ar": "في الحلقة القادمة تقود آنا وحدها إلى العمل لأول مرة، وتركن في المكان الخطأ.",
+   "start": 845.71,
+   "end": 852.59
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 852.94,
+   "end": 857.98
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 858.33,
+   "end": 864.01
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 864.36,
+   "end": 869.08
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau B1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتوسط الأول.",
+   "start": 869.43,
+   "end": 873.91
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 874.26,
+   "end": 878.02
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 878.37,
+   "end": 884.25
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 884.6,
+   "end": 888.64
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 888.99,
+   "end": 892.59
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 205,
+  "ver": "d1fafb10",
+  "prefix": "de-b1-ep08"
+ }
+}
