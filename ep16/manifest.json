@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep16",
+ "order": 16,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Der Geburtstag",
+ "titleAr": "عيد الميلاد",
+ "durationSeconds": 904.61,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21663977,
+   "sha256": "bdfbd1e4ce496ab91b2aa005c8ca3512d503f5f8148e7e000b9c6010d8ec2212"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14965386,
+   "sha256": "6b2fb4c8da9142450808d94c6d6524a95a9a71e77e8132dc0d025896dd6ce5d5"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12065091,
+   "sha256": "72c90140865f53fcc123c8e93b649960a08d2abc0830f9a273e91fa099f14855"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 223,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 223,
+  "ver": "52b45449",
+  "prefix": "de-b1-ep16"
+ },
+ "arVtt": "ep16.ar.vtt",
+ "arVttBytes": 19066,
+ "arVttSha256": "1f58bc1c8e065488f7704908c3311eb2fc49b0983c0e30d741c258023540ad01",
+ "arabicLatinLines": []
+}

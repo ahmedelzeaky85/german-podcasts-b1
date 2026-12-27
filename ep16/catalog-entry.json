@@ -1,0 +1,1840 @@
+{
+ "id": "de-b1-ep16",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 16,
+ "titleEn": "Der Geburtstag",
+ "titleAr": "عيد الميلاد",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 904.61,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep16/720.mp4",
+   "bytes": 21663977,
+   "producerVerified": false,
+   "sha256": "bdfbd1e4ce496ab91b2aa005c8ca3512d503f5f8148e7e000b9c6010d8ec2212"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep16/480.mp4",
+   "bytes": 14965386,
+   "producerVerified": false,
+   "sha256": "6b2fb4c8da9142450808d94c6d6524a95a9a71e77e8132dc0d025896dd6ce5d5"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep16/240.mp4",
+   "bytes": 12065091,
+   "producerVerified": false,
+   "sha256": "72c90140865f53fcc123c8e93b649960a08d2abc0830f9a273e91fa099f14855"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep16/ep16.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.68
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau B1, Folge sechzehn.",
+   "ar": "هذا المستوى المتوسط الأول، الحلقة السادسة عشرة.",
+   "start": 8.03,
+   "end": 12.07
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna hat Geburtstag. Aber sie sagt es niemandem.",
+   "ar": "عيد ميلاد آنا. لكنها لا تخبر أحداً.",
+   "start": 12.42,
+   "end": 16.94
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Sie steht früh auf, macht Frühstück und geht zur Arbeit, als wäre nichts.",
+   "ar": "تستيقظ مبكراً، وتُعدّ الفطور، وتذهب إلى العمل كأن شيئاً لم يكن.",
+   "start": 17.29,
+   "end": 22.65
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Der Geburtstag».",
+   "ar": "القصة عنوانها «عيد الميلاد».",
+   "start": 23.0,
+   "end": 26.04
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Ihr Sohn hat einen Plan. Und die Nachbarin hilft ihm.",
+   "ar": "ابنها لديه خطة. والجارة تساعد.",
+   "start": 26.39,
+   "end": 30.91
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 31.26,
+   "end": 37.06
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 37.41,
+   "end": 42.97
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 43.32,
+   "end": 48.88
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 49.88,
+   "end": 52.2
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Und? Alles Gute zum Geburtstag.",
+   "ar": "وماذا؟ عيد ميلاد سعيد.",
+   "start": 52.55,
+   "end": 55.55
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Danke. Woher weißt du das?",
+   "ar": "شكراً. من أين تعرف ذلك؟",
+   "start": 55.9,
+   "end": 58.38
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Du hast es mir im Sommer erzählt. Einmal. Zufällig.",
+   "ar": "أخبرتني في الصيف. مرة واحدة. بالمناسبة.",
+   "start": 58.73,
+   "end": 62.69
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Ich hatte es vergessen.",
+   "ar": "كنت قد نسيت ذلك.",
+   "start": 63.04,
+   "end": 65.0
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Du hast deinen eigenen Geburtstag vergessen?",
+   "ar": "نسيتِ عيد ميلادك أنت؟",
+   "start": 65.35,
+   "end": 68.27
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Ich habe an andere Sachen gedacht.",
+   "ar": "كنت أفكر في أشياء أخرى.",
+   "start": 68.62,
+   "end": 71.06
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Zum Beispiel?",
+   "ar": "مثلاً؟",
+   "start": 71.41,
+   "end": 72.73
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "An die Arbeit. An die Schule. An den Wagen.",
+   "ar": "في العمل. في المدرسة. في السيارة.",
+   "start": 73.08,
+   "end": 77.64
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Und heute?",
+   "ar": "واليوم؟",
+   "start": 77.99,
+   "end": 79.35
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Heute habe ich frei. Aber ich stehe trotzdem um sechs auf.",
+   "ar": "اليوم عندي إجازة. لكنني أستيقظ في السادسة على أي حال.",
+   "start": 79.7,
+   "end": 84.1
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 84.45,
+   "end": 85.53
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Weil mein Sohn um sieben in die Schule muss.",
+   "ar": "لأن ابني يجب أن يكون في المدرسة في السابعة.",
+   "start": 85.88,
+   "end": 88.88
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 89.23,
+   "end": 90.43
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Dann habe ich einen Tag für mich. Vier Stunden.",
+   "ar": "ثم يكون لديّ يوم لنفسي. أربع ساعات.",
+   "start": 90.78,
+   "end": 94.34
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Was machst du damit?",
+   "ar": "وماذا ستفعلين بها؟",
+   "start": 94.69,
+   "end": 96.13
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Nichts. Vielleicht schlafe ich. Oder ich gehe spazieren.",
+   "ar": "لا شيء. ربما أنام. أو أتمشى.",
+   "start": 96.48,
+   "end": 101.2
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Hast du dir etwas gewünscht?",
+   "ar": "هل تمنيتِ شيئاً؟",
+   "start": 101.55,
+   "end": 103.71
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Ich wünsche mir nichts. Ich habe alles.",
+   "ar": "لا أتمنى شيئاً. لدي كل شيء.",
+   "start": 104.06,
+   "end": 107.02
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Das sagt man, wenn man nichts sagen will.",
+   "ar": "يقول المرء ذلك عندما لا يريد أن يقول شيئاً.",
+   "start": 107.37,
+   "end": 110.25
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Vielleicht.",
+   "ar": "ربما.",
+   "start": 110.6,
+   "end": 111.76
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Was hast du als Kind gemacht? An deinem Geburtstag?",
+   "ar": "ماذا كنتِ تفعلين في طفولتك؟ في عيد ميلادك؟",
+   "start": 112.11,
+   "end": 115.95
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Als ich klein war, gab es immer einen Kuchen. Mit Kerzen.",
+   "ar": "عندما كنت صغيرة، كانت هناك دائماً كعكة. مع شموع.",
+   "start": 116.3,
+   "end": 120.42
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Und heute?",
+   "ar": "واليوم؟",
+   "start": 120.77,
+   "end": 121.93
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Heute gibt es keinen Kuchen.",
+   "ar": "اليوم لا توجد كعكة.",
+   "start": 122.28,
+   "end": 124.76
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Warum nicht?",
+   "ar": "لماذا لا؟",
+   "start": 125.11,
+   "end": 126.47
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Weil ich niemandem gesagt habe, dass ich Geburtstag habe.",
+   "ar": "لأنني لم أخبر أحداً أن عيد ميلادي اليوم.",
+   "start": 126.82,
+   "end": 130.9
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Niemandem?",
+   "ar": "لا أحد؟",
+   "start": 131.25,
+   "end": 132.73
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Niemandem. Ich will kein Mitleid.",
+   "ar": "لا أحد. لا أريد الشفقة.",
+   "start": 133.08,
+   "end": 135.84
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Ein Geburtstag ist kein Mitleid.",
+   "ar": "عيد الميلاد ليس شفقة.",
+   "start": 136.19,
+   "end": 138.79
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Für mich schon. Wenn niemand kommt, ist es schlimmer.",
+   "ar": "بالنسبة لي هو كذلك. إذا لم يأتِ أحد، يكون الأمر أسوأ.",
+   "start": 139.14,
+   "end": 142.94
+  },
+  {
+   "n": 41,
+   "speaker": "Jonas",
+   "en": "Und wenn jemand kommt?",
+   "ar": "وإذا جاء أحد؟",
+   "start": 143.29,
+   "end": 145.17
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Dann weiß ich nicht, was ich sagen soll.",
+   "ar": "إذاً لا أعرف ماذا أقول.",
+   "start": 145.52,
+   "end": 148.0
+  },
+  {
+   "n": 43,
+   "speaker": "Jonas",
+   "en": "Danke. Das ist ein guter Anfang.",
+   "ar": "شكراً. هذه بداية جيدة.",
+   "start": 148.35,
+   "end": 151.31
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Ich rufe dich heute Abend an.",
+   "ar": "سأتصل بك هذا المساء.",
+   "start": 152.31,
+   "end": 154.59
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 154.94,
+   "end": 159.62
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Alles Gute zum Geburtstag.",
+   "ar": "عيد ميلاد سعيد.",
+   "start": 159.97,
+   "end": 162.97
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Ich hatte es vergessen.",
+   "ar": "كنت قد نسيت ذلك.",
+   "start": 163.32,
+   "end": 165.08
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Ich wünsche mir nichts. Ich habe alles.",
+   "ar": "لا أتمنى شيئاً. لدي كل شيء.",
+   "start": 165.43,
+   "end": 168.31
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Als ich klein war, gab es immer einen Kuchen.",
+   "ar": "عندما كنت صغيرة، كانت هناك دائماً كعكة.",
+   "start": 168.66,
+   "end": 172.22
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Ich will kein Mitleid.",
+   "ar": "لا أريد الشفقة.",
+   "start": 172.57,
+   "end": 174.33
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "«Das Mitleid» ist: ich fühle mit jemandem, der traurig ist.",
+   "ar": "«das Mitleid» تعني: أشارك شخصاً حزيناً شعوره.",
+   "start": 174.68,
+   "end": 179.72
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "«Sich etwas wünschen» heißt: sagen, was ich haben möchte.",
+   "ar": "«sich etwas wünschen» تعني: أقول ما أريد أن يكون لي.",
+   "start": 180.07,
+   "end": 184.83
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "«Der Kuchen» ist ein süßes Gebäck zum Geburtstag.",
+   "ar": "«der Kuchen» كعكة حلوة في عيد الميلاد.",
+   "start": 185.18,
+   "end": 189.26
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Als ich klein war, gab es immer einen Kuchen.",
+   "ar": "عندما كنت صغيرة، كانت هناك دائماً كعكة.",
+   "start": 190.26,
+   "end": 193.7
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Und? Wie war dein Tag?",
+   "ar": "وماذا؟ كيف كان يومك؟",
+   "start": 194.05,
+   "end": 196.17
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Ich habe zwei Stunden geschlafen. Es war wunderbar.",
+   "ar": "نمت ساعتين. كان رائعاً.",
+   "start": 196.52,
+   "end": 200.56
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 200.91,
+   "end": 202.03
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Dann bin ich spazieren gegangen. Am Fluss.",
+   "ar": "ثم تمشيت. عند النهر.",
+   "start": 202.38,
+   "end": 206.1
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Allein?",
+   "ar": "وحدك؟",
+   "start": 206.45,
+   "end": 207.73
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Allein. Und es war nicht traurig. Es war ruhig.",
+   "ar": "وحدي. ولم يكن حزيناً. كان هادئاً.",
+   "start": 208.08,
+   "end": 212.72
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Das ist ein Unterschied.",
+   "ar": "هذا فرق.",
+   "start": 213.07,
+   "end": 214.91
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Ja. Ich lerne den Unterschied gerade.",
+   "ar": "نعم. أتعلم الفرق الآن.",
+   "start": 215.26,
+   "end": 218.34
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Und dein Sohn?",
+   "ar": "وابنك؟",
+   "start": 218.69,
+   "end": 220.01
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Er war heute komisch. Er hat mich dreimal gefragt, wann ich nach Hause komme.",
+   "ar": "كان غريباً اليوم. سألني ثلاث مرات متى أعود إلى البيت.",
+   "start": 220.36,
+   "end": 225.52
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Komisch wie?",
+   "ar": "غريب كيف؟",
+   "start": 225.87,
+   "end": 227.31
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Er hat geflüstert. Mit der Nachbarin. Im Treppenhaus.",
+   "ar": "كان يهمس. مع الجارة. في مدخل البناية.",
+   "start": 227.66,
+   "end": 233.02
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Sie planen etwas.",
+   "ar": "إنهم يخططون لشيء.",
+   "start": 233.37,
+   "end": 235.09
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Sie planen nichts. Sie sind sieben.",
+   "ar": "لا يخططون لشيء. عمره سبع سنوات.",
+   "start": 235.44,
+   "end": 238.48
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Siebenjährige können planen.",
+   "ar": "أطفال السابعة يستطيعون التخطيط.",
+   "start": 238.83,
+   "end": 241.67
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Woher weißt du das?",
+   "ar": "كيف تعرف ذلك؟",
+   "start": 242.02,
+   "end": 243.66
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Ich war auch sieben.",
+   "ar": "كنت في السابعة أيضاً.",
+   "start": 244.01,
+   "end": 245.81
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Und was hast du geplant?",
+   "ar": "وماذا خططت؟",
+   "start": 246.16,
+   "end": 248.12
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Ich habe meiner Mutter eine Karte gemalt. Mit einem Hund drauf. Sie hat sie zwanzig Jahre behalten.",
+   "ar": "رسمت لأمي بطاقة. عليها كلب. احتفظت بها عشرين سنة.",
+   "start": 248.47,
+   "end": 255.63
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Zwanzig Jahre?",
+   "ar": "عشرون سنة؟",
+   "start": 255.98,
+   "end": 257.98
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Sie hing im Flur. Bis sie gestorben ist.",
+   "ar": "كانت معلقة في الردهة. حتى ماتت.",
+   "start": 258.33,
+   "end": 261.61
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Oh.",
+   "ar": "آه.",
+   "start": 261.96,
+   "end": 262.72
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Ja. So sind Mütter.",
+   "ar": "نعم. هكذا الأمهات.",
+   "start": 263.07,
+   "end": 265.43
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Ich habe keine Karte bekommen. Noch nicht.",
+   "ar": "لم أتلقَّ بطاقة. ليس بعد.",
+   "start": 265.78,
+   "end": 269.46
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Der Tag ist noch nicht zu Ende.",
+   "ar": "اليوم لم ينتهِ بعد.",
+   "start": 269.81,
+   "end": 272.53
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Ich gehe jetzt nach Hause. Er wartet.",
+   "ar": "سأذهب إلى البيت الآن. إنه ينتظر.",
+   "start": 272.88,
+   "end": 275.96
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "Dann geh. Und ruf mich später an.",
+   "ar": "إذاً اذهبي. واتصلي بي لاحقاً.",
+   "start": 276.31,
+   "end": 279.15
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Ich rufe an. Auch wenn es spät wird.",
+   "ar": "سأتصل. حتى لو تأخر الوقت.",
+   "start": 280.15,
+   "end": 283.11
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 283.46,
+   "end": 287.66
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Ich habe zwei Stunden geschlafen.",
+   "ar": "نمت ساعتين.",
+   "start": 288.01,
+   "end": 290.61
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Es war nicht traurig. Es war ruhig.",
+   "ar": "لم يكن حزيناً. كان هادئاً.",
+   "start": 290.96,
+   "end": 293.88
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Ich lerne den Unterschied gerade.",
+   "ar": "أتعلم الفرق الآن.",
+   "start": 294.23,
+   "end": 296.99
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Sie planen etwas. Sie flüstern.",
+   "ar": "إنهم يخططون لشيء. إنهم يهمسون.",
+   "start": 297.34,
+   "end": 300.7
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Ich habe meiner Mutter eine Karte gemalt.",
+   "ar": "رسمت لأمي بطاقة.",
+   "start": 301.05,
+   "end": 304.29
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "«Flüstern» heißt: sehr leise sprechen.",
+   "ar": "«flüstern» تعني: يتحدث بصوت منخفض جداً.",
+   "start": 304.64,
+   "end": 308.52
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "«Der Flur» ist der Raum zwischen den Türen.",
+   "ar": "«der Flur» هو الممر بين الأبواب.",
+   "start": 308.87,
+   "end": 312.23
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "«Behalten» heißt: nicht weggeben.",
+   "ar": "«behalten» تعني: لا يتخلى عنه.",
+   "start": 312.58,
+   "end": 315.62
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Der Tag ist noch nicht zu Ende.",
+   "ar": "اليوم لم ينتهِ بعد.",
+   "start": 316.62,
+   "end": 319.06
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Und? Was ist passiert?",
+   "ar": "وماذا؟ ماذا حدث؟",
+   "start": 319.41,
+   "end": 321.69
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Ich habe eine Karte bekommen.",
+   "ar": "تلقيت بطاقة.",
+   "start": 322.04,
+   "end": 324.24
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "en": "Wirklich?",
+   "ar": "حقاً؟",
+   "start": 324.59,
+   "end": 325.79
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Sie war auf meinem Bett. Mit einem Hund drauf.",
+   "ar": "كانت على سريري. عليها كلب.",
+   "start": 326.14,
+   "end": 330.06
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Nein.",
+   "ar": "لا.",
+   "start": 330.41,
+   "end": 331.49
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Doch. Ein brauner Hund. Und ein Herz.",
+   "ar": "بلى. كلب بني. وقلب.",
+   "start": 331.84,
+   "end": 335.72
+  },
+  {
+   "n": 99,
+   "speaker": "Jonas",
+   "en": "Das ist nicht möglich.",
+   "ar": "هذا غير ممكن.",
+   "start": 336.07,
+   "end": 338.23
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Er hat es gemacht. Allein. Drei Abende lang.",
+   "ar": "هو صنعها. وحده. ثلاثة أمسيات.",
+   "start": 338.58,
+   "end": 343.58
+  },
+  {
+   "n": 101,
+   "speaker": "Jonas",
+   "en": "Und woher wusste er, dass ich...",
+   "ar": "ومن أين عرف أنني...",
+   "start": 343.93,
+   "end": 346.97
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Ich habe ihm von deiner Karte erzählt. Letzte Woche.",
+   "ar": "أخبرته عن بطاقتك. الأسبوع الماضي.",
+   "start": 347.32,
+   "end": 351.2
+  },
+  {
+   "n": 103,
+   "speaker": "Jonas",
+   "en": "Und er hat zugehört?",
+   "ar": "وهو استمع؟",
+   "start": 351.55,
+   "end": 353.15
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Er hört immer zu. Er sagt nur nichts.",
+   "ar": "يستمع دائماً. لا يقول شيئاً فقط.",
+   "start": 353.5,
+   "end": 356.66
+  },
+  {
+   "n": 105,
+   "speaker": "Jonas",
+   "en": "Und die Nachbarin?",
+   "ar": "والجارة؟",
+   "start": 357.01,
+   "end": 358.69
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Sie hat einen Kuchen gebacken. Mit Schokolade.",
+   "ar": "خبزت كعكة. بالشوكولاتة.",
+   "start": 359.04,
+   "end": 362.6
+  },
+  {
+   "n": 107,
+   "speaker": "Jonas",
+   "en": "Und Kerzen?",
+   "ar": "وشموع؟",
+   "start": 362.95,
+   "end": 364.39
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Sieben Kerzen. Er hat gesagt: «Eine für jedes Jahr, das du für mich da bist.»",
+   "ar": "سبعة شموع. قال: «واحدة لكل سنة كنتِ فيها معي.»",
+   "start": 364.74,
+   "end": 370.86
+  },
+  {
+   "n": 109,
+   "speaker": "Jonas",
+   "en": "Sieben?",
+   "ar": "سبعة؟",
+   "start": 371.21,
+   "end": 372.41
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Sieben. Er kennt die Zahl nicht. Er ist sieben.",
+   "ar": "سبعة. هو لا يعرف العدد. عمره سبع سنوات.",
+   "start": 372.76,
+   "end": 377.16
+  },
+  {
+   "n": 111,
+   "speaker": "Jonas",
+   "en": "Und du hast geweint.",
+   "ar": "وأنت بكيت.",
+   "start": 377.51,
+   "end": 379.39
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Natürlich habe ich geweint.",
+   "ar": "طبعاً بكيت.",
+   "start": 379.74,
+   "end": 382.18
+  },
+  {
+   "n": 113,
+   "speaker": "Jonas",
+   "en": "Vor ihm?",
+   "ar": "أمامه؟",
+   "start": 382.53,
+   "end": 383.93
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Vor ihm. Er hat gesagt: «Mama, du musst nicht weinen. Es ist ein guter Tag.»",
+   "ar": "أمامه. قال: «ماما، لا يجب أن تبكي. إنه يوم جيد.»",
+   "start": 384.28,
+   "end": 390.92
+  },
+  {
+   "n": 115,
+   "speaker": "Jonas",
+   "en": "Er hat recht.",
+   "ar": "معك حق.",
+   "start": 391.27,
+   "end": 392.79
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Wir haben zu dritt am Tisch gesessen. Mit Kuchen.",
+   "ar": "جلسنا نحن الثلاثة على الطاولة. مع الكعكة.",
+   "start": 393.14,
+   "end": 396.86
+  },
+  {
+   "n": 117,
+   "speaker": "Jonas",
+   "en": "Zu dritt?",
+   "ar": "ثلاثة؟",
+   "start": 397.21,
+   "end": 398.45
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Ich, mein Sohn und die Nachbarin. Sie ist geblieben.",
+   "ar": "أنا، وابني، والجارة. بقيت معنا.",
+   "start": 398.8,
+   "end": 404.0
+  },
+  {
+   "n": 119,
+   "speaker": "Jonas",
+   "en": "Und was habt ihr geredet?",
+   "ar": "وعن ماذا تحدثتم؟",
+   "start": 404.35,
+   "end": 406.43
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Über nichts Wichtiges. Über die Schule. Über den Kuchen.",
+   "ar": "عن لا شيء مهم. عن المدرسة. عن الكعكة.",
+   "start": 406.78,
+   "end": 411.1
+  },
+  {
+   "n": 121,
+   "speaker": "Jonas",
+   "en": "Das ist das Wichtigste.",
+   "ar": "هذا هو الأهم.",
+   "start": 411.45,
+   "end": 413.69
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Ich habe heute gelernt: Ich muss nicht alles allein machen.",
+   "ar": "تعلمت اليوم: لا يجب أن أفعل كل شيء وحدي.",
+   "start": 414.04,
+   "end": 418.56
+  },
+  {
+   "n": 123,
+   "speaker": "Jonas",
+   "en": "Das ist eine große Sache.",
+   "ar": "هذا شيء كبير.",
+   "start": 418.91,
+   "end": 421.15
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Und ich habe gelernt: Mein Sohn ist ein Mensch, der plant.",
+   "ar": "وتعلمت: ابني إنسان يخطط.",
+   "start": 421.5,
+   "end": 425.78
+  },
+  {
+   "n": 125,
+   "speaker": "Jonas",
+   "en": "Das habe ich dir gesagt.",
+   "ar": "أنا قلت لك ذلك.",
+   "start": 426.13,
+   "end": 428.01
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Ja. Aber ich habe es nicht geglaubt.",
+   "ar": "نعم. لكنني لم أصدّق.",
+   "start": 428.36,
+   "end": 431.52
+  },
+  {
+   "n": 127,
+   "speaker": "Jonas",
+   "en": "Und jetzt?",
+   "ar": "والآن؟",
+   "start": 431.87,
+   "end": 433.03
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Jetzt glaube ich es. Und ich habe Angst vor dem nächsten Jahr.",
+   "ar": "الآن أصدّق. وأخاف من السنة القادمة.",
+   "start": 433.38,
+   "end": 437.62
+  },
+  {
+   "n": 129,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 437.97,
+   "end": 439.01
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Weil er dann acht Kerzen braucht.",
+   "ar": "لأنه سيحتاج ثماني شموع حينها.",
+   "start": 440.01,
+   "end": 442.57
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 442.92,
+   "end": 447.0
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Ich habe eine Karte bekommen. Mit einem Hund drauf.",
+   "ar": "تلقيت بطاقة. عليها كلب.",
+   "start": 447.35,
+   "end": 450.99
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Er hat es allein gemacht. Drei Abende lang.",
+   "ar": "صنعها وحده. ثلاثة أمسيات.",
+   "start": 451.34,
+   "end": 454.94
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Sie hat einen Kuchen gebacken.",
+   "ar": "خبزت كعكة.",
+   "start": 455.29,
+   "end": 457.69
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Eine für jedes Jahr, das du für mich da bist.",
+   "ar": "واحدة لكل سنة كنتِ فيها معي.",
+   "start": 458.04,
+   "end": 461.96
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "«Backen» heißt: einen Kuchen machen.",
+   "ar": "«backen» تعني: يصنع كعكة.",
+   "start": 462.31,
+   "end": 465.71
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "«Da sein für jemanden» heißt: immer helfen.",
+   "ar": "«da sein für jemanden» تعني: يساعد دائماً.",
+   "start": 466.06,
+   "end": 469.62
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "«Die Kerze» brennt auf dem Kuchen.",
+   "ar": "«die Kerze» تشتعل على الكعكة.",
+   "start": 469.97,
+   "end": 472.93
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Ich muss nicht alles allein machen.",
+   "ar": "لا يجب أن أفعل كل شيء وحدي.",
+   "start": 473.28,
+   "end": 475.8
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Es ist ein guter Tag.",
+   "ar": "إنه يوم جيد.",
+   "start": 476.8,
+   "end": 478.88
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 479.23,
+   "end": 484.79
+  },
+  {
+   "n": 142,
+   "speaker": "Jonas",
+   "en": "Wie alt ist Anna heute?",
+   "ar": "كم عمر آنا اليوم؟",
+   "start": 485.14,
+   "end": 487.66
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Sechsundzwanzig.",
+   "ar": "ستة وعشرون.",
+   "start": 488.01,
+   "end": 490.05
+  },
+  {
+   "n": 144,
+   "speaker": "Jonas",
+   "en": "Wer hat die Karte gemalt?",
+   "ar": "من رسم البطاقة؟",
+   "start": 490.4,
+   "end": 492.84
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Ihr Sohn.",
+   "ar": "ابنها.",
+   "start": 493.19,
+   "end": 494.39
+  },
+  {
+   "n": 146,
+   "speaker": "Jonas",
+   "en": "Wer hat den Kuchen gebacken?",
+   "ar": "من خبزت الكعكة؟",
+   "start": 494.74,
+   "end": 497.34
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Die Nachbarin.",
+   "ar": "الجارة.",
+   "start": 498.34,
+   "end": 500.14
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 500.49,
+   "end": 503.09
+  },
+  {
+   "n": 149,
+   "speaker": "Jonas",
+   "en": "Wie alt ist Anna heute?",
+   "ar": "كم عمر آنا اليوم؟",
+   "start": 503.44,
+   "end": 505.72
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Sechsundzwanzig.",
+   "ar": "ستة وعشرون.",
+   "start": 506.07,
+   "end": 507.87
+  },
+  {
+   "n": 151,
+   "speaker": "Jonas",
+   "en": "Wer hat die Karte gemalt?",
+   "ar": "من رسم البطاقة؟",
+   "start": 508.22,
+   "end": 510.62
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Ihr Sohn.",
+   "ar": "ابنها.",
+   "start": 510.97,
+   "end": 512.29
+  },
+  {
+   "n": 153,
+   "speaker": "Jonas",
+   "en": "Wer hat den Kuchen gebacken?",
+   "ar": "من خبزت الكعكة؟",
+   "start": 512.64,
+   "end": 515.32
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Die Nachbarin.",
+   "ar": "الجارة.",
+   "start": 516.32,
+   "end": 518.04
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 518.39,
+   "end": 523.99
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Wem hat Anna nichts gesagt? Ihre Runde.",
+   "ar": "من لم تخبر آنا شيئاً؟ دوركم.",
+   "start": 524.34,
+   "end": 528.1
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Niemandem.",
+   "ar": "لا أحد.",
+   "start": 533.78,
+   "end": 535.14
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Was hat sie am Nachmittag gemacht? Ihre Runde.",
+   "ar": "ماذا فعلت في الظهيرة؟ دوركم.",
+   "start": 535.49,
+   "end": 539.05
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Sie hat geschlafen und ist spazieren gegangen.",
+   "ar": "نامت وتمشت.",
+   "start": 544.73,
+   "end": 548.49
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Was war auf der Karte? Ihre Runde.",
+   "ar": "ماذا كان على البطاقة؟ دوركم.",
+   "start": 548.84,
+   "end": 551.96
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Ein brauner Hund und ein Herz.",
+   "ar": "كلب بني وقلب.",
+   "start": 557.64,
+   "end": 560.72
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Was hat sie heute gelernt? Ihre Runde.",
+   "ar": "ماذا تعلمت اليوم؟ دوركم.",
+   "start": 561.07,
+   "end": 564.59
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Sie muss nicht alles allein machen.",
+   "ar": "لا يجب أن تفعل كل شيء وحدي.",
+   "start": 565.59,
+   "end": 568.11
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: «als» und «wenn». Hört die Beispiele.",
+   "ar": "نقطة أخيرة: «als» و«wenn». استمعوا إلى الأمثلة.",
+   "start": 568.46,
+   "end": 573.98
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Als ich klein war, gab es immer einen Kuchen.",
+   "ar": "عندما كنت صغيرة، كانت هناك دائماً كعكة.",
+   "start": 574.33,
+   "end": 578.05
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Als er sieben war, hat er eine Karte gemalt.",
+   "ar": "عندما كان في السابعة، رسم بطاقة.",
+   "start": 578.4,
+   "end": 581.92
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Wenn ich Geburtstag habe, rufe ich Jonas an.",
+   "ar": "عندما يكون عيد ميلادي، أتصل بيوناس.",
+   "start": 582.27,
+   "end": 585.95
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "«Als» benutzt man für eine Situation in der Vergangenheit: einmal.",
+   "ar": "تُستخدم «als» لموقف في الماضي: مرة واحدة.",
+   "start": 586.3,
+   "end": 591.5
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "«Wenn» benutzt man für die Gegenwart und für Wiederholungen.",
+   "ar": "تُستخدم «wenn» للمضارع وللتكرار.",
+   "start": 591.85,
+   "end": 595.93
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Achtung: Im Nebensatz steht das Verb am Ende: als ich klein war.",
+   "ar": "انتبهوا: في الجملة الثانوية يأتي الفعل في النهاية: عندما كنت صغيرة.",
+   "start": 596.93,
+   "end": 603.01
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 603.36,
+   "end": 608.24
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Alles Gute zum Geburtstag.",
+   "ar": "عيد ميلاد سعيد.",
+   "start": 608.59,
+   "end": 611.07
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Ich hatte es vergessen.",
+   "ar": "كنت قد نسيت ذلك.",
+   "start": 611.42,
+   "end": 613.34
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Ich wünsche mir nichts. Ich habe alles.",
+   "ar": "لا أتمنى شيئاً. لدي كل شيء.",
+   "start": 613.69,
+   "end": 616.85
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Als ich klein war, gab es immer einen Kuchen.",
+   "ar": "عندما كنت صغيرة، كانت هناك دائماً كعكة.",
+   "start": 617.2,
+   "end": 620.48
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Ich habe eine Karte bekommen.",
+   "ar": "تلقيت بطاقة.",
+   "start": 620.83,
+   "end": 623.23
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Sie hat einen Kuchen gebacken.",
+   "ar": "خبزت كعكة.",
+   "start": 623.58,
+   "end": 626.1
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Ich muss nicht alles allein machen.",
+   "ar": "لا يجب أن أفعل كل شيء وحدي.",
+   "start": 626.45,
+   "end": 629.09
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Es ist ein guter Tag.",
+   "ar": "إنه يوم جيد.",
+   "start": 630.09,
+   "end": 632.25
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über ein kleines Fest.",
+   "ar": "التمرين الأخير: ست جمل عن حفل صغير.",
+   "start": 632.6,
+   "end": 637.2
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Wenn ich Geburtstag habe, lade ich zwei oder drei Menschen ein.",
+   "ar": "عندما يكون عيد ميلادي، أدعو شخصين أو ثلاثة.",
+   "start": 637.55,
+   "end": 642.39
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Ich kaufe einen Kuchen und mache Kaffee.",
+   "ar": "أشتري كعكة وأُعدّ القهوة.",
+   "start": 642.74,
+   "end": 645.74
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Ich schreibe keine langen Listen. Es soll einfach sein.",
+   "ar": "لا أكتب قوائم طويلة. يجب أن يكون بسيطاً.",
+   "start": 646.09,
+   "end": 650.13
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Als ich zwanzig war, habe ich große Feste gemacht.",
+   "ar": "عندما كنت في العشرين، أقمت حفلات كبيرة.",
+   "start": 650.48,
+   "end": 654.08
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Heute ist ein kleines Fest besser.",
+   "ar": "اليوم الحفل الصغير أفضل.",
+   "start": 654.43,
+   "end": 656.95
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Am Ende bin ich müde und glücklich.",
+   "ar": "في النهاية أكون متعباً وسعيداً.",
+   "start": 657.95,
+   "end": 661.51
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وستكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 661.86,
+   "end": 668.06
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Nummer eins. Heute habe ich Geburtstag.",
+   "ar": "الجملة الأولى: اليوم عيد ميلادي.",
+   "start": 668.41,
+   "end": 673.09
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Noch einmal: Heute habe ich Geburtstag. Ihre Runde.",
+   "ar": "ومرة أخرى: اليوم عيد ميلادي. دوركم.",
+   "start": 673.44,
+   "end": 678.76
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Ich hatte es vergessen.",
+   "ar": "الجملة الثانية: كنت قد نسيت ذلك.",
+   "start": 684.44,
+   "end": 687.52
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich hatte es vergessen. Ihre Runde.",
+   "ar": "ومرة أخرى: كنت قد نسيت ذلك. دوركم.",
+   "start": 687.87,
+   "end": 692.75
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Nummer drei. Ich habe zwei Stunden geschlafen.",
+   "ar": "الجملة الثالثة: نمت ساعتين.",
+   "start": 698.43,
+   "end": 702.35
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe zwei Stunden geschlafen. Ihre Runde.",
+   "ar": "ومرة أخرى: نمت ساعتين. دوركم.",
+   "start": 702.7,
+   "end": 708.1
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Nummer vier. Ich habe eine Karte bekommen.",
+   "ar": "الجملة الرابعة: تلقيت بطاقة.",
+   "start": 713.78,
+   "end": 717.42
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe eine Karte bekommen. Ihre Runde.",
+   "ar": "ومرة أخرى: تلقيت بطاقة. دوركم.",
+   "start": 717.77,
+   "end": 722.73
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Sie hat einen Kuchen gebacken.",
+   "ar": "الجملة الخامسة: خبزت كعكة.",
+   "start": 728.41,
+   "end": 732.01
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Noch einmal: Sie hat einen Kuchen gebacken. Ihre Runde.",
+   "ar": "ومرة أخرى: خبزت كعكة. دوركم.",
+   "start": 732.36,
+   "end": 737.04
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Sieben Kerzen auf dem Kuchen.",
+   "ar": "الجملة السادسة: سبع شموع على الكعكة.",
+   "start": 742.72,
+   "end": 747.32
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Noch einmal: Sieben Kerzen auf dem Kuchen. Ihre Runde.",
+   "ar": "ومرة أخرى: سبع شموع على الكعكة. دوركم.",
+   "start": 747.67,
+   "end": 753.75
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Als ich klein war, gab es immer einen Kuchen.",
+   "ar": "الجملة السابعة: عندما كنت صغيرة، كانت هناك دائماً كعكة.",
+   "start": 759.43,
+   "end": 764.51
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Noch einmal: Als ich klein war, gab es immer einen Kuchen. Ihre Runde.",
+   "ar": "ومرة أخرى: عندما كنت صغيرة، كانت هناك دائماً كعكة. دوركم.",
+   "start": 764.86,
+   "end": 771.26
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Nummer acht. Ich muss nicht alles allein machen.",
+   "ar": "الجملة الثامنة: لا يجب أن أفعل كل شيء وحدي.",
+   "start": 776.94,
+   "end": 780.82
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich muss nicht alles allein machen. Ihre Runde.",
+   "ar": "ومرة أخرى: لا يجب أن أفعل كل شيء وحدي. دوركم.",
+   "start": 781.17,
+   "end": 786.61
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Nummer neun. Es ist ein guter Tag.",
+   "ar": "الجملة التاسعة: إنه يوم جيد.",
+   "start": 792.29,
+   "end": 795.45
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Noch einmal: Es ist ein guter Tag. Ihre Runde.",
+   "ar": "ومرة أخرى: إنه يوم جيد. دوركم.",
+   "start": 795.8,
+   "end": 801.24
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Danke, dass du da bist.",
+   "ar": "الجملة العاشرة: شكراً لأنك هنا.",
+   "start": 806.92,
+   "end": 810.32
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Noch einmal: Danke, dass du da bist. Ihre Runde.",
+   "ar": "ومرة أخرى: شكراً لأنك هنا. دوركم.",
+   "start": 811.32,
+   "end": 815.64
+  },
+  {
+   "n": 208,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 821.32,
+   "end": 824.44
+  },
+  {
+   "n": 209,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über euren letzten Geburtstag.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن عيد ميلادكم الأخير.",
+   "start": 824.79,
+   "end": 830.27
+  },
+  {
+   "n": 210,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit «als» und drei mit «wenn».",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل بـ«als» وثلاثاً بـ«wenn».",
+   "start": 830.62,
+   "end": 836.22
+  },
+  {
+   "n": 211,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Ich muss nicht alles allein machen» laut.",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «لا يجب أن أفعل كل شيء وحدي» بصوت عالٍ.",
+   "start": 836.57,
+   "end": 843.05
+  },
+  {
+   "n": 212,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 843.4,
+   "end": 849.2
+  },
+  {
+   "n": 213,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 849.55,
+   "end": 854.51
+  },
+  {
+   "n": 214,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 854.86,
+   "end": 859.62
+  },
+  {
+   "n": 215,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge kommt ein Anruf aus Annas Heimat.",
+   "ar": "في الحلقة القادمة تأتي مكالمة من بلد آنا.",
+   "start": 859.97,
+   "end": 864.65
+  },
+  {
+   "n": 216,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 865.0,
+   "end": 869.8
+  },
+  {
+   "n": 217,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 870.15,
+   "end": 876.07
+  },
+  {
+   "n": 218,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 876.42,
+   "end": 880.9
+  },
+  {
+   "n": 219,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau B1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتوسط الأول.",
+   "start": 881.25,
+   "end": 885.93
+  },
+  {
+   "n": 220,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 886.28,
+   "end": 890.36
+  },
+  {
+   "n": 221,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 890.71,
+   "end": 895.99
+  },
+  {
+   "n": 222,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 896.34,
+   "end": 900.54
+  },
+  {
+   "n": 223,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 900.89,
+   "end": 904.61
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 223,
+  "ver": "52b45449",
+  "prefix": "de-b1-ep16"
+ }
+}
