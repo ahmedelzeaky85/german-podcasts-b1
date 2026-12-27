@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep20",
+ "order": 20,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Ein Jahr",
+ "titleAr": "سنة",
+ "durationSeconds": 981.47,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 23562220,
+   "sha256": "706746aabb6399537a31f80edc7dd65bca6e274c6182827041e6b900c3872428"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 16346816,
+   "sha256": "e54f617f965ec59002c2ff90aa61f617a9a3f23bbd4081ffff637a642329052e"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13259822,
+   "sha256": "8bb272c0915de74e9b37d85db8140ae0c01128d0a12dd69bfbed456defc0a318"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 225,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep20/lines/",
+  "ext": "mp3",
+  "count": 225,
+  "ver": "a9d0ace4",
+  "prefix": "de-b1-ep20"
+ },
+ "arVtt": "ep20.ar.vtt",
+ "arVttBytes": 20539,
+ "arVttSha256": "b29f52d2b806638c901712668754cf2bbf29d74cdde16e8ce18204dfc69abf16",
+ "arabicLatinLines": []
+}

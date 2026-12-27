@@ -1,0 +1,1856 @@
+{
+ "id": "de-b1-ep20",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 20,
+ "titleEn": "Ein Jahr",
+ "titleAr": "سنة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 981.47,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep20/720.mp4",
+   "bytes": 23562220,
+   "producerVerified": false,
+   "sha256": "706746aabb6399537a31f80edc7dd65bca6e274c6182827041e6b900c3872428"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep20/480.mp4",
+   "bytes": 16346816,
+   "producerVerified": false,
+   "sha256": "e54f617f965ec59002c2ff90aa61f617a9a3f23bbd4081ffff637a642329052e"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep20/240.mp4",
+   "bytes": 13259822,
+   "producerVerified": false,
+   "sha256": "8bb272c0915de74e9b37d85db8140ae0c01128d0a12dd69bfbed456defc0a318"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep20/ep20.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.52
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau B1, Folge zwanzig. Die letzte Folge dieser Staffel.",
+   "ar": "هذا المستوى المتوسط الأول، الحلقة العشرون. الحلقة الأخيرة من هذه السلسلة.",
+   "start": 7.87,
+   "end": 13.91
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Es ist der letzte Abend des Jahres. Anna sitzt in ihrer Küche und schaut aus dem Fenster.",
+   "ar": "إنه آخر مساء في السنة. تجلس آنا في مطبخها وتنظر من النافذة.",
+   "start": 14.26,
+   "end": 20.94
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Vor einem Jahr war sie neu hier. Sie kannte niemanden. Sie hatte Angst vor dem Telefon.",
+   "ar": "قبل سنة كانت جديدة هنا. لم تعرف أحداً. كانت تخاف من الهاتف.",
+   "start": 21.29,
+   "end": 28.05
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Ein Jahr».",
+   "ar": "القصة عنوانها «سنة».",
+   "start": 28.4,
+   "end": 30.92
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Es ist keine Rückschau mit Listen. Es ist ein Abend mit Kuchen, mit einem Anruf und mit einem Kind, das nicht schlafen will.",
+   "ar": "إنها ليست مراجعة بالقوائم. إنها مساء مع كعكة، ومع مكالمة، ومع طفل لا يريد أن ينام.",
+   "start": 31.27,
+   "end": 40.03
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 40.38,
+   "end": 45.74
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 46.09,
+   "end": 52.61
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 52.96,
+   "end": 58.96
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 59.96,
+   "end": 62.52
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Und? Was machst du heute Abend?",
+   "ar": "وماذا؟ ماذا ستفعلين هذا المساء؟",
+   "start": 62.87,
+   "end": 65.43
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Nichts Besonderes. Wir bleiben zu Hause.",
+   "ar": "لا شيء خاص. سنبقى في البيت.",
+   "start": 65.78,
+   "end": 69.02
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Kein Fest?",
+   "ar": "لا حفل؟",
+   "start": 69.37,
+   "end": 70.85
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Die Nachbarin kommt mit ihrer Tochter. Wir essen und reden.",
+   "ar": "تأتي الجارة مع ابنتها. نأكل ونتحدث.",
+   "start": 71.2,
+   "end": 76.0
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Das ist ein Fest.",
+   "ar": "هذا حفل.",
+   "start": 76.35,
+   "end": 78.19
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Ein kleines Fest. Das ist mir lieber als ein großes.",
+   "ar": "حفل صغير. هذا أحب إليّ من حفل كبير.",
+   "start": 78.54,
+   "end": 82.42
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Seit wann?",
+   "ar": "منذ متى؟",
+   "start": 82.77,
+   "end": 84.09
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Seit einem Jahr. Seit ich hier allein angefangen habe.",
+   "ar": "منذ سنة. منذ أن بدأت هنا وحدي.",
+   "start": 84.44,
+   "end": 88.4
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Und wie war das erste Fest hier?",
+   "ar": "وكيف كان أول حفل هنا؟",
+   "start": 88.75,
+   "end": 91.51
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Es war das schlimmste Fest meines Lebens.",
+   "ar": "كان أسوأ حفل في حياتي.",
+   "start": 91.86,
+   "end": 95.06
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "So schlimm?",
+   "ar": "بهذا السوء؟",
+   "start": 95.41,
+   "end": 97.01
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Ich habe allein auf dem Bett gesessen. Um zwölf habe ich geschlafen.",
+   "ar": "جلست وحدي على السرير. في الثانية عشرة كنت نائمة.",
+   "start": 97.36,
+   "end": 102.16
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Und dieses Jahr?",
+   "ar": "وهذه السنة؟",
+   "start": 102.51,
+   "end": 104.23
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Dieses Jahr habe ich zwei Menschen am Tisch. Und dich am Telefon.",
+   "ar": "هذه السنة عندي شخصان على الطاولة. وأنت على الهاتف.",
+   "start": 104.58,
+   "end": 109.58
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Dann ist es besser geworden.",
+   "ar": "إذاً صار أفضل.",
+   "start": 109.93,
+   "end": 112.09
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Viel besser. Aber ich merke es erst jetzt.",
+   "ar": "أفضل بكثير. لكنني ألاحظ ذلك الآن فقط.",
+   "start": 112.44,
+   "end": 116.08
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Warum jetzt?",
+   "ar": "لماذا الآن؟",
+   "start": 116.43,
+   "end": 117.95
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Weil mein Sohn vorhin gesagt hat: «Mama, wir sind keine neuen Leute mehr.»",
+   "ar": "لأن ابني قال قبل قليل: «ماما، نحن لم نعد أشخاصاً جدداً.»",
+   "start": 118.3,
+   "end": 123.94
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Er hat recht. Ihr seid keine neuen Leute mehr.",
+   "ar": "معك حق. أنتما لم تعودا أشخاصاً جدداً.",
+   "start": 124.29,
+   "end": 127.89
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Ich habe mich so an das Wort «neu» gewöhnt.",
+   "ar": "لقد اعتدت كلمة «جديد» كثيراً.",
+   "start": 128.24,
+   "end": 131.72
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Und was ist jetzt neu?",
+   "ar": "وما الجديد الآن؟",
+   "start": 132.07,
+   "end": 134.11
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Der Kalender an der Tür. Die Anrufe am Freitag. Die Nachbarin am Tisch.",
+   "ar": "التقويم على الباب. والمكالمات يوم الجمعة. والجارة على الطاولة.",
+   "start": 134.46,
+   "end": 141.34
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Das sind keine neuen Sachen. Das sind deine Sachen.",
+   "ar": "هذه ليست أشياء جديدة. هذه أشياؤك.",
+   "start": 141.69,
+   "end": 145.53
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Ja. Es klingt komisch, aber ich bin stolzer auf diese drei Sachen als auf alles andere.",
+   "ar": "نعم. يبدو غريباً، لكنني أفتخر بهذه الأشياء الثلاثة أكثر من أي شيء آخر.",
+   "start": 145.88,
+   "end": 152.76
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Worauf bist du am stolzesten?",
+   "ar": "بماذا تفتخرين أكثر شيء؟",
+   "start": 153.11,
+   "end": 155.59
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Auf den ersten Anruf bei der Werkstatt. Ohne nachzudenken.",
+   "ar": "بأول مكالمة إلى الورشة. دون تفكير.",
+   "start": 155.94,
+   "end": 160.54
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Warum das?",
+   "ar": "لماذا ذلك؟",
+   "start": 160.89,
+   "end": 162.25
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Weil ich früher niemanden angerufen habe. Ich habe gewartet.",
+   "ar": "لأنني سابقاً لم أتصل بأحد. كنت أنتظر.",
+   "start": 162.6,
+   "end": 166.96
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Und jetzt?",
+   "ar": "والآن؟",
+   "start": 167.31,
+   "end": 168.51
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Jetzt rufe ich an. Meistens sofort.",
+   "ar": "الآن أتصل. غالباً فوراً.",
+   "start": 168.86,
+   "end": 172.34
+  },
+  {
+   "n": 41,
+   "speaker": "Jonas",
+   "en": "Dann hast du das Wichtigste gelernt.",
+   "ar": "إذاً تعلمتِ أهم شيء.",
+   "start": 172.69,
+   "end": 175.33
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Ich habe viel gelernt. Aber das war das Wichtigste.",
+   "ar": "تعلمت كثيراً. لكن هذا كان الأهم.",
+   "start": 176.33,
+   "end": 180.65
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 181.0,
+   "end": 186.2
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Wir bleiben zu Hause. Ein kleines Fest.",
+   "ar": "سنبقى في البيت. حفل صغير.",
+   "start": 186.55,
+   "end": 189.75
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Es war das schlimmste Fest meines Lebens.",
+   "ar": "كان أسوأ حفل في حياتي.",
+   "start": 190.1,
+   "end": 193.46
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Dieses Jahr habe ich zwei Menschen am Tisch.",
+   "ar": "هذه السنة عندي شخصان على الطاولة.",
+   "start": 193.81,
+   "end": 196.85
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Wir sind keine neuen Leute mehr.",
+   "ar": "لم نعد أشخاصاً جدداً.",
+   "start": 197.2,
+   "end": 199.96
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Ich bin stolzer auf diese drei Sachen.",
+   "ar": "أفتخر بهذه الأشياء الثلاثة أكثر.",
+   "start": 200.31,
+   "end": 203.47
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "«Stolz auf» heißt: ich freue mich über etwas, das ich gemacht habe.",
+   "ar": "«stolz auf» تعني: أفرح بشيء فعلته.",
+   "start": 203.82,
+   "end": 208.54
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "«Sich gewöhnen an» heißt: etwas wird normal für mich.",
+   "ar": "«sich gewöhnen an» تعني: يصبح شيء عادياً لي.",
+   "start": 208.89,
+   "end": 213.57
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Der Komparativ von «stolz» ist «stolzer», der Superlativ «am stolzesten».",
+   "ar": "صيغة المقارنة من «stolz» هي «stolzer»، والتفضيل «am stolzesten».",
+   "start": 213.92,
+   "end": 220.84
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Jetzt rufe ich an. Meistens sofort.",
+   "ar": "الآن أتصل. غالباً فوراً.",
+   "start": 221.84,
+   "end": 224.88
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Und? Sind sie schon da?",
+   "ar": "وماذا؟ هل وصلوا؟",
+   "start": 225.23,
+   "end": 227.39
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Seit einer halben Stunde. Wir sitzen in der Küche.",
+   "ar": "منذ نصف ساعة. نجلس في المطبخ.",
+   "start": 227.74,
+   "end": 231.82
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Was gibt es?",
+   "ar": "ماذا يوجد للأكل؟",
+   "start": 232.17,
+   "end": 233.73
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Einen Auflauf. Mit Kartoffeln und Käse. Das einfachste Essen der Welt.",
+   "ar": "طبق مخبوز. مع البطاطس والجبن. أبسط طعام في العالم.",
+   "start": 234.08,
+   "end": 239.8
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Und der Kuchen?",
+   "ar": "والكعكة؟",
+   "start": 240.15,
+   "end": 241.59
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Den hat die Nachbarin gebracht. Er ist größer als meiner.",
+   "ar": "أحضرتها الجارة. إنها أكبر من كعكتي.",
+   "start": 241.94,
+   "end": 246.1
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Und besser?",
+   "ar": "وأفضل؟",
+   "start": 246.45,
+   "end": 247.85
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Viel besser. Ich sage es ihr aber nicht.",
+   "ar": "أفضل بكثير. لكنني لن أخبرها.",
+   "start": 248.2,
+   "end": 251.72
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Warum nicht?",
+   "ar": "لماذا لا؟",
+   "start": 252.07,
+   "end": 253.51
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Weil sie sonst jede Woche einen bringt.",
+   "ar": "لأنها ستأتي بواحدة كل أسبوع حينها.",
+   "start": 253.86,
+   "end": 256.7
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Das wäre das beste Jahr deines Lebens.",
+   "ar": "ستكون أفضل سنة في حياتك.",
+   "start": 257.05,
+   "end": 260.21
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Das ist es schon.",
+   "ar": "إنها كذلك بالفعل.",
+   "start": 260.56,
+   "end": 262.24
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Und was macht dein Sohn?",
+   "ar": "وماذا يفعل ابنك؟",
+   "start": 262.59,
+   "end": 264.75
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Er will nicht ins Bett. Er sagt: «Ich bin der Gastgeber.»",
+   "ar": "لا يريد أن ينام. يقول: «أنا المضيف.»",
+   "start": 265.1,
+   "end": 269.62
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Der Gastgeber?",
+   "ar": "المضيف؟",
+   "start": 269.97,
+   "end": 271.65
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Er hat den Tisch gedeckt. Mit vier Tellern und drei Kerzen.",
+   "ar": "جهّز الطاولة. بأربعة أطباق وثلاث شموع.",
+   "start": 272.0,
+   "end": 277.04
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Vier Teller?",
+   "ar": "أربعة أطباق؟",
+   "start": 277.39,
+   "end": 278.83
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Für mich, für ihn, für die Nachbarin, für ihre Tochter.",
+   "ar": "لي، وله، وللجارة، ولابنتها.",
+   "start": 279.18,
+   "end": 284.46
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Und der vierte?",
+   "ar": "والرابع؟",
+   "start": 284.81,
+   "end": 286.17
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Es sind vier. Ich habe mich verzählt.",
+   "ar": "إنها أربعة. أخطأت في العدّ.",
+   "start": 286.52,
+   "end": 289.12
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Und die Kerzen?",
+   "ar": "والشموع؟",
+   "start": 289.47,
+   "end": 290.91
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Drei. Eine weniger als Teller. Er hat es nicht gemerkt.",
+   "ar": "ثلاث. واحدة أقل من الأطباق. لم يلاحظ.",
+   "start": 291.26,
+   "end": 296.9
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Kinder zählen anders.",
+   "ar": "الأطفال يعدّون بشكل مختلف.",
+   "start": 297.25,
+   "end": 299.33
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Mama, wir brauchen mehr Kerzen. Es ist dunkler als letztes Jahr.»",
+   "ar": "قال: «ماما، نحتاج شموعاً أكثر. الجو أظلم من السنة الماضية.»",
+   "start": 299.68,
+   "end": 306.12
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Er hat recht. Es wird um vier dunkel.",
+   "ar": "معك حق. يظلم الجو في الرابعة.",
+   "start": 306.47,
+   "end": 309.91
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Dann hat er eine vierte Kerze geholt. Aus meinem Schrank.",
+   "ar": "ثم أحضر شمعة رابعة. من خزانتي.",
+   "start": 310.26,
+   "end": 314.98
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 315.33,
+   "end": 316.25
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Jetzt sind es vier. Wie die Teller.",
+   "ar": "الآن هي أربع. مثل الأطباق.",
+   "start": 316.6,
+   "end": 320.12
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "Dann ist die Welt wieder in Ordnung.",
+   "ar": "إذاً العالم صار منظماً مرة أخرى.",
+   "start": 320.47,
+   "end": 323.27
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Für ihn ja. Für mich auch. Ich mag es, wenn die Zahlen stimmen.",
+   "ar": "بالنسبة له نعم. ولي أيضاً. أحب أن تكون الأرقام صحيحة.",
+   "start": 323.62,
+   "end": 328.66
+  },
+  {
+   "n": 83,
+   "speaker": "Jonas",
+   "en": "Du bist die einzige Person, die ich kenne, die Teller zählt.",
+   "ar": "أنت الشخص الوحيد الذي أعرفه ويعدّ الأطباق.",
+   "start": 329.01,
+   "end": 333.49
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Ich zähle alles. Kinder, Teller, Kerzen.",
+   "ar": "أعدّ كل شيء. الأطفال، والأطباق، والشموع.",
+   "start": 333.84,
+   "end": 338.08
+  },
+  {
+   "n": 85,
+   "speaker": "Jonas",
+   "en": "Und Anrufe?",
+   "ar": "والمكالمات؟",
+   "start": 338.43,
+   "end": 340.07
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Anrufe zähle ich nicht mehr. Sie sind jetzt normal.",
+   "ar": "لم أعد أعدّ المكالمات. صارت عادية الآن.",
+   "start": 341.07,
+   "end": 345.07
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 345.42,
+   "end": 349.26
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Das einfachste Essen der Welt.",
+   "ar": "أبسط طعام في العالم.",
+   "start": 349.61,
+   "end": 351.97
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Er ist größer als meiner.",
+   "ar": "إنها أكبر من كعكتي.",
+   "start": 352.32,
+   "end": 354.76
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Ich bin der Gastgeber.",
+   "ar": "أنا المضيف.",
+   "start": 355.11,
+   "end": 357.07
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Es ist dunkler als letztes Jahr.",
+   "ar": "الجو أظلم من السنة الماضية.",
+   "start": 357.42,
+   "end": 359.94
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Anrufe zähle ich nicht mehr.",
+   "ar": "لم أعد أعدّ المكالمات.",
+   "start": 360.29,
+   "end": 362.65
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "«Der Gastgeber» empfängt die Gäste.",
+   "ar": "«der Gastgeber» يستقبل الضيوف.",
+   "start": 363.0,
+   "end": 366.04
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "«Den Tisch decken» heißt: Teller und Gläser hinstellen.",
+   "ar": "«den Tisch decken» تعني: يضع الأطباق والكؤوس.",
+   "start": 366.39,
+   "end": 371.55
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "«Dunkler» ist der Komparativ von «dunkel».",
+   "ar": "«dunkler» هي صيغة المقارنة من «dunkel».",
+   "start": 371.9,
+   "end": 375.54
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Ich mag es, wenn die Zahlen stimmen.",
+   "ar": "أحب أن تكون الأرقام صحيحة.",
+   "start": 376.54,
+   "end": 379.02
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Und? Ist es schon zwölf?",
+   "ar": "وماذا؟ هل هي الثانية عشرة؟",
+   "start": 379.37,
+   "end": 381.73
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Seit zehn Minuten. Wir haben angestoßen.",
+   "ar": "منذ عشر دقائق. شربنا نخباً.",
+   "start": 382.08,
+   "end": 385.16
+  },
+  {
+   "n": 99,
+   "speaker": "Jonas",
+   "en": "Womit?",
+   "ar": "بماذا؟",
+   "start": 385.51,
+   "end": 386.67
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Mit Saft. Für die Kinder. Und für mich auch.",
+   "ar": "بعصير. للأطفال. ولي أيضاً.",
+   "start": 387.02,
+   "end": 390.62
+  },
+  {
+   "n": 101,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 390.97,
+   "end": 392.13
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Dann hat meine Mutter angerufen.",
+   "ar": "ثم اتصلت أمي.",
+   "start": 392.48,
+   "end": 395.32
+  },
+  {
+   "n": 103,
+   "speaker": "Jonas",
+   "en": "Um Mitternacht bei ihr?",
+   "ar": "في منتصف الليل عندها؟",
+   "start": 395.67,
+   "end": 397.75
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Bei ihr war es elf. Sie wollte nicht warten.",
+   "ar": "عندها كانت الحادية عشرة. لم ترد الانتظار.",
+   "start": 398.1,
+   "end": 401.98
+  },
+  {
+   "n": 105,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 402.33,
+   "end": 403.21
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt: «Ich bin dieses Jahr stärker geworden.»",
+   "ar": "قالت: «لقد أصبحت أقوى هذه السنة.»",
+   "start": 403.56,
+   "end": 407.68
+  },
+  {
+   "n": 107,
+   "speaker": "Jonas",
+   "en": "Das ist ein guter Satz.",
+   "ar": "هذه جملة جيدة.",
+   "start": 408.03,
+   "end": 410.15
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Ich auch.» Und dann haben wir beide gelacht.",
+   "ar": "قلت: «وأنا أيضاً.» ثم ضحكنا نحن الاثنان.",
+   "start": 410.5,
+   "end": 414.94
+  },
+  {
+   "n": 109,
+   "speaker": "Jonas",
+   "en": "Und dein Sohn?",
+   "ar": "وابنك؟",
+   "start": 415.29,
+   "end": 416.77
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Er ist um halb eins eingeschlafen. Auf dem Sofa. Mit dem Kalender in der Hand.",
+   "ar": "نام في الثانية عشرة والنصف. على الأريكة. والتقويم في يده.",
+   "start": 417.12,
+   "end": 423.48
+  },
+  {
+   "n": 111,
+   "speaker": "Jonas",
+   "en": "Mit dem Kalender?",
+   "ar": "مع التقويم؟",
+   "start": 423.83,
+   "end": 425.31
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Er hat das erste Kreuz gemacht. Er wollte es mir zeigen.",
+   "ar": "وضع العلامة الأولى. أراد أن يريني.",
+   "start": 425.66,
+   "end": 429.46
+  },
+  {
+   "n": 113,
+   "speaker": "Jonas",
+   "en": "Dann ist das Jahr für ihn geschafft.",
+   "ar": "إذاً السنة انتهت بالنسبة له.",
+   "start": 429.81,
+   "end": 432.33
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Für ihn ist es geschafft. Für mich fängt etwas Neues an.",
+   "ar": "بالنسبة له انتهت. وبالنسبة لي يبدأ شيء جديد.",
+   "start": 432.68,
+   "end": 436.64
+  },
+  {
+   "n": 115,
+   "speaker": "Jonas",
+   "en": "Was fängt an?",
+   "ar": "ماذا يبدأ؟",
+   "start": 436.99,
+   "end": 438.47
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Ich weiß es nicht. Und das ist dieses Mal kein Problem.",
+   "ar": "لا أعرف. وهذه المرة ليس مشكلة.",
+   "start": 438.82,
+   "end": 442.94
+  },
+  {
+   "n": 117,
+   "speaker": "Jonas",
+   "en": "Warum nicht?",
+   "ar": "لماذا لا؟",
+   "start": 443.29,
+   "end": 444.77
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Weil ich weiß, dass ich es schaffe. Ich habe es ein Jahr lang geschafft.",
+   "ar": "لأنني أعرف أنني سأتمكن. لقد تمكنت سنة كاملة.",
+   "start": 445.12,
+   "end": 449.48
+  },
+  {
+   "n": 119,
+   "speaker": "Jonas",
+   "en": "Das ist das Beste, was du sagen kannst.",
+   "ar": "هذا أفضل ما يمكنك قوله.",
+   "start": 449.83,
+   "end": 452.67
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Ich weiß. Ich sage es mir jeden Tag. Manchmal laut.",
+   "ar": "أعرف. أقوله لنفسي كل يوم. أحياناً بصوت عالٍ.",
+   "start": 453.02,
+   "end": 457.38
+  },
+  {
+   "n": 121,
+   "speaker": "Jonas",
+   "en": "Und was machst du morgen?",
+   "ar": "وماذا ستفعلين غداً؟",
+   "start": 457.73,
+   "end": 459.93
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Morgen? Morgen schlafen wir lange. Und dann gehen wir spazieren.",
+   "ar": "غداً؟ غداً سننام طويلاً. ثم نتمشى.",
+   "start": 460.28,
+   "end": 465.72
+  },
+  {
+   "n": 123,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 466.07,
+   "end": 467.19
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Dann geht das Leben weiter. Mit Deutsch. Mit Arbeit. Mit Anrufen am Freitag.",
+   "ar": "ثم تمضي الحياة. مع الألمانية. مع العمل. مع مكالمات يوم الجمعة.",
+   "start": 467.54,
+   "end": 474.06
+  },
+  {
+   "n": 125,
+   "speaker": "Jonas",
+   "en": "Und mit mir?",
+   "ar": "ومعي؟",
+   "start": 474.41,
+   "end": 475.93
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Mit dir. Du warst dieses Jahr am Telefon, wenn ich allein war.",
+   "ar": "معك. كنت هذا العام على الهاتف حين كنت وحدي.",
+   "start": 476.28,
+   "end": 480.96
+  },
+  {
+   "n": 127,
+   "speaker": "Jonas",
+   "en": "Ich habe nur zugehört.",
+   "ar": "أنا استمعت فقط.",
+   "start": 481.31,
+   "end": 483.27
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Du hast zugehört. Das ist mehr, als du denkst.",
+   "ar": "استمعت. هذا أكثر مما تظن.",
+   "start": 483.62,
+   "end": 487.3
+  },
+  {
+   "n": 129,
+   "speaker": "Jonas",
+   "en": "Dann hören wir weiter zu.",
+   "ar": "إذاً سنواصل الاستماع.",
+   "start": 487.65,
+   "end": 489.53
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Gute Nacht, Jonas. Und danke.",
+   "ar": "تصبح على خير يا يوناس. وشكراً.",
+   "start": 489.88,
+   "end": 492.56
+  },
+  {
+   "n": 131,
+   "speaker": "Jonas",
+   "en": "Gute Nacht, Anna. Auf ein neues Jahr.",
+   "ar": "تصبحين على خير يا آنا. إلى سنة جديدة.",
+   "start": 493.56,
+   "end": 496.68
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 497.03,
+   "end": 500.91
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Wir haben angestoßen.",
+   "ar": "شربنا نخباً.",
+   "start": 501.26,
+   "end": 503.58
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Ich bin dieses Jahr stärker geworden.",
+   "ar": "لقد أصبحت أقوى هذه السنة.",
+   "start": 503.93,
+   "end": 506.89
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Ich habe es ein Jahr lang geschafft.",
+   "ar": "تمكنت سنة كاملة.",
+   "start": 507.24,
+   "end": 510.4
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Ich weiß, dass ich es schaffe.",
+   "ar": "أعرف أنني سأتمكن.",
+   "start": 510.75,
+   "end": 512.67
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Auf ein neues Jahr.",
+   "ar": "إلى سنة جديدة.",
+   "start": 513.02,
+   "end": 514.98
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "«Anstoßen» heißt: mit dem Glas «Prost» sagen.",
+   "ar": "«anstoßen» تعني: تقول «في صحتك» بالكأس.",
+   "start": 515.33,
+   "end": 519.45
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "«Schaffen» heißt: etwas Schwieriges zu Ende bringen.",
+   "ar": "«schaffen» تعني: يُنهي شيئاً صعباً.",
+   "start": 519.8,
+   "end": 524.08
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "«Stärker» ist der Komparativ von «stark».",
+   "ar": "«stärker» هي صيغة المقارنة من «stark».",
+   "start": 524.43,
+   "end": 527.91
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Ich weiß, dass ich es schaffe.",
+   "ar": "أعرف أنني سأتمكن.",
+   "start": 528.91,
+   "end": 531.03
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 531.38,
+   "end": 536.66
+  },
+  {
+   "n": 143,
+   "speaker": "Jonas",
+   "en": "Wer ist am Abend da?",
+   "ar": "من موجود في المساء؟",
+   "start": 537.01,
+   "end": 539.49
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Die Nachbarin und ihre Tochter.",
+   "ar": "الجارة وابنتها.",
+   "start": 539.84,
+   "end": 542.6
+  },
+  {
+   "n": 145,
+   "speaker": "Jonas",
+   "en": "Was gibt es zu essen?",
+   "ar": "ماذا يوجد للأكل؟",
+   "start": 542.95,
+   "end": 544.79
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Einen Auflauf und einen Kuchen.",
+   "ar": "طبق مخبوز وكعكة.",
+   "start": 545.14,
+   "end": 548.14
+  },
+  {
+   "n": 147,
+   "speaker": "Jonas",
+   "en": "Wer hat um Mitternacht angerufen?",
+   "ar": "من اتصل في منتصف الليل؟",
+   "start": 548.49,
+   "end": 550.97
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Ihre Mutter.",
+   "ar": "أمها.",
+   "start": 551.97,
+   "end": 553.37
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 553.72,
+   "end": 556.56
+  },
+  {
+   "n": 150,
+   "speaker": "Jonas",
+   "en": "Wer ist am Abend da?",
+   "ar": "من موجود في المساء؟",
+   "start": 556.91,
+   "end": 558.87
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Die Nachbarin und ihre Tochter.",
+   "ar": "الجارة وابنتها.",
+   "start": 559.22,
+   "end": 561.9
+  },
+  {
+   "n": 152,
+   "speaker": "Jonas",
+   "en": "Was gibt es zu essen?",
+   "ar": "ماذا يوجد للأكل؟",
+   "start": 562.25,
+   "end": 563.97
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Einen Auflauf und einen Kuchen.",
+   "ar": "طبق مخبوز وكعكة.",
+   "start": 564.32,
+   "end": 567.24
+  },
+  {
+   "n": 154,
+   "speaker": "Jonas",
+   "en": "Wer hat um Mitternacht angerufen?",
+   "ar": "من اتصل في منتصف الليل؟",
+   "start": 567.59,
+   "end": 570.39
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Ihre Mutter.",
+   "ar": "أمها.",
+   "start": 571.39,
+   "end": 572.75
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 573.1,
+   "end": 578.46
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Wie war das erste Fest in Deutschland? Ihre Runde.",
+   "ar": "كيف كان أول حفل في ألمانيا؟ دوركم.",
+   "start": 578.81,
+   "end": 583.13
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Es war das schlimmste Fest ihres Lebens.",
+   "ar": "كان أسوأ حفل في حياتها.",
+   "start": 588.81,
+   "end": 591.89
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Wer hat den Tisch gedeckt? Ihre Runde.",
+   "ar": "من جهّز الطاولة؟ دوركم.",
+   "start": 592.24,
+   "end": 595.48
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Ihr Sohn. Er war der Gastgeber.",
+   "ar": "ابنها. كان المضيف.",
+   "start": 601.16,
+   "end": 604.16
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Was hat ihre Mutter gesagt? Ihre Runde.",
+   "ar": "ماذا قالت أمها؟ دوركم.",
+   "start": 604.51,
+   "end": 608.07
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Ich bin dieses Jahr stärker geworden.",
+   "ar": "لقد أصبحت أقوى هذه السنة.",
+   "start": 613.75,
+   "end": 616.23
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Was macht Anna morgen? Ihre Runde.",
+   "ar": "ماذا ستفعل آنا غداً؟ دوركم.",
+   "start": 616.58,
+   "end": 620.1
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Sie schläft lange und geht spazieren.",
+   "ar": "ستنام طويلاً وتتمشى.",
+   "start": 621.1,
+   "end": 624.62
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: der Komparativ und der Superlativ. Hört die Beispiele.",
+   "ar": "نقطة أخيرة: المقارنة والتفضيل. استمعوا إلى الأمثلة.",
+   "start": 624.97,
+   "end": 630.57
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Es ist besser geworden. Es ist viel besser.",
+   "ar": "لقد صار أفضل. إنه أفضل بكثير.",
+   "start": 630.92,
+   "end": 634.72
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Es war das schlimmste Fest meines Lebens.",
+   "ar": "كان أسوأ حفل في حياتي.",
+   "start": 635.07,
+   "end": 638.43
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Ich bin stolzer auf diese drei Sachen als auf alles andere.",
+   "ar": "أفتخر بهذه الأشياء الثلاثة أكثر من أي شيء آخر.",
+   "start": 638.78,
+   "end": 643.18
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Der Komparativ endet auf «-er»: besser, größer, stärker, dunkler.",
+   "ar": "صيغة المقارنة تنتهي بـ«-er»: أفضل، أكبر، أقوى، أظلم.",
+   "start": 643.53,
+   "end": 651.01
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Der Superlativ steht mit «am» und «-sten»: am besten, am schlimmsten.",
+   "ar": "صيغة التفضيل تأتي مع «am» و«-sten»: الأفضل، الأسوأ.",
+   "start": 651.36,
+   "end": 658.72
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Beim Vergleich steht «als»: besser als früher. Und «so ... wie» bei Gleichheit: so gut wie immer.",
+   "ar": "في المقارنة تأتي «als»: أفضل من قبل. و«so ... wie» عند التساوي: جيد كما هو دائماً.",
+   "start": 659.72,
+   "end": 668.44
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 668.79,
+   "end": 673.99
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Es ist der letzte Abend des Jahres.",
+   "ar": "إنه آخر مساء في السنة.",
+   "start": 674.34,
+   "end": 677.74
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Ein kleines Fest ist mir lieber als ein großes.",
+   "ar": "الحفل الصغير أحب إليّ من الكبير.",
+   "start": 678.09,
+   "end": 681.81
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Wir sind keine neuen Leute mehr.",
+   "ar": "لم نعد أشخاصاً جدداً.",
+   "start": 682.16,
+   "end": 684.88
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Ich bin dieses Jahr stärker geworden.",
+   "ar": "لقد أصبحت أقوى هذه السنة.",
+   "start": 685.23,
+   "end": 688.35
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Ich habe es ein Jahr lang geschafft.",
+   "ar": "تمكنت سنة كاملة.",
+   "start": 688.7,
+   "end": 691.26
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Ich weiß, dass ich es schaffe.",
+   "ar": "أعرف أنني سأتمكن.",
+   "start": 691.61,
+   "end": 693.93
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Du hast zugehört. Das ist mehr, als du denkst.",
+   "ar": "استمعت. هذا أكثر مما تظن.",
+   "start": 694.28,
+   "end": 697.72
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Auf ein neues Jahr.",
+   "ar": "إلى سنة جديدة.",
+   "start": 698.72,
+   "end": 700.32
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über ein Jahr.",
+   "ar": "التمرين الأخير: ست جمل عن سنة.",
+   "start": 700.67,
+   "end": 704.83
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Vor einem Jahr war vieles schwerer als heute.",
+   "ar": "قبل سنة كان كثير من الأشياء أصعب من اليوم.",
+   "start": 705.18,
+   "end": 708.86
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Ich habe mehr gelernt, als ich gedacht habe.",
+   "ar": "تعلمت أكثر مما فكرت.",
+   "start": 709.21,
+   "end": 712.57
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Meine Fehler waren kleiner, als sie sich angefühlt haben.",
+   "ar": "أخطائي كانت أصغر مما شعرت به.",
+   "start": 712.92,
+   "end": 716.96
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Ich bin ruhiger geworden. Und schneller im Entscheiden.",
+   "ar": "أصبحت أهدأ. وأسرع في القرار.",
+   "start": 717.31,
+   "end": 721.27
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Am wichtigsten waren die Menschen, nicht die Sätze.",
+   "ar": "الأهم كان الناس، لا الجمل.",
+   "start": 721.62,
+   "end": 725.5
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Nächstes Jahr will ich noch besser zuhören.",
+   "ar": "السنة القادمة أريد أن أستمع أفضل.",
+   "start": 726.5,
+   "end": 729.74
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وستكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 730.09,
+   "end": 736.37
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Nummer eins. Heute ist der letzte Abend des Jahres.",
+   "ar": "الجملة الأولى: الليلة آخر مساء في السنة.",
+   "start": 736.72,
+   "end": 742.04
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Noch einmal: Heute ist der letzte Abend des Jahres. Ihre Runde.",
+   "ar": "ومرة أخرى: الليلة آخر مساء في السنة. دوركم.",
+   "start": 742.39,
+   "end": 747.63
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Wir bleiben zu Hause.",
+   "ar": "الجملة الثانية: سنبقى في البيت.",
+   "start": 753.31,
+   "end": 756.95
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wir bleiben zu Hause. Ihre Runde.",
+   "ar": "ومرة أخرى: سنبقى في البيت. دوركم.",
+   "start": 757.3,
+   "end": 762.34
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Nummer drei. Wir sind keine neuen Leute mehr.",
+   "ar": "الجملة الثالثة: لم نعد أشخاصاً جدداً.",
+   "start": 768.02,
+   "end": 771.98
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wir sind keine neuen Leute mehr. Ihre Runde.",
+   "ar": "ومرة أخرى: لم نعد أشخاصاً جدداً. دوركم.",
+   "start": 772.33,
+   "end": 777.73
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Nummer vier. Es ist besser geworden.",
+   "ar": "الجملة الرابعة: لقد صار أفضل.",
+   "start": 783.41,
+   "end": 786.53
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Noch einmal: Es ist besser geworden. Ihre Runde.",
+   "ar": "ومرة أخرى: لقد صار أفضل. دوركم.",
+   "start": 786.88,
+   "end": 791.68
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Ich bin dieses Jahr stärker geworden.",
+   "ar": "الجملة الخامسة: لقد أصبحت أقوى هذه السنة.",
+   "start": 797.36,
+   "end": 802.0
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bin dieses Jahr stärker geworden. Ihre Runde.",
+   "ar": "ومرة أخرى: لقد أصبحت أقوى هذه السنة. دوركم.",
+   "start": 802.35,
+   "end": 807.75
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Ich habe es ein Jahr lang geschafft.",
+   "ar": "الجملة السادسة: تمكنت سنة كاملة.",
+   "start": 813.43,
+   "end": 817.83
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe es ein Jahr lang geschafft. Ihre Runde.",
+   "ar": "ومرة أخرى: تمكنت سنة كاملة. دوركم.",
+   "start": 818.18,
+   "end": 823.66
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Ich weiß, dass ich es schaffe.",
+   "ar": "الجملة السابعة: أعرف أنني سأتمكن.",
+   "start": 829.34,
+   "end": 833.14
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich weiß, dass ich es schaffe. Ihre Runde.",
+   "ar": "ومرة أخرى: أعرف أنني سأتمكن. دوركم.",
+   "start": 833.49,
+   "end": 838.33
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Nummer acht. Du hast zugehört.",
+   "ar": "الجملة الثامنة: استمعت.",
+   "start": 844.01,
+   "end": 847.05
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Noch einmal: Du hast zugehört. Ihre Runde.",
+   "ar": "ومرة أخرى: استمعت. دوركم.",
+   "start": 847.4,
+   "end": 851.8
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Nummer neun. Auf ein neues Jahr.",
+   "ar": "الجملة التاسعة: إلى سنة جديدة.",
+   "start": 857.48,
+   "end": 860.44
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Noch einmal: Auf ein neues Jahr. Ihre Runde.",
+   "ar": "ومرة أخرى: إلى سنة جديدة. دوركم.",
+   "start": 860.79,
+   "end": 865.27
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Ich mache weiter. Jeden Tag.",
+   "ar": "الجملة العاشرة: سأواصل. كل يوم.",
+   "start": 870.95,
+   "end": 875.39
+  },
+  {
+   "n": 208,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich mache weiter. Jeden Tag. Ihre Runde.",
+   "ar": "ومرة أخرى: سأواصل. كل يوم. دوركم.",
+   "start": 876.39,
+   "end": 882.23
+  },
+  {
+   "n": 209,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 887.91,
+   "end": 890.67
+  },
+  {
+   "n": 210,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze darüber, was in diesem Jahr besser geworden ist.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عمّا صار أفضل هذه السنة.",
+   "start": 891.02,
+   "end": 897.66
+  },
+  {
+   "n": 211,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Vergleiche mit «besser als» und drei mit «so ... wie».",
+   "ar": "المهمة الثانية: اكتبوا ثلاث مقارنات بـ«besser als» وثلاثاً بـ«so ... wie».",
+   "start": 898.01,
+   "end": 905.05
+  },
+  {
+   "n": 212,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Ich weiß, dass ich es schaffe» laut.",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «أعرف أنني سأتمكن» بصوت عالٍ.",
+   "start": 905.4,
+   "end": 911.16
+  },
+  {
+   "n": 213,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 911.51,
+   "end": 917.95
+  },
+  {
+   "n": 214,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 918.3,
+   "end": 923.1
+  },
+  {
+   "n": 215,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 923.45,
+   "end": 928.29
+  },
+  {
+   "n": 216,
+   "speaker": "Anna",
+   "en": "Das war die letzte Folge von Niveau B1. Zwanzig Folgen sind geschafft.",
+   "ar": "كانت هذه آخر حلقة في المستوى المتوسط الأول. عشرون حلقة تمت.",
+   "start": 928.64,
+   "end": 935.0
+  },
+  {
+   "n": 217,
+   "speaker": "Anna",
+   "en": "In der nächsten Staffel geht es weiter mit Niveau B2. Mit längeren Texten und neuen Geschichten.",
+   "ar": "في السلسلة القادمة نكمل مع المستوى المتوسط الثاني. بنصوص أطول وقصص جديدة.",
+   "start": 935.35,
+   "end": 941.95
+  },
+  {
+   "n": 218,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 942.3,
+   "end": 947.18
+  },
+  {
+   "n": 219,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 947.53,
+   "end": 953.29
+  },
+  {
+   "n": 220,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 953.64,
+   "end": 958.36
+  },
+  {
+   "n": 221,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau B1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتوسط الأول.",
+   "start": 958.71,
+   "end": 963.43
+  },
+  {
+   "n": 222,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 963.78,
+   "end": 967.78
+  },
+  {
+   "n": 223,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 968.13,
+   "end": 973.45
+  },
+  {
+   "n": 224,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 973.8,
+   "end": 977.48
+  },
+  {
+   "n": 225,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Staffel bei «Deutsch Einfach».",
+   "ar": "إلى السلسلة القادمة في «دويتش أينفاخ».",
+   "start": 977.83,
+   "end": 981.47
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep20/lines/",
+  "ext": "mp3",
+  "count": 225,
+  "ver": "a9d0ace4",
+  "prefix": "de-b1-ep20"
+ }
+}
