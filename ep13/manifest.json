@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep13",
+ "order": 13,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Der erste Schultag",
+ "titleAr": "أول يوم في المدرسة",
+ "durationSeconds": 913.38,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21830618,
+   "sha256": "033d0362692ba55680286b6aa46c6a71768d8af4b557128bf3f6923a660d25b6"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15149151,
+   "sha256": "7519196eae2f795bf1b1af962a90c52e00f49d394ccd3837d6a09434306022a5"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12205507,
+   "sha256": "f3256aabdb23903df62709b7f88d338648e053ea9efe956f086f65b4f9ef497d"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 218,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 218,
+  "ver": "6d9d0941",
+  "prefix": "de-b1-ep13"
+ },
+ "arVtt": "ep13.ar.vtt",
+ "arVttBytes": 18851,
+ "arVttSha256": "dbd0d6e868a2e02a2fb989740fe1507ad7815f4a8b250114ae30420ef5191e90",
+ "arabicLatinLines": []
+}

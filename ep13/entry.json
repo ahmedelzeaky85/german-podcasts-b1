@@ -1,0 +1,1778 @@
+{
+ "id": "de-b1-ep13",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 13,
+ "titleEn": "Der erste Schultag",
+ "titleAr": "أول يوم في المدرسة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 913.38,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.64
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau B1, Folge dreizehn.",
+   "ar": "هذا المستوى المتوسط الأول، الحلقة الثالثة عشرة.",
+   "start": 7.99,
+   "end": 11.55
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Morgen hat Annas Sohn seinen ersten Schultag. Und Anna ist nervöser als er.",
+   "ar": "غداً أول يوم لابن آنا في المدرسة. وآنا أكثر توتراً منه.",
+   "start": 11.9,
+   "end": 19.46
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Sie hat eine Schultüte gebaut, einen Ranzen gekauft und dreimal die Liste geprüft.",
+   "ar": "صنعت كيس المدرسة، واشترت حقيبة، وفحصت القائمة ثلاث مرات.",
+   "start": 19.81,
+   "end": 26.45
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Der erste Schultag».",
+   "ar": "القصة عنوانها «أول يوم في المدرسة».",
+   "start": 26.8,
+   "end": 30.4
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas ist am Telefon, und er sagt einen Satz, den Anna nicht vergisst.",
+   "ar": "يوناس على الهاتف، ويقول جملة لا تنساها آنا.",
+   "start": 30.75,
+   "end": 36.23
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 36.58,
+   "end": 41.94
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 42.29,
+   "end": 48.61
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 48.96,
+   "end": 54.6
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 55.6,
+   "end": 58.2
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Und? Bist du fertig?",
+   "ar": "وماذا؟ هل انتهيتِ؟",
+   "start": 58.55,
+   "end": 60.43
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Fast. Ich sitze seit zwei Stunden an der Schultüte.",
+   "ar": "تقريباً. أجلس منذ ساعتين مع كيس المدرسة.",
+   "start": 60.78,
+   "end": 65.1
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Was ist eine Schultüte?",
+   "ar": "ما هو كيس المدرسة؟",
+   "start": 65.45,
+   "end": 67.85
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Eine große Tüte aus Papier. Bunt. Mit Süßigkeiten und kleinen Sachen drin.",
+   "ar": "كيس كبير من الورق. ملوّن. فيه حلويات وأشياء صغيرة.",
+   "start": 68.2,
+   "end": 75.08
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Und die bekommt er morgen?",
+   "ar": "وسيأخذه غداً؟",
+   "start": 75.43,
+   "end": 77.43
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Ja. Jedes Kind bekommt eine am ersten Tag.",
+   "ar": "نعم. كل طفل يأخذ واحداً في اليوم الأول.",
+   "start": 77.78,
+   "end": 81.9
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Und du hast sie selbst gemacht?",
+   "ar": "وأنت صنعتِه بنفسك؟",
+   "start": 82.25,
+   "end": 84.61
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Ich würde gern sagen: allein. Aber ich hatte Hilfe.",
+   "ar": "أودّ أن أقول: وحدي. لكن كانت لدي مساعدة.",
+   "start": 84.96,
+   "end": 89.24
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Von wem?",
+   "ar": "من من؟",
+   "start": 89.59,
+   "end": 90.87
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Von meiner Nachbarin. Sie hat die Sterne ausgeschnitten.",
+   "ar": "من جارتي. قصّت النجوم.",
+   "start": 91.22,
+   "end": 94.94
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Und was ist drin?",
+   "ar": "وماذا فيه؟",
+   "start": 95.29,
+   "end": 97.29
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Ein kleiner Bagger, ein Radiergummi, Süßigkeiten und ein Foto von uns.",
+   "ar": "حفّارة صغيرة، وممحاة، وحلويات، وصورة لنا.",
+   "start": 97.64,
+   "end": 104.2
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Ein Foto. Das ist schön.",
+   "ar": "صورة. هذا جميل.",
+   "start": 104.55,
+   "end": 107.19
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Ich hoffe, er freut sich. Ich habe keine Ahnung, ob er sich freut.",
+   "ar": "آمل أن يفرح. ليس لدي فكرة إن كان سيفرح.",
+   "start": 107.54,
+   "end": 112.62
+  },
+  {
+   "n": 25,
+   "speaker": "Jonas",
+   "en": "Natürlich freut er sich.",
+   "ar": "طبعاً سيفرح.",
+   "start": 112.97,
+   "end": 115.05
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Er hat heute gesagt: «Mama, ich will nicht hin.»",
+   "ar": "قال اليوم: «ماما، لا أريد أن أذهب.»",
+   "start": 115.4,
+   "end": 119.04
+  },
+  {
+   "n": 27,
+   "speaker": "Jonas",
+   "en": "Oh. Warum?",
+   "ar": "آه. لماذا؟",
+   "start": 119.39,
+   "end": 121.35
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Er hat Angst. Vor der neuen Schule. Vor den anderen Kindern.",
+   "ar": "إنه خائف. من المدرسة الجديدة. من الأطفال الآخرين.",
+   "start": 121.7,
+   "end": 126.42
+  },
+  {
+   "n": 29,
+   "speaker": "Jonas",
+   "en": "Das ist normal. Ich hatte auch Angst.",
+   "ar": "هذا طبيعي. كنت خائفاً أيضاً.",
+   "start": 126.77,
+   "end": 129.77
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Und was hat dir geholfen?",
+   "ar": "وماذا ساعدك؟",
+   "start": 130.12,
+   "end": 131.96
+  },
+  {
+   "n": 31,
+   "speaker": "Jonas",
+   "en": "Ich würde sagen: der erste Tag selbst. Danach war es besser.",
+   "ar": "أودّ أن أقول: اليوم الأول نفسه. بعد ذلك كان أفضل.",
+   "start": 132.31,
+   "end": 137.11
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Und wenn er weint?",
+   "ar": "وإذا بكى؟",
+   "start": 137.46,
+   "end": 139.06
+  },
+  {
+   "n": 33,
+   "speaker": "Jonas",
+   "en": "Dann weint er. Kinder weinen. Danach spielen sie.",
+   "ar": "إذاً سيبكي. الأطفال يبكون. بعد ذلك يلعبون.",
+   "start": 139.41,
+   "end": 145.01
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Und ich?",
+   "ar": "وأنا؟",
+   "start": 145.36,
+   "end": 146.52
+  },
+  {
+   "n": 35,
+   "speaker": "Jonas",
+   "en": "Du solltest nicht auch weinen.",
+   "ar": "لا ينبغي أن تبكي أنتِ أيضاً.",
+   "start": 146.87,
+   "end": 149.07
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Das könnte ich nicht versprechen.",
+   "ar": "لا أستطيع أن أعد بذلك.",
+   "start": 149.42,
+   "end": 151.46
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Dann versprich es nicht. Nimm Taschentücher mit.",
+   "ar": "إذاً لا تعدي. خذي مناديل معك.",
+   "start": 151.81,
+   "end": 154.97
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Ich habe schon welche in die Tasche gelegt. Fünf.",
+   "ar": "وضعت بالفعل بعضها في الحقيبة. خمسة.",
+   "start": 155.32,
+   "end": 158.56
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Fünf. Du weißt, dass du weinen wirst.",
+   "ar": "خمسة. أنت تعرفين أنك ستبكين.",
+   "start": 158.91,
+   "end": 162.35
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Ich weiß.",
+   "ar": "أعرف.",
+   "start": 163.35,
+   "end": 164.55
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 164.9,
+   "end": 169.98
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Morgen hat er seinen ersten Schultag.",
+   "ar": "غداً أول يوم له في المدرسة.",
+   "start": 170.33,
+   "end": 173.65
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Ich sitze seit zwei Stunden an der Schultüte.",
+   "ar": "أجلس منذ ساعتين مع كيس المدرسة.",
+   "start": 174.0,
+   "end": 177.44
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Jedes Kind bekommt eine am ersten Tag.",
+   "ar": "كل طفل يأخذ واحداً في اليوم الأول.",
+   "start": 177.79,
+   "end": 181.39
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Er hat Angst vor der neuen Schule.",
+   "ar": "إنه خائف من المدرسة الجديدة.",
+   "start": 181.74,
+   "end": 184.54
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Du solltest nicht auch weinen.",
+   "ar": "لا ينبغي أن تبكي أنتِ أيضاً.",
+   "start": 184.89,
+   "end": 187.49
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "«Die Schultüte» ist eine bunte Tüte mit Süßigkeiten.",
+   "ar": "«die Schultüte» كيس ملوّن فيه حلويات.",
+   "start": 187.84,
+   "end": 193.08
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "«Angst haben vor» steht mit dem Dativ: vor der Schule.",
+   "ar": "«Angst haben vor» تأتي مع حالة الجر: من المدرسة.",
+   "start": 193.43,
+   "end": 198.15
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "«Der Ranzen» ist die Schultasche für den Rücken.",
+   "ar": "«der Ranzen» هي حقيبة المدرسة للظهر.",
+   "start": 198.5,
+   "end": 202.22
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Ich würde gern sagen: allein.",
+   "ar": "أودّ أن أقول: وحدي.",
+   "start": 203.22,
+   "end": 205.78
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "en": "Und? Wie war der Morgen?",
+   "ar": "وماذا؟ كيف كان الصباح؟",
+   "start": 206.13,
+   "end": 208.17
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Ein Chaos. Wir waren zehn Minuten zu spät.",
+   "ar": "فوضى. تأخرنا عشر دقائق.",
+   "start": 208.52,
+   "end": 212.2
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Was ist passiert?",
+   "ar": "ماذا حدث؟",
+   "start": 212.55,
+   "end": 214.23
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Der Wecker hat geklingelt. Aber er wollte nicht aufstehen.",
+   "ar": "رنّ المنبه. لكنه لم يرد أن يستيقظ.",
+   "start": 214.58,
+   "end": 219.02
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 219.37,
+   "end": 220.41
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Dann hat er gesagt: «Mein Bauch tut weh.»",
+   "ar": "ثم قال: «بطني يؤلمني.»",
+   "start": 220.76,
+   "end": 224.12
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Hatte er wirklich Bauchweh?",
+   "ar": "هل كان بطنه يؤلمه حقاً؟",
+   "start": 224.47,
+   "end": 226.83
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Ich glaube nicht. Ich glaube, es war die Angst.",
+   "ar": "لا أظن. أظن أنه كان الخوف.",
+   "start": 227.18,
+   "end": 231.18
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Und was hast du gemacht?",
+   "ar": "وماذا فعلتِ؟",
+   "start": 231.53,
+   "end": 233.65
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Wenn dein Bauch wirklich weh tut, bleiben wir zu Hause.»",
+   "ar": "قلت: «إذا كان بطنك يؤلمك حقاً، سنبقى في البيت.»",
+   "start": 234.0,
+   "end": 238.56
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Das ist mutig.",
+   "ar": "هذا شجاع.",
+   "start": 238.91,
+   "end": 240.59
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Er hat mich angeschaut. Zehn Sekunden. Dann hat er gesagt: «Geht schon.»",
+   "ar": "نظر إليّ. عشر ثوانٍ. ثم قال: «لا بأس، سأذهب.»",
+   "start": 240.94,
+   "end": 246.46
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Er hat selbst entschieden.",
+   "ar": "لقد قرّر بنفسه.",
+   "start": 246.81,
+   "end": 248.97
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Ja. Das war besser als jeder Satz von mir.",
+   "ar": "نعم. كان ذلك أفضل من أي جملة مني.",
+   "start": 249.32,
+   "end": 252.68
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Und die Schultüte?",
+   "ar": "وكيس المدرسة؟",
+   "start": 253.03,
+   "end": 255.03
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Er hat sie getragen. Ganz vorsichtig. Wie etwas aus Glas.",
+   "ar": "حمله. بحذر شديد. مثل شيء من زجاج.",
+   "start": 255.38,
+   "end": 260.9
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنت؟",
+   "start": 261.25,
+   "end": 262.29
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Ich habe die ganze Zeit gedacht: Bitte nicht weinen. Bitte nicht weinen.",
+   "ar": "كنت أفكر طوال الوقت: من فضلك لا تبكِ. من فضلك لا تبكِ.",
+   "start": 262.64,
+   "end": 267.84
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 268.19,
+   "end": 269.15
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Ich habe nicht geweint. Bis zur Tür.",
+   "ar": "لم أبكِ. حتى الباب.",
+   "start": 269.5,
+   "end": 272.66
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 273.01,
+   "end": 274.05
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Dann hat er sich umgedreht und gewinkt. Und ich habe geweint.",
+   "ar": "ثم استدار ولوّح. وبكيت.",
+   "start": 274.4,
+   "end": 279.8
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Hast du die Taschentücher benutzt?",
+   "ar": "هل استخدمتِ المناديل؟",
+   "start": 280.15,
+   "end": 282.91
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Alle fünf.",
+   "ar": "الخمسة كلها.",
+   "start": 283.26,
+   "end": 284.7
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Ich habe es gewusst.",
+   "ar": "كنت أعرف.",
+   "start": 285.05,
+   "end": 287.09
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Eine Mutter neben mir hat gesagt: «Das wird jedes Jahr besser.»",
+   "ar": "قالت أم بجانبي: «سيتحسن الأمر كل سنة.»",
+   "start": 287.44,
+   "end": 291.76
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Und du hast ihr geglaubt?",
+   "ar": "وصدّقتِها؟",
+   "start": 292.11,
+   "end": 294.03
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Ich würde es gern glauben. Ich weiß es noch nicht.",
+   "ar": "أودّ أن أصدّق. لا أعرف بعد.",
+   "start": 294.38,
+   "end": 298.06
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Und er?",
+   "ar": "وهو؟",
+   "start": 298.41,
+   "end": 299.53
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Er ist reingegangen. Ohne mich noch einmal anzuschauen.",
+   "ar": "دخل. دون أن ينظر إليّ مرة أخرى.",
+   "start": 299.88,
+   "end": 304.12
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "Das ist ein gutes Zeichen.",
+   "ar": "هذه علامة جيدة.",
+   "start": 304.47,
+   "end": 306.63
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Es hat sich nicht so angefühlt.",
+   "ar": "لم أشعر بذلك.",
+   "start": 307.63,
+   "end": 310.19
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 310.54,
+   "end": 314.7
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Wir waren zehn Minuten zu spät.",
+   "ar": "تأخرنا عشر دقائق.",
+   "start": 315.05,
+   "end": 317.57
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Er wollte nicht aufstehen.",
+   "ar": "لم يرد أن يستيقظ.",
+   "start": 317.92,
+   "end": 320.4
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Mein Bauch tut weh.",
+   "ar": "بطني يؤلمني.",
+   "start": 320.75,
+   "end": 322.95
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Wenn dein Bauch wirklich weh tut, bleiben wir zu Hause.",
+   "ar": "إذا كان بطنك يؤلمك حقاً، سنبقى في البيت.",
+   "start": 323.3,
+   "end": 327.22
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Er hat sich umgedreht und gewinkt.",
+   "ar": "استدار ولوّح.",
+   "start": 327.57,
+   "end": 330.61
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "«Aufstehen» heißt: aus dem Bett kommen.",
+   "ar": "«aufstehen» تعني: يخرج من السرير.",
+   "start": 330.96,
+   "end": 334.64
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "«Winken» heißt: mit der Hand «Tschüs» sagen.",
+   "ar": "«winken» تعني: يقول «إلى اللقاء» بيده.",
+   "start": 334.99,
+   "end": 338.71
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "«Sich umdrehen» heißt: den Körper drehen.",
+   "ar": "«sich umdrehen» تعني: يدير جسده.",
+   "start": 339.06,
+   "end": 342.94
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Er ist reingegangen, ohne mich anzuschauen.",
+   "ar": "دخل دون أن ينظر إليّ.",
+   "start": 343.94,
+   "end": 347.1
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Und? Hast du ihn abgeholt?",
+   "ar": "وماذا؟ هل أخذتِه بعد المدرسة؟",
+   "start": 347.45,
+   "end": 349.65
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Um eins. Vor der Tür. Er kam als Erster raus.",
+   "ar": "في الواحدة. أمام الباب. خرج أولاً.",
+   "start": 350.0,
+   "end": 354.72
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "en": "Und? Was hat er gesagt?",
+   "ar": "وماذا؟ ماذا قال؟",
+   "start": 355.07,
+   "end": 356.99
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "«Mama, ich habe einen Freund.»",
+   "ar": "«ماما، لدي صديق.»",
+   "start": 357.34,
+   "end": 360.1
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Am ersten Tag?",
+   "ar": "في اليوم الأول؟",
+   "start": 360.45,
+   "end": 362.33
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Er heißt Omar. Sie sitzen nebeneinander.",
+   "ar": "اسمه عمر. يجلسان بجانب بعضهما.",
+   "start": 362.68,
+   "end": 366.36
+  },
+  {
+   "n": 99,
+   "speaker": "Jonas",
+   "en": "Und was haben sie gemacht?",
+   "ar": "وماذا فعلا؟",
+   "start": 366.71,
+   "end": 368.51
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Sie haben einen Turm aus Bausteinen gebaut. Und er ist umgefallen.",
+   "ar": "بنيا برجاً من المكعبات. وسقط.",
+   "start": 368.86,
+   "end": 374.3
+  },
+  {
+   "n": 101,
+   "speaker": "Jonas",
+   "en": "Und das war das Wichtigste des Tages?",
+   "ar": "وكان هذا أهم شيء في اليوم؟",
+   "start": 374.65,
+   "end": 377.41
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Nein. Das Wichtigste war: «Der Lehrer ist nett.»",
+   "ar": "لا. الأهم كان: «المعلم لطيف.»",
+   "start": 377.76,
+   "end": 382.44
+  },
+  {
+   "n": 103,
+   "speaker": "Jonas",
+   "en": "Nett ist gut.",
+   "ar": "لطيف جيد.",
+   "start": 382.79,
+   "end": 384.63
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Ich habe gefragt: «Und was hast du gelernt?»",
+   "ar": "سألت: «وماذا تعلمت؟»",
+   "start": 384.98,
+   "end": 388.1
+  },
+  {
+   "n": 105,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 388.45,
+   "end": 389.45
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Wo die Toilette ist.»",
+   "ar": "قال: «أين الحمام.»",
+   "start": 389.8,
+   "end": 392.6
+  },
+  {
+   "n": 107,
+   "speaker": "Jonas",
+   "en": "Das ist auch wichtig.",
+   "ar": "هذا مهم أيضاً.",
+   "start": 392.95,
+   "end": 394.55
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Dann hat er die Schultüte geöffnet. Auf dem Gehweg.",
+   "ar": "ثم فتح كيس المدرسة. على الرصيف.",
+   "start": 394.9,
+   "end": 399.18
+  },
+  {
+   "n": 109,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 399.53,
+   "end": 400.49
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Er hat den Bagger zuerst rausgeholt. Und dann das Foto.",
+   "ar": "أخرج الحفّارة أولاً. ثم الصورة.",
+   "start": 400.84,
+   "end": 405.52
+  },
+  {
+   "n": 111,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 405.87,
+   "end": 406.91
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Das Foto ist das Beste.»",
+   "ar": "قال: «الصورة هي الأفضل.»",
+   "start": 407.26,
+   "end": 410.74
+  },
+  {
+   "n": 113,
+   "speaker": "Jonas",
+   "en": "Siehst du. Du hast alles richtig gemacht.",
+   "ar": "أرأيتِ. لقد فعلتِ كل شيء بشكل صحيح.",
+   "start": 411.09,
+   "end": 414.29
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Ich hätte es einfacher haben können. Aber es ist gut geworden.",
+   "ar": "كان يمكن أن يكون أسهل. لكنه صار جيداً.",
+   "start": 414.64,
+   "end": 418.8
+  },
+  {
+   "n": 115,
+   "speaker": "Jonas",
+   "en": "Was würdest du anders machen?",
+   "ar": "ما الذي ستفعلينه بشكل مختلف؟",
+   "start": 419.15,
+   "end": 421.63
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Ich würde früher anfangen. Am Abend vorher, nicht um zehn Uhr.",
+   "ar": "سأبدأ أبكر. في المساء السابق، لا في العاشرة.",
+   "start": 421.98,
+   "end": 426.98
+  },
+  {
+   "n": 117,
+   "speaker": "Jonas",
+   "en": "Und sonst?",
+   "ar": "وغير ذلك؟",
+   "start": 427.33,
+   "end": 428.69
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Ich würde weniger Angst haben. Er hatte keine.",
+   "ar": "سأخاف أقل. هو لم يكن خائفاً.",
+   "start": 429.04,
+   "end": 432.84
+  },
+  {
+   "n": 119,
+   "speaker": "Jonas",
+   "en": "Er hatte Angst. Aber er ist trotzdem gegangen.",
+   "ar": "كان خائفاً. لكنه ذهب على أي حال.",
+   "start": 433.19,
+   "end": 436.99
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Das ist der Unterschied zwischen ihm und mir.",
+   "ar": "هذا هو الفرق بينه وبيني.",
+   "start": 437.34,
+   "end": 441.14
+  },
+  {
+   "n": 121,
+   "speaker": "Jonas",
+   "en": "Nein. Das ist der Unterschied zwischen Angst haben und Angst haben.",
+   "ar": "لا. هذا هو الفرق بين أن تخاف وأن تخاف.",
+   "start": 441.49,
+   "end": 447.21
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Das verstehe ich nicht.",
+   "ar": "لا أفهم ذلك.",
+   "start": 447.56,
+   "end": 449.68
+  },
+  {
+   "n": 123,
+   "speaker": "Jonas",
+   "en": "Er hatte Angst und ist gegangen. Du hattest Angst und hast ihn gehen lassen.",
+   "ar": "كان خائفاً وذهب. وكنتِ خائفة وتركتِه يذهب.",
+   "start": 450.03,
+   "end": 456.07
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Das ist auch Mut.",
+   "ar": "هذا شجاعة أيضاً.",
+   "start": 456.42,
+   "end": 458.5
+  },
+  {
+   "n": 125,
+   "speaker": "Jonas",
+   "en": "Das ist sehr viel Mut.",
+   "ar": "هذه شجاعة كبيرة جداً.",
+   "start": 459.5,
+   "end": 461.54
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 461.89,
+   "end": 466.13
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Mama, ich habe einen Freund.",
+   "ar": "ماما، لدي صديق.",
+   "start": 466.48,
+   "end": 469.28
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Sie sitzen nebeneinander.",
+   "ar": "إنهما يجلسان بجانب بعضهما.",
+   "start": 469.63,
+   "end": 471.99
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Der Lehrer ist nett.",
+   "ar": "المعلم لطيف.",
+   "start": 472.34,
+   "end": 474.42
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Das Foto ist das Beste.",
+   "ar": "الصورة هي الأفضل.",
+   "start": 474.77,
+   "end": 477.45
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Er hatte Angst und ist trotzdem gegangen.",
+   "ar": "كان خائفاً وذهب على أي حال.",
+   "start": 477.8,
+   "end": 481.04
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "«Nett» heißt: freundlich und angenehm.",
+   "ar": "«nett» تعني: ودود ولطيف.",
+   "start": 481.39,
+   "end": 484.87
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "«Nebeneinander» heißt: einer neben dem anderen.",
+   "ar": "«nebeneinander» تعني: واحد بجانب الآخر.",
+   "start": 485.22,
+   "end": 489.46
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Der Konjunktiv II: ich würde, ich hätte, ich könnte.",
+   "ar": "صيغة الشرط الثانية: كنت سـ، وكان عندي، وكنت أستطيع.",
+   "start": 489.81,
+   "end": 495.41
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Ich würde weniger Angst haben.",
+   "ar": "سأخاف أقل.",
+   "start": 496.41,
+   "end": 499.09
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 499.44,
+   "end": 504.48
+  },
+  {
+   "n": 137,
+   "speaker": "Jonas",
+   "en": "Wann war der erste Schultag?",
+   "ar": "متى كان أول يوم في المدرسة؟",
+   "start": 504.83,
+   "end": 507.07
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Heute Morgen.",
+   "ar": "هذا الصباح.",
+   "start": 507.42,
+   "end": 508.94
+  },
+  {
+   "n": 139,
+   "speaker": "Jonas",
+   "en": "Warum waren sie zu spät?",
+   "ar": "لماذا تأخرا؟",
+   "start": 509.29,
+   "end": 511.57
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Er wollte nicht aufstehen.",
+   "ar": "لم يرد أن يستيقظ.",
+   "start": 511.92,
+   "end": 513.8
+  },
+  {
+   "n": 141,
+   "speaker": "Jonas",
+   "en": "Wie heißt der Freund?",
+   "ar": "ما اسم الصديق؟",
+   "start": 514.15,
+   "end": 516.43
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Omar.",
+   "ar": "عمر.",
+   "start": 517.43,
+   "end": 518.55
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 518.9,
+   "end": 521.82
+  },
+  {
+   "n": 144,
+   "speaker": "Jonas",
+   "en": "Wann war der erste Schultag?",
+   "ar": "متى كان أول يوم في المدرسة؟",
+   "start": 522.17,
+   "end": 524.85
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Heute Morgen.",
+   "ar": "هذا الصباح.",
+   "start": 525.2,
+   "end": 526.64
+  },
+  {
+   "n": 146,
+   "speaker": "Jonas",
+   "en": "Warum waren sie zu spät?",
+   "ar": "لماذا تأخرا؟",
+   "start": 526.99,
+   "end": 529.51
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Er wollte nicht aufstehen.",
+   "ar": "لم يرد أن يستيقظ.",
+   "start": 529.86,
+   "end": 531.94
+  },
+  {
+   "n": 148,
+   "speaker": "Jonas",
+   "en": "Wie heißt der Freund?",
+   "ar": "ما اسم الصديق؟",
+   "start": 532.29,
+   "end": 534.77
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Omar.",
+   "ar": "عمر.",
+   "start": 535.77,
+   "end": 536.77
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 537.12,
+   "end": 542.8
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Was hat Anna für ihren Sohn gebaut? Ihre Runde.",
+   "ar": "ماذا صنعت آنا لابنها؟ دوركم.",
+   "start": 543.15,
+   "end": 547.03
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Eine Schultüte.",
+   "ar": "كيس المدرسة.",
+   "start": 552.71,
+   "end": 554.63
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Warum wollte er nicht aufstehen? Ihre Runde.",
+   "ar": "لماذا لم يرد أن يستيقظ؟ دوركم.",
+   "start": 554.98,
+   "end": 558.66
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Er hatte Angst.",
+   "ar": "كان خائفاً.",
+   "start": 564.34,
+   "end": 565.86
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Was war das Beste aus der Schultüte? Ihre Runde.",
+   "ar": "ما كان الأفضل في كيس المدرسة؟ دوركم.",
+   "start": 566.21,
+   "end": 570.33
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Das Foto von ihnen.",
+   "ar": "الصورة التي لهما.",
+   "start": 576.01,
+   "end": 578.09
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Wann hat Anna geweint? Ihre Runde.",
+   "ar": "متى بكت آنا؟ دوركم.",
+   "start": 578.44,
+   "end": 582.48
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "An der Tür, als er gewinkt hat.",
+   "ar": "عند الباب، عندما لوّح.",
+   "start": 583.48,
+   "end": 586.0
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: der Konjunktiv II mit «würde», «hätte» und «könnte».",
+   "ar": "نقطة أخيرة: صيغة الشرط الثانية مع «würde» و«hätte» و«könnte».",
+   "start": 586.35,
+   "end": 592.99
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Ich würde früher anfangen.",
+   "ar": "كنت سأبدأ أبكر.",
+   "start": 593.34,
+   "end": 595.38
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Ich hätte weniger Angst.",
+   "ar": "كان خوفي أقل.",
+   "start": 595.73,
+   "end": 597.73
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Ich könnte nicht versprechen, dass ich nicht weine.",
+   "ar": "لا أستطيع أن أعد بأنني لن أبكي.",
+   "start": 598.08,
+   "end": 601.6
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Den Konjunktiv II benutzt man für Wünsche und für höfliche Sätze.",
+   "ar": "تُستخدم صيغة الشرط الثانية للأمنيات وللجمل المهذبة.",
+   "start": 601.95,
+   "end": 607.11
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "«Würde» mit Infinitiv: ich würde gehen, du würdest sagen.",
+   "ar": "«würde» مع المصدر: كنت سأذهب، وكنت ستقول.",
+   "start": 607.46,
+   "end": 613.66
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "«Hätte» und «könnte» sind kurz. Man sagt sie oft.",
+   "ar": "«hätte» و«könnte» قصيرتان. تُقالان كثيراً.",
+   "start": 614.66,
+   "end": 618.82
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 619.17,
+   "end": 623.77
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Morgen hat er seinen ersten Schultag.",
+   "ar": "غداً أول يوم له في المدرسة.",
+   "start": 624.12,
+   "end": 627.36
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Er hat Angst vor der neuen Schule.",
+   "ar": "إنه خائف من المدرسة الجديدة.",
+   "start": 627.71,
+   "end": 630.47
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Mein Bauch tut weh.",
+   "ar": "بطني يؤلمني.",
+   "start": 630.82,
+   "end": 632.94
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Er hat sich umgedreht und gewinkt.",
+   "ar": "استدار ولوّح.",
+   "start": 633.29,
+   "end": 636.37
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Mama, ich habe einen Freund.",
+   "ar": "ماما، لدي صديق.",
+   "start": 636.72,
+   "end": 639.4
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Der Lehrer ist nett.",
+   "ar": "المعلم لطيف.",
+   "start": 639.75,
+   "end": 641.83
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Ich würde früher anfangen.",
+   "ar": "كنت سأبدأ أبكر.",
+   "start": 642.18,
+   "end": 644.5
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Das ist auch Mut.",
+   "ar": "هذه شجاعة أيضاً.",
+   "start": 645.5,
+   "end": 647.54
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über einen ersten Tag.",
+   "ar": "التمرين الأخير: ست جمل عن يوم أول.",
+   "start": 647.89,
+   "end": 652.37
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Am Abend vorher lege ich alles bereit.",
+   "ar": "في المساء السابق أُجهّز كل شيء.",
+   "start": 652.72,
+   "end": 655.96
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Ich stehe früher auf, damit wir nicht zu spät kommen.",
+   "ar": "أستيقظ أبكر حتى لا نتأخر.",
+   "start": 656.31,
+   "end": 660.07
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Wenn mein Kind Angst hat, nehme ich sie ernst.",
+   "ar": "إذا كان طفلي خائفاً، آخذ خوفه بجدية.",
+   "start": 660.42,
+   "end": 663.82
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Ich bleibe ruhig, auch wenn ich selbst nervös bin.",
+   "ar": "أبقى هادئاً، حتى لو كنت متوتراً أنا نفسي.",
+   "start": 664.17,
+   "end": 667.85
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Ich würde gern alles leichter machen. Aber das geht nicht.",
+   "ar": "أودّ أن أجعل كل شيء أسهل. لكن هذا غير ممكن.",
+   "start": 668.2,
+   "end": 672.2
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Am Ende war der Tag besser als die Angst davor.",
+   "ar": "في النهاية كان اليوم أفضل من الخوف الذي سبقه.",
+   "start": 673.2,
+   "end": 676.96
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وستكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 677.31,
+   "end": 683.35
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Nummer eins. Heute war sein erster Schultag.",
+   "ar": "الجملة الأولى: اليوم كان أول يوم له في المدرسة.",
+   "start": 683.7,
+   "end": 688.18
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Noch einmal: Heute war sein erster Schultag. Ihre Runde.",
+   "ar": "ومرة أخرى: اليوم كان أول يوم له في المدرسة. دوركم.",
+   "start": 688.53,
+   "end": 694.37
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Er wollte nicht aufstehen.",
+   "ar": "الجملة الثانية: لم يرد أن يستيقظ.",
+   "start": 700.05,
+   "end": 703.89
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Noch einmal: Er wollte nicht aufstehen. Ihre Runde.",
+   "ar": "ومرة أخرى: لم يرد أن يستيقظ. دوركم.",
+   "start": 704.24,
+   "end": 709.16
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Nummer drei. Mein Bauch tut weh.",
+   "ar": "الجملة الثالثة: بطني يؤلمني.",
+   "start": 714.84,
+   "end": 718.12
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Noch einmal: Mein Bauch tut weh. Ihre Runde.",
+   "ar": "ومرة أخرى: بطني يؤلمني. دوركم.",
+   "start": 718.47,
+   "end": 723.27
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Nummer vier. Ich habe eine Schultüte gemacht.",
+   "ar": "الجملة الرابعة: صنعت كيس المدرسة.",
+   "start": 728.95,
+   "end": 732.67
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe eine Schultüte gemacht. Ihre Runde.",
+   "ar": "ومرة أخرى: صنعت كيس المدرسة. دوركم.",
+   "start": 733.02,
+   "end": 739.18
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Er ist reingegangen.",
+   "ar": "الجملة الخامسة: دخل.",
+   "start": 744.86,
+   "end": 748.22
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Noch einmal: Er ist reingegangen. Ihre Runde.",
+   "ar": "ومرة أخرى: دخل. دوركم.",
+   "start": 748.57,
+   "end": 752.97
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Ich habe geweint.",
+   "ar": "الجملة السادسة: بكيت.",
+   "start": 758.65,
+   "end": 761.81
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe geweint. Ihre Runde.",
+   "ar": "ومرة أخرى: بكيت. دوركم.",
+   "start": 762.16,
+   "end": 767.48
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Er hat einen Freund gefunden.",
+   "ar": "الجملة السابعة: وجد صديقاً.",
+   "start": 773.16,
+   "end": 777.0
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Noch einmal: Er hat einen Freund gefunden. Ihre Runde.",
+   "ar": "ومرة أخرى: وجد صديقاً. دوركم.",
+   "start": 777.35,
+   "end": 782.51
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Nummer acht. Der Lehrer ist nett.",
+   "ar": "الجملة الثامنة: المعلم لطيف.",
+   "start": 788.19,
+   "end": 791.47
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Noch einmal: Der Lehrer ist nett. Ihre Runde.",
+   "ar": "ومرة أخرى: المعلم لطيف. دوركم.",
+   "start": 791.82,
+   "end": 796.26
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ich würde früher anfangen.",
+   "ar": "الجملة التاسعة: كنت سأبدأ أبكر.",
+   "start": 801.94,
+   "end": 805.46
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich würde früher anfangen. Ihre Runde.",
+   "ar": "ومرة أخرى: كنت سأبدأ أبكر. دوركم.",
+   "start": 805.81,
+   "end": 811.13
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Das ist auch Mut.",
+   "ar": "الجملة العاشرة: هذه شجاعة أيضاً.",
+   "start": 816.81,
+   "end": 819.69
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Noch einmal: Das ist auch Mut. Ihre Runde.",
+   "ar": "ومرة أخرى: هذه شجاعة أيضاً. دوركم.",
+   "start": 820.69,
+   "end": 825.45
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 831.13,
+   "end": 834.13
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über euren ersten Schultag.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن أول يوم لكم في المدرسة.",
+   "start": 834.48,
+   "end": 839.56
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Wünsche mit «würde» und «hätte».",
+   "ar": "المهمة الثانية: اكتبوا ثلاث أمنيات بـ«würde» و«hätte».",
+   "start": 839.91,
+   "end": 845.63
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Das ist auch Mut» laut.",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «هذه شجاعة أيضاً» بصوت عالٍ.",
+   "start": 845.98,
+   "end": 851.54
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 851.89,
+   "end": 857.69
+  },
+  {
+   "n": 208,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 858.04,
+   "end": 863.04
+  },
+  {
+   "n": 209,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 863.39,
+   "end": 868.51
+  },
+  {
+   "n": 210,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge ist Anna zum ersten Mal bei einem Elternabend.",
+   "ar": "في الحلقة القادمة تحضر آنا اجتماع الآباء لأول مرة.",
+   "start": 868.86,
+   "end": 874.02
+  },
+  {
+   "n": 211,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 874.37,
+   "end": 879.21
+  },
+  {
+   "n": 212,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 879.56,
+   "end": 885.44
+  },
+  {
+   "n": 213,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 885.79,
+   "end": 891.19
+  },
+  {
+   "n": 214,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau B1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتوسط الأول.",
+   "start": 891.54,
+   "end": 896.1
+  },
+  {
+   "n": 215,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 896.45,
+   "end": 900.17
+  },
+  {
+   "n": 216,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 900.52,
+   "end": 905.68
+  },
+  {
+   "n": 217,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 906.03,
+   "end": 909.63
+  },
+  {
+   "n": 218,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 909.98,
+   "end": 913.38
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 218,
+  "ver": "6d9d0941",
+  "prefix": "de-b1-ep13"
+ }
+}
