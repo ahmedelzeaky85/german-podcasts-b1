@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep09",
+ "order": 9,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Das erste Mal allein",
+ "titleAr": "أول مرة وحدها",
+ "durationSeconds": 896.39,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20787183,
+   "sha256": "6395a3ad6227f83de60bc68f17afc972166ea89efd2c6f5cc7b30a168742bc86"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14259746,
+   "sha256": "3b1c87f4b5c9503df2aae336aedb41e2381fd43e1ea8e83a7a4c0486cfb06c4d"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11486717,
+   "sha256": "a2e19e7e03a1597aaaddcc036ea6f769b08a3c10d3588d65fbc5d6d369e9c543"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 205,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 205,
+  "ver": "6ac47e91",
+  "prefix": "de-b1-ep09"
+ },
+ "arVtt": "ep09.ar.vtt",
+ "arVttBytes": 18603,
+ "arVttSha256": "2db7b15ff165df5cadf4daaa18146b78b823625ee8bc36e7c7510e455e80a5ba",
+ "arabicLatinLines": []
+}
