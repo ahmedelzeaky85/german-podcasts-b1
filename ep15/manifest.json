@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep15",
+ "order": 15,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Die Klassenfahrt",
+ "titleAr": "الرحلة الصفية",
+ "durationSeconds": 961.65,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22935206,
+   "sha256": "9be9a9669925b3c06815bda64cfcb5839b1b0c11cf55c94e98bc3ad56dcb15ba"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15909994,
+   "sha256": "55f0f77631a5b6de41b3c5a84018ce2215b9fee7a007f9f00d39030862e93a35"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12866691,
+   "sha256": "1567e15d81fc736523a8e316a13396ac7c847ec6c98f7423eaa1bd95cd82d530"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 223,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 223,
+  "ver": "efbe2883",
+  "prefix": "de-b1-ep15"
+ },
+ "arVtt": "ep15.ar.vtt",
+ "arVttBytes": 19966,
+ "arVttSha256": "7421217b1481917da5416328b53c1c1c91f4c855277f42b38361e1f120d1fa47",
+ "arabicLatinLines": []
+}
