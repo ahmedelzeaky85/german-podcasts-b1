@@ -1,0 +1,1802 @@
+{
+ "id": "de-b1-ep12",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 12,
+ "titleEn": "Der Schlüssel",
+ "titleAr": "المفتاح",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 906.87,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.4
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau B1, Folge zwölf.",
+   "ar": "هذا المستوى المتوسط الأول، الحلقة الثانية عشرة.",
+   "start": 7.75,
+   "end": 11.99
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna ist mit ihrem Sohn am Meer. Am letzten Tag fehlt plötzlich der Autoschlüssel.",
+   "ar": "آنا مع ابنها على البحر. في اليوم الأخير يختفي مفتاح السيارة فجأة.",
+   "start": 12.34,
+   "end": 18.22
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Er ist nicht in der Tasche. Er ist nicht im Zimmer. Er ist nirgendwo.",
+   "ar": "ليس في الحقيبة. وليس في الغرفة. ولا في أي مكان.",
+   "start": 18.57,
+   "end": 23.81
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Der Schlüssel».",
+   "ar": "القصة عنوانها «المفتاح».",
+   "start": 24.16,
+   "end": 26.92
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas ist am Telefon. Und viele Menschen am Strand helfen mit.",
+   "ar": "يوناس على الهاتف. وكثير من الناس على الشاطئ يساعدون.",
+   "start": 27.27,
+   "end": 32.71
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 33.06,
+   "end": 38.54
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 38.89,
+   "end": 45.09
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 45.44,
+   "end": 51.36
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 52.36,
+   "end": 54.92
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Jonas. Ich habe ein Problem.",
+   "ar": "يوناس. لدي مشكلة.",
+   "start": 55.27,
+   "end": 58.23
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Was ist passiert?",
+   "ar": "ماذا حدث؟",
+   "start": 58.58,
+   "end": 60.22
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Der Autoschlüssel ist weg.",
+   "ar": "مفتاح السيارة اختفى.",
+   "start": 60.57,
+   "end": 62.89
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Weg? Wo war er zuletzt?",
+   "ar": "اختفى؟ أين كان في المرة الأخيرة؟",
+   "start": 63.24,
+   "end": 66.0
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "In meiner Tasche. Neben dem Handtuch.",
+   "ar": "في حقيبتي. بجانب المنشفة.",
+   "start": 66.35,
+   "end": 69.35
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Und jetzt ist er nicht mehr da?",
+   "ar": "والآن لم يعد موجوداً؟",
+   "start": 69.7,
+   "end": 71.98
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Nein. Ich habe die Tasche dreimal geleert.",
+   "ar": "لا. أفرغت الحقيبة ثلاث مرات.",
+   "start": 72.33,
+   "end": 76.37
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Und im Zimmer?",
+   "ar": "وفي الغرفة؟",
+   "start": 76.72,
+   "end": 78.16
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Alles gesucht. Unter dem Bett, im Schrank, im Bad.",
+   "ar": "بحثت في كل مكان. تحت السرير، في الخزانة، في الحمام.",
+   "start": 78.51,
+   "end": 83.59
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Und im Auto?",
+   "ar": "وفي السيارة؟",
+   "start": 83.94,
+   "end": 85.5
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Das Auto ist zu. Und ich habe keinen Schlüssel.",
+   "ar": "السيارة مغلقة. وليس لدي مفتاح.",
+   "start": 85.85,
+   "end": 89.65
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Natürlich. Blöde Frage.",
+   "ar": "طبعاً. سؤال غبي.",
+   "start": 90.0,
+   "end": 92.36
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Ich habe ihn heute Morgen noch gehabt. Ich bin sicher.",
+   "ar": "كان معي هذا الصباح. أنا متأكدة.",
+   "start": 92.71,
+   "end": 96.39
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Wo warst du heute Morgen?",
+   "ar": "أين كنت هذا الصباح؟",
+   "start": 96.74,
+   "end": 99.06
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Am Strand. Wir haben die letzte Sandburg gebaut.",
+   "ar": "على الشاطئ. بنينا آخر قلعة من الرمل.",
+   "start": 99.41,
+   "end": 103.25
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 103.6,
+   "end": 104.76
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Dann sind wir schwimmen gegangen. Die Tasche war am Handtuch.",
+   "ar": "ثم ذهبنا للسباحة. كانت الحقيبة عند المنشفة.",
+   "start": 105.11,
+   "end": 109.35
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Also war der Schlüssel am Strand.",
+   "ar": "إذاً كان المفتاح على الشاطئ.",
+   "start": 109.7,
+   "end": 112.42
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Vielleicht. Oder im Sand. Oder im Wasser.",
+   "ar": "ربما. أو في الرمل. أو في الماء.",
+   "start": 112.77,
+   "end": 117.61
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Wie viel Sand ist das?",
+   "ar": "كم هذا من الرمل؟",
+   "start": 117.96,
+   "end": 120.24
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Zu viel. Ich kann nicht den ganzen Strand durchsuchen.",
+   "ar": "أكثر من اللازم. لا أستطيع البحث في الشاطئ كله.",
+   "start": 120.59,
+   "end": 124.67
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Du brauchst Hilfe.",
+   "ar": "أنت تحتاجين مساعدة.",
+   "start": 125.02,
+   "end": 126.78
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Ich habe schon gefragt. Zwei Familien helfen mir.",
+   "ar": "سألت بالفعل. عائلتان تساعدانني.",
+   "start": 127.13,
+   "end": 131.17
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "en": "Gut. Und der Mann von der Pension?",
+   "ar": "جيد. وصاحب النُزل؟",
+   "start": 131.52,
+   "end": 134.72
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Er hat einen Eimer und ein Sieb gebracht.",
+   "ar": "أحضر دلوًا ومصفاة.",
+   "start": 135.07,
+   "end": 137.91
+  },
+  {
+   "n": 36,
+   "speaker": "Jonas",
+   "en": "Ein Sieb. Das ist klug.",
+   "ar": "مصفاة. هذا ذكي.",
+   "start": 138.26,
+   "end": 141.14
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Der Schlüssel wird gefunden. Er ist aus Metall.»",
+   "ar": "قال: «سيُوجد المفتاح. إنه من معدن.»",
+   "start": 141.49,
+   "end": 146.69
+  },
+  {
+   "n": 38,
+   "speaker": "Jonas",
+   "en": "Er ist Optimist.",
+   "ar": "إنه متفائل.",
+   "start": 147.04,
+   "end": 149.08
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Ich nicht. Ich habe schon beim Abschleppdienst angerufen.",
+   "ar": "أنا لا. اتصلت بالفعل بخدمة سحب السيارات.",
+   "start": 149.43,
+   "end": 153.39
+  },
+  {
+   "n": 40,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 153.74,
+   "end": 154.66
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Sie können kommen. Aber es kostet zweihundert Euro.",
+   "ar": "يمكنهم القدوم. لكنه يكلف مئتي يورو.",
+   "start": 155.01,
+   "end": 159.13
+  },
+  {
+   "n": 42,
+   "speaker": "Jonas",
+   "en": "Zweihundert Euro für einen Schlüssel?",
+   "ar": "مئتا يورو مقابل مفتاح؟",
+   "start": 159.48,
+   "end": 162.56
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Für einen neuen Schlüssel. Der alte wird gesucht.",
+   "ar": "مقابل مفتاح جديد. المفتاح القديم يُبحث عنه.",
+   "start": 162.91,
+   "end": 167.15
+  },
+  {
+   "n": 44,
+   "speaker": "Jonas",
+   "en": "Dann sucht weiter. Und ruf mich in einer Stunde an.",
+   "ar": "واصلوا البحث. واتصلي بي بعد ساعة.",
+   "start": 167.5,
+   "end": 170.78
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Ich rufe an. Obwohl ich keine Hoffnung habe.",
+   "ar": "سأتصل. رغم أنني لا أمل لدي.",
+   "start": 171.78,
+   "end": 175.3
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 175.65,
+   "end": 180.33
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Der Autoschlüssel ist weg.",
+   "ar": "مفتاح السيارة اختفى.",
+   "start": 180.68,
+   "end": 182.84
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Ich habe die Tasche dreimal geleert.",
+   "ar": "أفرغت الحقيبة ثلاث مرات.",
+   "start": 183.19,
+   "end": 186.15
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Ich habe ihn heute Morgen noch gehabt.",
+   "ar": "كان معي هذا الصباح.",
+   "start": 186.5,
+   "end": 188.98
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Ich kann nicht den ganzen Strand durchsuchen.",
+   "ar": "لا أستطيع البحث في الشاطئ كله.",
+   "start": 189.33,
+   "end": 192.53
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Der Schlüssel wird gefunden.",
+   "ar": "سيُوجد المفتاح.",
+   "start": 192.88,
+   "end": 195.4
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "«Weg» heißt hier: er ist nicht mehr da.",
+   "ar": "«weg» تعني هنا: لم يعد موجوداً.",
+   "start": 195.75,
+   "end": 199.11
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "«Durchsuchen» heißt: überall suchen.",
+   "ar": "«durchsuchen» تعني: يبحث في كل مكان.",
+   "start": 199.46,
+   "end": 202.82
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "«Obwohl» heißt: trotzdem.",
+   "ar": "«obwohl» تعني: رغم ذلك.",
+   "start": 203.17,
+   "end": 205.93
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Obwohl ich keine Hoffnung habe.",
+   "ar": "رغم أنني لا أمل لدي.",
+   "start": 206.93,
+   "end": 209.53
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Und? Habt ihr ihn?",
+   "ar": "وماذا؟ هل وجدتموه؟",
+   "start": 209.88,
+   "end": 211.72
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Nein. Aber wir sind jetzt zu sechs.",
+   "ar": "لا. لكننا الآن ستة أشخاص.",
+   "start": 212.07,
+   "end": 215.07
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Sechs?",
+   "ar": "ستة؟",
+   "start": 215.42,
+   "end": 216.62
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Die zwei Familien und ein Junge. Er hat ein Netz.",
+   "ar": "العائلتان وولد. لديه شبكة.",
+   "start": 216.97,
+   "end": 221.49
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Was macht er mit dem Netz?",
+   "ar": "ماذا يفعل بالشبكة؟",
+   "start": 221.84,
+   "end": 223.88
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Er siebt den Sand. Wie der Mann von der Pension.",
+   "ar": "ينخل الرمل. مثل صاحب النُزل.",
+   "start": 224.23,
+   "end": 228.15
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Und die anderen?",
+   "ar": "والآخرون؟",
+   "start": 228.5,
+   "end": 229.78
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Zwei Frauen gehen langsam am Wasser. Sie schauen auf den Boden.",
+   "ar": "امرأتان تمشيان ببطء عند الماء. تنظران إلى الأرض.",
+   "start": 230.13,
+   "end": 235.73
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنت؟",
+   "start": 236.08,
+   "end": 237.12
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Ich grabe. Seit einer Stunde. Meine Hände sind ganz rot.",
+   "ar": "أحفر. منذ ساعة. يداي حمراوان تماماً.",
+   "start": 237.47,
+   "end": 242.75
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Mach eine Pause.",
+   "ar": "خذي استراحة.",
+   "start": 243.1,
+   "end": 245.02
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Ich kann keine Pause machen. Wir fahren morgen.",
+   "ar": "لا أستطيع أخذ استراحة. نسافر غداً.",
+   "start": 245.37,
+   "end": 248.89
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Und wenn ihr ihn nicht findet?",
+   "ar": "وإذا لم تجدوه؟",
+   "start": 249.24,
+   "end": 251.6
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Dann wird ein neuer Schlüssel gemacht. Für zweihundert Euro.",
+   "ar": "إذاً سيُصنع مفتاح جديد. بمئتي يورو.",
+   "start": 251.95,
+   "end": 255.99
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Das ist viel Geld für einen Fehler.",
+   "ar": "هذا مال كثير مقابل خطأ.",
+   "start": 256.34,
+   "end": 259.5
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Ich weiß. Ich habe mich so geärgert.",
+   "ar": "أعرف. لقد غضبت كثيراً.",
+   "start": 259.85,
+   "end": 262.97
+  },
+  {
+   "n": 72,
+   "speaker": "Jonas",
+   "en": "Über wen?",
+   "ar": "من من؟",
+   "start": 263.32,
+   "end": 264.52
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Über mich. Nicht über das Meer, nicht über den Sand.",
+   "ar": "من نفسي. لا من البحر، ولا من الرمل.",
+   "start": 264.87,
+   "end": 269.55
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Und was macht dein Sohn?",
+   "ar": "وماذا يفعل ابنك؟",
+   "start": 269.9,
+   "end": 271.94
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Er hat einen Eimer und eine kleine Schaufel. Er hilft auch.",
+   "ar": "لديه دلو ومجرفة صغيرة. إنه يساعد أيضاً.",
+   "start": 272.29,
+   "end": 277.21
+  },
+  {
+   "n": 76,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 277.56,
+   "end": 278.6
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Mama, wir finden ihn. Wir sind ein Team.»",
+   "ar": "قال: «ماما، سنجده. نحن فريق.»",
+   "start": 278.95,
+   "end": 283.15
+  },
+  {
+   "n": 78,
+   "speaker": "Jonas",
+   "en": "Er hat recht. Sechs Leute und ein Kind.",
+   "ar": "معك حق. ستة أشخاص وطفل.",
+   "start": 283.5,
+   "end": 287.02
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Es wird dunkel. Wir können nicht mehr lange suchen.",
+   "ar": "الجو يظلم. لا يمكننا البحث أكثر من ذلك.",
+   "start": 287.37,
+   "end": 290.85
+  },
+  {
+   "n": 80,
+   "speaker": "Jonas",
+   "en": "Und was macht ihr dann?",
+   "ar": "وماذا ستفعلون حينها؟",
+   "start": 291.2,
+   "end": 292.72
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Der Mann von der Pension ruft morgen früh die Werkstatt an.",
+   "ar": "صاحب النُزل سيتصل بالورشة صباح الغد.",
+   "start": 293.07,
+   "end": 297.11
+  },
+  {
+   "n": 82,
+   "speaker": "Jonas",
+   "en": "Dann kostet es zweihundert Euro.",
+   "ar": "إذاً سيكلف مئتي يورو.",
+   "start": 297.46,
+   "end": 300.3
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Vielleicht weniger. Er kennt die Werkstatt.",
+   "ar": "ربما أقل. إنه يعرف الورشة.",
+   "start": 300.65,
+   "end": 303.73
+  },
+  {
+   "n": 84,
+   "speaker": "Jonas",
+   "en": "Und der Junge mit dem Netz?",
+   "ar": "والولد بالشبكة؟",
+   "start": 304.08,
+   "end": 306.52
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Er sucht noch. Obwohl es schon dunkel ist.",
+   "ar": "ما زال يبحث. رغم أن الجو أظلم بالفعل.",
+   "start": 307.52,
+   "end": 310.84
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 311.19,
+   "end": 314.99
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Wir sind jetzt zu sechs.",
+   "ar": "نحن الآن ستة أشخاص.",
+   "start": 315.34,
+   "end": 317.66
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Er siebt den Sand.",
+   "ar": "إنه ينخل الرمل.",
+   "start": 318.01,
+   "end": 320.05
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Sie schauen auf den Boden.",
+   "ar": "إنهم ينظرون إلى الأرض.",
+   "start": 320.4,
+   "end": 322.52
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Ich grabe seit einer Stunde.",
+   "ar": "أحفر منذ ساعة.",
+   "start": 322.87,
+   "end": 325.39
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Wir sind ein Team.",
+   "ar": "نحن فريق.",
+   "start": 325.74,
+   "end": 327.38
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "«Suchen» und «finden» sind nicht dasselbe.",
+   "ar": "«suchen» و«finden» ليستا الشيء نفسه.",
+   "start": 327.73,
+   "end": 330.89
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "«Sieben» heißt: den Sand durch ein Netz tun.",
+   "ar": "«sieben» تعني: يمرّر الرمل عبر شبكة.",
+   "start": 331.24,
+   "end": 335.44
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "«Der Eimer» ist für Wasser und Sand.",
+   "ar": "«der Eimer» للماء والرمل.",
+   "start": 335.79,
+   "end": 339.03
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Er sucht noch, obwohl es dunkel ist.",
+   "ar": "ما زال يبحث رغم أن الجو مظلم.",
+   "start": 340.03,
+   "end": 343.19
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Und? Ich habe nichts gehört.",
+   "ar": "وماذا؟ لم أسمع شيئاً.",
+   "start": 343.54,
+   "end": 346.22
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Wir haben ihn gefunden.",
+   "ar": "وجدناه.",
+   "start": 346.57,
+   "end": 348.77
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Wirklich?",
+   "ar": "حقاً؟",
+   "start": 349.12,
+   "end": 350.44
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Der Junge mit dem Netz. Er hat geschrien.",
+   "ar": "الولد بالشبكة. لقد صرخ.",
+   "start": 350.79,
+   "end": 354.47
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Wo war er?",
+   "ar": "أين كان؟",
+   "start": 354.82,
+   "end": 356.38
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Im Eimer. Im Eimer meines Sohnes.",
+   "ar": "في الدلو. في دلو ابني.",
+   "start": 356.73,
+   "end": 359.85
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Wie kommt ein Schlüssel in einen Eimer?",
+   "ar": "كيف يصل مفتاح إلى دلو؟",
+   "start": 360.2,
+   "end": 363.92
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Mein Sohn hat Sand in den Eimer gefüllt. Und der Schlüssel lag daneben.",
+   "ar": "ملأ ابني الرمل في الدلو. وكان المفتاح بجانبه.",
+   "start": 364.27,
+   "end": 369.67
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 370.02,
+   "end": 370.94
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Dann war er im Sand. Und der Sand war im Eimer.",
+   "ar": "ثم صار في الرمل. والرمل كان في الدلو.",
+   "start": 371.29,
+   "end": 375.77
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Der Schlüssel war also die ganze Zeit zwei Meter von dir entfernt.",
+   "ar": "إذاً كان المفتاح طوال الوقت على بعد مترين منك.",
+   "start": 376.12,
+   "end": 381.08
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Zwei Meter. Sechs Leute. Zwei Stunden.",
+   "ar": "مترين. ستة أشخاص. ساعتين.",
+   "start": 381.43,
+   "end": 385.71
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Und der Junge hat ihn gefunden.",
+   "ar": "والولد هو من وجده.",
+   "start": 386.06,
+   "end": 388.66
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Er hat gerufen: «Ich habe ihn! Ich habe ihn!»",
+   "ar": "صرخ: «وجدته! وجدته!»",
+   "start": 389.01,
+   "end": 392.49
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Was hast du gemacht?",
+   "ar": "ماذا فعلتِ؟",
+   "start": 392.84,
+   "end": 394.48
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Ich habe ihn umarmt. Und dann habe ich gelacht.",
+   "ar": "عانقته. ثم ضحكت.",
+   "start": 394.83,
+   "end": 398.99
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Und dein Sohn?",
+   "ar": "وابنك؟",
+   "start": 399.34,
+   "end": 400.74
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Er war ein bisschen traurig. Er wollte ihn finden.",
+   "ar": "كان حزيناً قليلاً. أراد أن يجده هو.",
+   "start": 401.09,
+   "end": 404.89
+  },
+  {
+   "n": 114,
+   "speaker": "Jonas",
+   "en": "Natürlich.",
+   "ar": "طبعاً.",
+   "start": 405.24,
+   "end": 406.44
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Dann hat er gesagt: «Wir haben ihn zusammen gefunden.»",
+   "ar": "ثم قال: «وجدناه معاً.»",
+   "start": 406.79,
+   "end": 410.75
+  },
+  {
+   "n": 116,
+   "speaker": "Jonas",
+   "en": "Ein kluges Kind.",
+   "ar": "طفل ذكي.",
+   "start": 411.1,
+   "end": 413.18
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Die zwei Familien haben geklatscht. Am Strand!",
+   "ar": "العائلتان صفقتا. على الشاطئ!",
+   "start": 413.53,
+   "end": 417.85
+  },
+  {
+   "n": 118,
+   "speaker": "Jonas",
+   "en": "Das glaube ich nicht.",
+   "ar": "لا أصدق ذلك.",
+   "start": 418.2,
+   "end": 419.92
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Doch. Der Mann von der Pension hat Kaffee gebracht.",
+   "ar": "بلى. أحضر صاحب النُزل القهوة.",
+   "start": 420.27,
+   "end": 424.07
+  },
+  {
+   "n": 120,
+   "speaker": "Jonas",
+   "en": "Also ein gutes Ende.",
+   "ar": "إذاً نهاية سعيدة.",
+   "start": 424.42,
+   "end": 426.9
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Ein gutes Ende, das nichts gekostet hat.",
+   "ar": "نهاية سعيدة لم تكلف شيئاً.",
+   "start": 427.25,
+   "end": 430.53
+  },
+  {
+   "n": 122,
+   "speaker": "Jonas",
+   "en": "Und was lernst du daraus?",
+   "ar": "وماذا تتعلمين من ذلك؟",
+   "start": 430.88,
+   "end": 432.96
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Dass ich den Schlüssel nie wieder in die Tasche lege.",
+   "ar": "أنني لن أضع المفتاح في الحقيبة مرة أخرى أبداً.",
+   "start": 433.31,
+   "end": 436.95
+  },
+  {
+   "n": 124,
+   "speaker": "Jonas",
+   "en": "Sondern?",
+   "ar": "بل أين؟",
+   "start": 437.3,
+   "end": 438.5
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Um den Hals. Wie ein Schlüsselband.",
+   "ar": "حول الرقبة. مثل شريط المفاتيح.",
+   "start": 438.85,
+   "end": 442.01
+  },
+  {
+   "n": 126,
+   "speaker": "Jonas",
+   "en": "Das ist die beste Idee des Tages.",
+   "ar": "هذه أفضل فكرة في اليوم.",
+   "start": 442.36,
+   "end": 445.36
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Und dass man zusammen mehr findet als allein.",
+   "ar": "وأن المرء يجد مع الآخرين أكثر مما يجد وحده.",
+   "start": 446.36,
+   "end": 449.44
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 449.79,
+   "end": 453.87
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Wir haben ihn gefunden.",
+   "ar": "وجدناه.",
+   "start": 454.22,
+   "end": 456.34
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Er hat geschrien: Ich habe ihn!",
+   "ar": "لقد صرخ: وجدته!",
+   "start": 456.69,
+   "end": 459.37
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Der Schlüssel lag neben dem Eimer.",
+   "ar": "كان المفتاح بجانب الدلو.",
+   "start": 459.72,
+   "end": 462.52
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Ich habe ihn umarmt und gelacht.",
+   "ar": "عانقته وضحكت.",
+   "start": 462.87,
+   "end": 465.99
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Er wollte ihn finden.",
+   "ar": "أراد أن يجده هو.",
+   "start": 466.34,
+   "end": 468.58
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "«Finden» ist das Ende von «suchen».",
+   "ar": "«finden» هي نهاية «suchen».",
+   "start": 468.93,
+   "end": 472.29
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "«Umarmen» heißt: die Arme um jemanden legen.",
+   "ar": "«umarmen» تعني: يضع ذراعيه حول شخص.",
+   "start": 472.64,
+   "end": 476.76
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "«Das Schlüsselband» hält den Schlüssel am Hals.",
+   "ar": "«das Schlüsselband» يمسك المفتاح عند الرقبة.",
+   "start": 477.11,
+   "end": 481.03
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Zusammen findet man mehr als allein.",
+   "ar": "مع الآخرين يجد المرء أكثر مما يجد وحده.",
+   "start": 482.03,
+   "end": 485.51
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 485.86,
+   "end": 490.7
+  },
+  {
+   "n": 139,
+   "speaker": "Jonas",
+   "en": "Was fehlt?",
+   "ar": "ماذا ينقص؟",
+   "start": 491.05,
+   "end": 492.45
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Der Autoschlüssel.",
+   "ar": "مفتاح السيارة.",
+   "start": 492.8,
+   "end": 494.68
+  },
+  {
+   "n": 141,
+   "speaker": "Jonas",
+   "en": "Wo war er zuletzt?",
+   "ar": "أين كان في المرة الأخيرة؟",
+   "start": 495.03,
+   "end": 497.03
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "In meiner Tasche, am Strand.",
+   "ar": "في حقيبتي، على الشاطئ.",
+   "start": 497.38,
+   "end": 499.94
+  },
+  {
+   "n": 143,
+   "speaker": "Jonas",
+   "en": "Wer hat ihn gefunden?",
+   "ar": "من وجده؟",
+   "start": 500.29,
+   "end": 502.45
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Der Junge mit dem Netz.",
+   "ar": "الولد بالشبكة.",
+   "start": 503.45,
+   "end": 505.65
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 506.0,
+   "end": 508.68
+  },
+  {
+   "n": 146,
+   "speaker": "Jonas",
+   "en": "Was fehlt?",
+   "ar": "ماذا ينقص؟",
+   "start": 509.03,
+   "end": 510.55
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Der Autoschlüssel.",
+   "ar": "مفتاح السيارة.",
+   "start": 510.9,
+   "end": 512.94
+  },
+  {
+   "n": 148,
+   "speaker": "Jonas",
+   "en": "Wo war er zuletzt?",
+   "ar": "أين كان في المرة الأخيرة؟",
+   "start": 513.29,
+   "end": 515.17
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "In meiner Tasche, am Strand.",
+   "ar": "في حقيبتي، على الشاطئ.",
+   "start": 515.52,
+   "end": 518.24
+  },
+  {
+   "n": 150,
+   "speaker": "Jonas",
+   "en": "Wer hat ihn gefunden?",
+   "ar": "من وجده؟",
+   "start": 518.59,
+   "end": 520.39
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Der Junge mit dem Netz.",
+   "ar": "الولد بالشبكة.",
+   "start": 521.39,
+   "end": 524.07
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 524.42,
+   "end": 529.66
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Was fehlt Anna? Ihre Runde.",
+   "ar": "ماذا ينقص آنا؟ دوركم.",
+   "start": 530.01,
+   "end": 532.85
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Der Autoschlüssel.",
+   "ar": "مفتاح السيارة.",
+   "start": 538.53,
+   "end": 540.41
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Wo hat sie zuletzt gesucht? Ihre Runde.",
+   "ar": "أين بحثت في النهاية؟ دوركم.",
+   "start": 540.76,
+   "end": 544.36
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "In der Tasche, im Zimmer und am Strand.",
+   "ar": "في الحقيبة، وفي الغرفة، وعلى الشاطئ.",
+   "start": 550.04,
+   "end": 554.4
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Wo war der Schlüssel am Ende? Ihre Runde.",
+   "ar": "أين كان المفتاح في النهاية؟ دوركم.",
+   "start": 554.75,
+   "end": 558.07
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Im Eimer ihres Sohnes.",
+   "ar": "في دلو ابنها.",
+   "start": 563.75,
+   "end": 566.27
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Was will sie nie wieder machen? Ihre Runde.",
+   "ar": "ما الذي لن تفعله مرة أخرى أبداً؟ دوركم.",
+   "start": 566.62,
+   "end": 570.14
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Den Schlüssel in die Tasche legen.",
+   "ar": "أن تضع المفتاح في الحقيبة.",
+   "start": 571.14,
+   "end": 573.62
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: das Passiv. Hört die Beispiele.",
+   "ar": "نقطة أخيرة: المبني للمجهول. استمعوا إلى الأمثلة.",
+   "start": 573.97,
+   "end": 578.29
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Der Schlüssel wird gesucht.",
+   "ar": "المفتاح يُبحث عنه.",
+   "start": 578.64,
+   "end": 581.0
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Der Schlüssel wurde gefunden.",
+   "ar": "المفتاح وُجد.",
+   "start": 581.35,
+   "end": 583.43
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Ein neuer Schlüssel wird gemacht.",
+   "ar": "سيُصنع مفتاح جديد.",
+   "start": 583.78,
+   "end": 586.22
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Das Passiv bildet man mit «werden» und dem Partizip: wird gesucht.",
+   "ar": "يُبنى المجهول بـ«werden» واسم المفعول: يُبحث عنه.",
+   "start": 586.57,
+   "end": 592.77
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "In der Vergangenheit: wurde gesucht, wurde gefunden.",
+   "ar": "في الماضي: كان يُبحث عنه، وُجد.",
+   "start": 593.12,
+   "end": 598.2
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Wichtig ist die Handlung, nicht die Person.",
+   "ar": "المهم هو الفعل، لا الشخص.",
+   "start": 598.55,
+   "end": 601.91
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Achtung: Das Partizip steht am Ende: Der Schlüssel wird morgen gesucht.",
+   "ar": "انتبهوا: اسم المفعول يأتي في النهاية: المفتاح سيُبحث عنه غداً.",
+   "start": 602.91,
+   "end": 609.55
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 609.9,
+   "end": 614.58
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Der Autoschlüssel ist weg.",
+   "ar": "مفتاح السيارة اختفى.",
+   "start": 614.93,
+   "end": 617.13
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Ich habe die Tasche dreimal geleert.",
+   "ar": "أفرغت الحقيبة ثلاث مرات.",
+   "start": 617.48,
+   "end": 620.56
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Wir sind ein Team.",
+   "ar": "نحن فريق.",
+   "start": 620.91,
+   "end": 622.67
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Der Schlüssel wird gesucht.",
+   "ar": "المفتاح يُبحث عنه.",
+   "start": 623.02,
+   "end": 625.66
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Der Schlüssel wurde gefunden.",
+   "ar": "المفتاح وُجد.",
+   "start": 626.01,
+   "end": 628.29
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Ich habe ihn umarmt und gelacht.",
+   "ar": "عانقته وضحكت.",
+   "start": 628.64,
+   "end": 631.76
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Obwohl es dunkel war, hat er weitergesucht.",
+   "ar": "رغم أن الجو كان مظلماً، واصل البحث.",
+   "start": 632.11,
+   "end": 635.55
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Zusammen findet man mehr als allein.",
+   "ar": "مع الآخرين يجد المرء أكثر مما يجد وحده.",
+   "start": 636.55,
+   "end": 639.75
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über etwas Verlorenes.",
+   "ar": "التمرين الأخير: ست جمل عن شيء مفقود.",
+   "start": 640.1,
+   "end": 644.66
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Wenn ich etwas verliere, suche ich zuerst in der Tasche.",
+   "ar": "إذا فقدت شيئاً، أبحث أولاً في الحقيبة.",
+   "start": 645.01,
+   "end": 649.33
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Dann frage ich die Menschen in der Nähe.",
+   "ar": "ثم أسأل الناس القريبين.",
+   "start": 649.68,
+   "end": 652.48
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Ich gehe langsam zurück und schaue auf den Boden.",
+   "ar": "أعود ببطء وأنظر إلى الأرض.",
+   "start": 652.83,
+   "end": 656.51
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Oft wird der Gegenstand später gefunden.",
+   "ar": "غالباً يُوجد الشيء لاحقاً.",
+   "start": 656.86,
+   "end": 659.94
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Obwohl ich nervös bin, bleibe ich ruhig.",
+   "ar": "رغم أنني متوتر، أبقى هادئاً.",
+   "start": 660.29,
+   "end": 663.69
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Am Ende wird alles gesucht und meistens auch gefunden.",
+   "ar": "في النهاية يُبحث عن كل شيء، وغالباً يُوجد أيضاً.",
+   "start": 664.69,
+   "end": 669.29
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وستكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 669.64,
+   "end": 676.4
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Nummer eins. Der Autoschlüssel ist weg.",
+   "ar": "الجملة الأولى: مفتاح السيارة اختفى.",
+   "start": 676.75,
+   "end": 679.91
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Noch einmal: Der Autoschlüssel ist weg. Ihre Runde.",
+   "ar": "ومرة أخرى: مفتاح السيارة اختفى. دوركم.",
+   "start": 680.26,
+   "end": 684.82
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Ich habe alles gesucht.",
+   "ar": "الجملة الثانية: بحثت في كل شيء.",
+   "start": 690.5,
+   "end": 693.98
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe alles gesucht. Ihre Runde.",
+   "ar": "ومرة أخرى: بحثت في كل شيء. دوركم.",
+   "start": 694.33,
+   "end": 699.09
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Nummer drei. Der Schlüssel wird gesucht.",
+   "ar": "الجملة الثالثة: المفتاح يُبحث عنه.",
+   "start": 704.77,
+   "end": 708.13
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Noch einmal: Der Schlüssel wird gesucht. Ihre Runde.",
+   "ar": "ومرة أخرى: المفتاح يُبحث عنه. دوركم.",
+   "start": 708.48,
+   "end": 713.4
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Nummer vier. Der Schlüssel wurde gefunden.",
+   "ar": "الجملة الرابعة: المفتاح وُجد.",
+   "start": 719.08,
+   "end": 723.24
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Noch einmal: Der Schlüssel wurde gefunden. Ihre Runde.",
+   "ar": "ومرة أخرى: المفتاح وُجد. دوركم.",
+   "start": 723.59,
+   "end": 728.79
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Er lag im Eimer.",
+   "ar": "الجملة الخامسة: كان في الدلو.",
+   "start": 734.47,
+   "end": 737.43
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Noch einmal: Er lag im Eimer. Ihre Runde.",
+   "ar": "ومرة أخرى: كان في الدلو. دوركم.",
+   "start": 737.78,
+   "end": 742.54
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Wir sind ein Team.",
+   "ar": "الجملة السادسة: نحن فريق.",
+   "start": 748.22,
+   "end": 751.1
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wir sind ein Team. Ihre Runde.",
+   "ar": "ومرة أخرى: نحن فريق. دوركم.",
+   "start": 751.45,
+   "end": 756.29
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Ich habe ihn umarmt.",
+   "ar": "الجملة السابعة: عانقته.",
+   "start": 761.97,
+   "end": 765.17
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe ihn umarmt. Ihre Runde.",
+   "ar": "ومرة أخرى: عانقته. دوركم.",
+   "start": 765.52,
+   "end": 770.84
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Nummer acht. Obwohl es dunkel war, hat er gesucht.",
+   "ar": "الجملة الثامنة: رغم أن الجو كان مظلماً، بحث.",
+   "start": 776.52,
+   "end": 781.4
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Noch einmal: Obwohl es dunkel war, hat er gesucht. Ihre Runde.",
+   "ar": "ومرة أخرى: رغم أن الجو كان مظلماً، بحث. دوركم.",
+   "start": 781.75,
+   "end": 787.71
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Nummer neun. Das hat nichts gekostet.",
+   "ar": "الجملة التاسعة: هذا لم يكلف شيئاً.",
+   "start": 793.39,
+   "end": 797.07
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Noch einmal: Das hat nichts gekostet. Ihre Runde.",
+   "ar": "ومرة أخرى: هذا لم يكلف شيئاً. دوركم.",
+   "start": 797.42,
+   "end": 802.14
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Zusammen findet man mehr.",
+   "ar": "الجملة العاشرة: مع الآخرين يجد المرء أكثر.",
+   "start": 807.82,
+   "end": 811.22
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Noch einmal: Zusammen findet man mehr. Ihre Runde.",
+   "ar": "ومرة أخرى: مع الآخرين يجد المرء أكثر. دوركم.",
+   "start": 812.22,
+   "end": 817.14
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 822.82,
+   "end": 825.9
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über etwas, das ihr verloren habt.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن شيء فقدتموه.",
+   "start": 826.25,
+   "end": 831.93
+  },
+  {
+   "n": 208,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze im Passiv mit «wird» und «wurde».",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل في المبني للمجهول بـ«wird» و«wurde».",
+   "start": 832.28,
+   "end": 839.36
+  },
+  {
+   "n": 209,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Zusammen findet man mehr» laut.",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «مع الآخرين يجد المرء أكثر» بصوت عالٍ.",
+   "start": 839.71,
+   "end": 845.95
+  },
+  {
+   "n": 210,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 846.3,
+   "end": 852.18
+  },
+  {
+   "n": 211,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 852.53,
+   "end": 857.57
+  },
+  {
+   "n": 212,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 857.92,
+   "end": 863.0
+  },
+  {
+   "n": 213,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge hat Annas Sohn seinen ersten Schultag.",
+   "ar": "في الحلقة القادمة يبدأ ابن آنا يومه الأول في المدرسة.",
+   "start": 863.35,
+   "end": 867.99
+  },
+  {
+   "n": 214,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 868.34,
+   "end": 873.58
+  },
+  {
+   "n": 215,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 873.93,
+   "end": 879.37
+  },
+  {
+   "n": 216,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 879.72,
+   "end": 884.2
+  },
+  {
+   "n": 217,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau B1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتوسط الأول.",
+   "start": 884.55,
+   "end": 889.31
+  },
+  {
+   "n": 218,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 889.66,
+   "end": 893.5
+  },
+  {
+   "n": 219,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 893.85,
+   "end": 899.29
+  },
+  {
+   "n": 220,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 899.64,
+   "end": 903.48
+  },
+  {
+   "n": 221,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 903.83,
+   "end": 906.87
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 221,
+  "ver": "a8aa239b",
+  "prefix": "de-b1-ep12"
+ }
+}

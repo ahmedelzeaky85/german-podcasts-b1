@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep12",
+ "order": 12,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Der Schlüssel",
+ "titleAr": "المفتاح",
+ "durationSeconds": 906.87,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21506832,
+   "sha256": "8a0641631aa7b44bcce0998b923e6963631c0f0279edfb454de8af8d77f0d663"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14917323,
+   "sha256": "4c047067388d7c4f07b478caa75638fca13a3e0811138dc05b8d840fd387ff97"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12043114,
+   "sha256": "0e4a37b142f9d88206d7fa2ac0f562f160217a70b17e1ab9c16237e6ca809454"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 221,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 221,
+  "ver": "a8aa239b",
+  "prefix": "de-b1-ep12"
+ },
+ "arVtt": "ep12.ar.vtt",
+ "arVttBytes": 19216,
+ "arVttSha256": "3473765840dbc99b283a28544a76ea3dc53eec21f3bfaa0b8a8f4c3b789d0584",
+ "arabicLatinLines": []
+}
