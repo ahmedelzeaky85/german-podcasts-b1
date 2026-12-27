@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep11",
+ "order": 11,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Ans Meer",
+ "titleAr": "إلى البحر",
+ "durationSeconds": 922.94,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22005822,
+   "sha256": "1765f67db621f819f11805724ee02584eea25545128bbcd23bf1a4902f43f034"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15264333,
+   "sha256": "70acd847ccf335e5786fcc88f7dcb2fb244bc38c97f4296592700bc64fb508e6"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12382330,
+   "sha256": "320933dead0b34d43bb85d7d2c08093dd39205f6e4517f5563d7551d02d2e730"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 210,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 210,
+  "ver": "08d4256c",
+  "prefix": "de-b1-ep11"
+ },
+ "arVtt": "ep11.ar.vtt",
+ "arVttBytes": 18946,
+ "arVttSha256": "09e85405958ffefd9196df2ef54e621e7cd79bea5f3a4518e61473a112e733e1",
+ "arabicLatinLines": []
+}
