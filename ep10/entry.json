@@ -1,0 +1,1642 @@
+{
+ "id": "de-b1-ep10",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 10,
+ "titleEn": "Die Panne",
+ "titleAr": "العطل",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 882.31,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen zurück bei «Deutsch Einfach», dem Podcast, der euch Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بعودتكم إلى «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.56
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau B1, Folge zehn.",
+   "ar": "هذا المستوى المتوسط الأول، الحلقة العاشرة.",
+   "start": 7.91,
+   "end": 11.27
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Anna fährt nach Hause, und plötzlich geht der Motor aus.",
+   "ar": "تعود آنا إلى البيت، وفجأة يتوقف المحرك.",
+   "start": 11.62,
+   "end": 15.82
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Sie steht am Rand der Straße und weiß nicht, was sie tun soll.",
+   "ar": "تقف على حافة الطريق ولا تعرف ماذا تفعل.",
+   "start": 16.17,
+   "end": 20.57
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Die Geschichte heißt «Die Panne».",
+   "ar": "القصة عنوانها «العطل».",
+   "start": 20.92,
+   "end": 23.76
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Jonas hilft ihr am Telefon, und ein Techniker kommt mit einem gelben Auto.",
+   "ar": "يساعدها يوناس عبر الهاتف، ويأتي فني بسيارة صفراء.",
+   "start": 24.11,
+   "end": 30.03
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Hört das Gespräch, dann hört es noch einmal und sprecht laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا إليها مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 30.38,
+   "end": 35.66
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 36.01,
+   "end": 42.25
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn Sätze, und ihr antwortet laut.",
+   "ar": "في النهاية نكرّر معاً عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 42.6,
+   "end": 47.88
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Seid ihr bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 48.88,
+   "end": 51.52
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Jonas, mein Auto ist stehen geblieben.",
+   "ar": "يوناس، سيارتي توقفت.",
+   "start": 51.87,
+   "end": 55.19
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Was? Wo bist du?",
+   "ar": "ماذا؟ أين أنت؟",
+   "start": 55.54,
+   "end": 57.7
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Auf der Straße nach Hause. Nach der Brücke.",
+   "ar": "على الطريق إلى البيت. بعد الجسر.",
+   "start": 58.05,
+   "end": 61.77
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Ist jemand verletzt?",
+   "ar": "هل أحد مصاب؟",
+   "start": 62.12,
+   "end": 64.0
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Nein. Ich bin allein. Das Auto macht nichts mehr.",
+   "ar": "لا. أنا وحدي. السيارة لا تفعل شيئاً.",
+   "start": 64.35,
+   "end": 68.59
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Was heißt «nichts»?",
+   "ar": "ماذا يعني «لا شيء»؟",
+   "start": 68.94,
+   "end": 71.06
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Der Motor ist ausgegangen. Und er springt nicht wieder an.",
+   "ar": "توقف المحرك. ولا يعمل مرة أخرى.",
+   "start": 71.41,
+   "end": 75.53
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Hast du die Warnblinkanlage an?",
+   "ar": "هل شغّلتِ أضواء التحذير؟",
+   "start": 75.88,
+   "end": 78.48
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Nein. Wo ist der Knopf?",
+   "ar": "لا. أين الزر؟",
+   "start": 78.83,
+   "end": 81.23
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Das rote Dreieck in der Mitte. Drück drauf.",
+   "ar": "المثلث الأحمر في الوسط. اضغطي عليه.",
+   "start": 81.58,
+   "end": 84.82
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Ich habe es gedrückt. Jetzt blinkt alles.",
+   "ar": "ضغطت. الآن كل شيء يومض.",
+   "start": 85.17,
+   "end": 88.37
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Gut. Und jetzt die Warnweste. Sie ist im Handschuhfach.",
+   "ar": "جيد. والآن السترة التحذيرية. إنها في صندوق السيارة الأمامي.",
+   "start": 88.72,
+   "end": 93.36
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Die gelbe Weste? Ich ziehe sie an.",
+   "ar": "السترة الصفراء؟ سألبسها.",
+   "start": 93.71,
+   "end": 97.03
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Zieh sie an, bevor du aussteigst. Und dann das Warndreieck.",
+   "ar": "ألبسيها قبل أن تنزلي. ثم المثلث التحذيري.",
+   "start": 97.38,
+   "end": 101.82
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Das Warndreieck. Wo?",
+   "ar": "المثلث التحذيري. أين؟",
+   "start": 102.17,
+   "end": 104.29
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Im Kofferraum. Stell es fünfzig Meter hinter das Auto.",
+   "ar": "في صندوق السيارة. ضعيه خمسين متراً خلف السيارة.",
+   "start": 104.64,
+   "end": 109.2
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Fünfzig Meter. Ich laufe.",
+   "ar": "خمسون متراً. سأمشي.",
+   "start": 109.55,
+   "end": 112.43
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Und bleib hinter der Leitplanke, wenn Autos kommen.",
+   "ar": "وابقي خلف الحاجز عندما تأتي السيارات.",
+   "start": 112.78,
+   "end": 116.38
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Hinter der Leitplanke. Ja.",
+   "ar": "خلف الحاجز. نعم.",
+   "start": 116.73,
+   "end": 119.29
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Und jetzt rufst du die Werkstatt an. Oder den Pannendienst.",
+   "ar": "والآن اتصلي بالورشة. أو بخدمة الأعطال.",
+   "start": 119.64,
+   "end": 123.92
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Ich habe die Nummer nicht.",
+   "ar": "ليس لدي الرقم.",
+   "start": 124.27,
+   "end": 126.31
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Ich schicke sie dir. Bleib ruhig, Anna.",
+   "ar": "سأرسله لك. ابقي هادئة يا آنا.",
+   "start": 126.66,
+   "end": 129.74
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Ich bin ruhig. Meine Hände zittern, aber ich bin ruhig.",
+   "ar": "أنا هادئة. يداي ترتجفان، لكنني هادئة.",
+   "start": 130.74,
+   "end": 134.86
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الأول. لنسمع الجمل المهمة مرة أخرى.",
+   "start": 135.21,
+   "end": 140.01
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Mein Auto ist stehen geblieben.",
+   "ar": "توقفت سيارتي.",
+   "start": 140.36,
+   "end": 142.92
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Der Motor ist ausgegangen. Er springt nicht wieder an.",
+   "ar": "توقف المحرك. ولا يعمل مرة أخرى.",
+   "start": 143.27,
+   "end": 147.43
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Hast du die Warnblinkanlage an?",
+   "ar": "هل شغّلتِ أضواء التحذير؟",
+   "start": 147.78,
+   "end": 150.02
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Zieh die Warnweste an, bevor du aussteigst.",
+   "ar": "ألبسي السترة التحذيرية قبل أن تنزلي.",
+   "start": 150.37,
+   "end": 153.89
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Stell das Warndreieck fünfzig Meter hinter das Auto.",
+   "ar": "ضعي المثلث التحذيري خمسين متراً خلف السيارة.",
+   "start": 154.24,
+   "end": 158.08
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "«Die Panne» ist, wenn das Auto nicht mehr fährt.",
+   "ar": "«die Panne» هي عندما لا تسير السيارة بعد الآن.",
+   "start": 158.43,
+   "end": 162.19
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "«Die Warnblinkanlage» lässt alle Lichter blinken.",
+   "ar": "«die Warnblinkanlage» تجعل كل الأضواء تومض.",
+   "start": 162.54,
+   "end": 166.78
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "«Das Warndreieck» zeigt den anderen Autos: Achtung!",
+   "ar": "«das Warndreieck» يُظهر للسيارات الأخرى: انتبهوا!",
+   "start": 167.13,
+   "end": 171.73
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Bleib hinter der Leitplanke.",
+   "ar": "ابقي خلف الحاجز.",
+   "start": 172.73,
+   "end": 174.89
+  },
+  {
+   "n": 44,
+   "speaker": "Jonas",
+   "en": "Und? Ist jemand gekommen?",
+   "ar": "وماذا؟ هل جاء أحد؟",
+   "start": 175.24,
+   "end": 177.4
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Ja. Nach dreißig Minuten. Ein gelbes Auto.",
+   "ar": "نعم. بعد ثلاثين دقيقة. سيارة صفراء.",
+   "start": 177.75,
+   "end": 182.91
+  },
+  {
+   "n": 46,
+   "speaker": "Jonas",
+   "en": "Der Pannendienst.",
+   "ar": "خدمة الأعطال.",
+   "start": 183.26,
+   "end": 185.38
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Er hat gefragt: «Was macht das Auto?» Ich habe gesagt: «Nichts.»",
+   "ar": "سأل: «ماذا تفعل السيارة؟» قلت: «لا شيء.»",
+   "start": 185.73,
+   "end": 190.57
+  },
+  {
+   "n": 48,
+   "speaker": "Jonas",
+   "en": "Und dann?",
+   "ar": "ثم ماذا؟",
+   "start": 190.92,
+   "end": 192.24
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Er hat den Motor aufgemacht und eine Lampe geholt.",
+   "ar": "فتح غطاء المحرك وأحضر مصباحاً.",
+   "start": 192.59,
+   "end": 196.67
+  },
+  {
+   "n": 50,
+   "speaker": "Jonas",
+   "en": "Was hat er gesagt?",
+   "ar": "ماذا قال؟",
+   "start": 197.02,
+   "end": 198.74
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "«Die Batterie ist leer. Und die Lichtmaschine lädt nicht mehr.»",
+   "ar": "«البطارية فارغة. والمولّد لا يشحن بعد الآن.»",
+   "start": 199.09,
+   "end": 203.37
+  },
+  {
+   "n": 52,
+   "speaker": "Jonas",
+   "en": "Die Lichtmaschine. Das ist teuer.",
+   "ar": "المولّد. هذا مكلف.",
+   "start": 203.72,
+   "end": 207.04
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Wie teuer?",
+   "ar": "كم؟",
+   "start": 207.39,
+   "end": 208.79
+  },
+  {
+   "n": 54,
+   "speaker": "Jonas",
+   "en": "Vielleicht dreihundert Euro. Mit der Batterie vierhundert.",
+   "ar": "ربما ثلاثمئة يورو. مع البطارية أربعمئة.",
+   "start": 209.14,
+   "end": 213.54
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Vierhundert Euro. Ich habe kein Glück mit dem Auto.",
+   "ar": "أربعمئة يورو. ليس لدي حظ مع السيارة.",
+   "start": 213.89,
+   "end": 218.37
+  },
+  {
+   "n": 56,
+   "speaker": "Jonas",
+   "en": "Das kann jedem passieren. Das Auto ist alt.",
+   "ar": "هذا يمكن أن يحدث لأي أحد. السيارة قديمة.",
+   "start": 218.72,
+   "end": 222.28
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Er hat gesagt, er kann mich abschleppen. Zur Werkstatt.",
+   "ar": "قال إنه يستطيع أن يقطرني. إلى الورشة.",
+   "start": 222.63,
+   "end": 226.07
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Und du?",
+   "ar": "وأنت؟",
+   "start": 226.42,
+   "end": 227.54
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: «Bitte.» Und dann habe ich gewartet.",
+   "ar": "قلت: «من فضلك.» ثم انتظرت.",
+   "start": 227.89,
+   "end": 232.17
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Wie lange?",
+   "ar": "كم من الوقت؟",
+   "start": 232.52,
+   "end": 233.72
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Zwanzig Minuten. Er hat alles gemacht. Ich habe nur zugeschaut.",
+   "ar": "عشرين دقيقة. فعل كل شيء. أنا نظرت فقط.",
+   "start": 234.07,
+   "end": 239.07
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Du hast also nichts selbst gemacht?",
+   "ar": "إذاً لم تفعلي شيئاً بنفسك؟",
+   "start": 239.42,
+   "end": 241.94
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Ich habe das Warndreieck gestellt. Und die Weste angezogen.",
+   "ar": "وضعت المثلث. وألبست السترة.",
+   "start": 242.29,
+   "end": 246.73
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Das ist viel. Das ist Sicherheit.",
+   "ar": "هذا كثير. هذا أمان.",
+   "start": 247.08,
+   "end": 249.76
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: «Sie haben alles richtig gemacht.»",
+   "ar": "قال: «لقد فعلتم كل شيء بشكل صحيح.»",
+   "start": 250.11,
+   "end": 253.79
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Siehst du.",
+   "ar": "أرأيت؟",
+   "start": 254.14,
+   "end": 255.34
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Ich habe mich trotzdem geärgert. Über das Geld. Über das Auto.",
+   "ar": "ومع ذلك غضبت. بسبب المال. وبسبب السيارة.",
+   "start": 255.69,
+   "end": 260.57
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Das darfst du auch. Aber du hast es geschafft.",
+   "ar": "هذا حقك أيضاً. لكنك نجحتِ في الأمر.",
+   "start": 260.92,
+   "end": 264.28
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Ich habe es geschafft, weil ich angerufen habe.",
+   "ar": "نجحت لأنني اتصلت.",
+   "start": 264.63,
+   "end": 268.39
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Genau. Das ist der Unterschied.",
+   "ar": "بالضبط. هذا هو الفرق.",
+   "start": 269.39,
+   "end": 272.39
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. الجمل المهمة مرة أخرى.",
+   "start": 272.74,
+   "end": 276.94
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Der Pannendienst ist nach dreißig Minuten gekommen.",
+   "ar": "جاءت خدمة الأعطال بعد ثلاثين دقيقة.",
+   "start": 277.29,
+   "end": 281.33
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Die Batterie ist leer. Die Lichtmaschine lädt nicht mehr.",
+   "ar": "البطارية فارغة. والمولّد لا يشحن بعد الآن.",
+   "start": 281.68,
+   "end": 285.76
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Er kann mich abschleppen. Zur Werkstatt.",
+   "ar": "يمكنه أن يقطرني. إلى الورشة.",
+   "start": 286.11,
+   "end": 288.87
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Ich habe nur zugeschaut.",
+   "ar": "أنا نظرت فقط.",
+   "start": 289.22,
+   "end": 291.26
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Sie haben alles richtig gemacht.",
+   "ar": "لقد فعلتم كل شيء بشكل صحيح.",
+   "start": 291.61,
+   "end": 294.13
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "«Abschleppen» heißt: das Auto mit einem anderen Auto ziehen.",
+   "ar": "«abschleppen» تعني: يجر السيارة بسيارة أخرى.",
+   "start": 294.48,
+   "end": 299.16
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "«Die Batterie» gibt dem Motor Strom.",
+   "ar": "«die Batterie» تعطي المحرك الكهرباء.",
+   "start": 299.51,
+   "end": 302.43
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "«Sich ärgern über» heißt: ich bin wütend über etwas.",
+   "ar": "«sich ärgern über» تعني: أنا غاضب من شيء.",
+   "start": 302.78,
+   "end": 307.22
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Ich habe es geschafft, weil ich angerufen habe.",
+   "ar": "نجحت لأنني اتصلت.",
+   "start": 308.22,
+   "end": 311.42
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "Und? Ist das Auto wieder da?",
+   "ar": "وماذا؟ هل عادت السيارة؟",
+   "start": 311.77,
+   "end": 314.53
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Seit gestern Abend. Ich habe es abholen lassen.",
+   "ar": "منذ مساء أمس. طلبت أن يُحضر.",
+   "start": 314.88,
+   "end": 318.36
+  },
+  {
+   "n": 83,
+   "speaker": "Jonas",
+   "en": "Was war es am Ende?",
+   "ar": "ما كان الأمر في النهاية؟",
+   "start": 318.71,
+   "end": 320.59
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Die Lichtmaschine. Und die Batterie war auch alt.",
+   "ar": "المولّد. والبطارية كانت قديمة أيضاً.",
+   "start": 320.94,
+   "end": 325.26
+  },
+  {
+   "n": 85,
+   "speaker": "Jonas",
+   "en": "Und die Rechnung?",
+   "ar": "والفاتورة؟",
+   "start": 325.61,
+   "end": 327.01
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Vierhundertzwanzig Euro. Ich habe sie bezahlt.",
+   "ar": "أربعمئة وعشرون يورو. دفعت.",
+   "start": 327.36,
+   "end": 331.24
+  },
+  {
+   "n": 87,
+   "speaker": "Jonas",
+   "en": "Autsch.",
+   "ar": "آخ.",
+   "start": 331.59,
+   "end": 332.67
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Aber jetzt läuft er wieder. Wie ein neues Auto.",
+   "ar": "لكنها تعمل الآن. مثل سيارة جديدة.",
+   "start": 333.02,
+   "end": 336.5
+  },
+  {
+   "n": 89,
+   "speaker": "Jonas",
+   "en": "Hast du etwas gelernt?",
+   "ar": "هل تعلمتِ شيئاً؟",
+   "start": 336.85,
+   "end": 338.69
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Ja. Erstens: Die Warnweste ist im Handschuhfach.",
+   "ar": "نعم. أولاً: السترة التحذيرية في الصندوق الأمامي.",
+   "start": 339.04,
+   "end": 344.04
+  },
+  {
+   "n": 91,
+   "speaker": "Jonas",
+   "en": "Zweitens?",
+   "ar": "ثانياً؟",
+   "start": 344.39,
+   "end": 345.63
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Zweitens: Das Warndreieck gehört in den Kofferraum, nicht in die Garage.",
+   "ar": "ثانياً: المثلث التحذيري مكانه في صندوق السيارة، لا في المرآب.",
+   "start": 345.98,
+   "end": 352.14
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Und drittens?",
+   "ar": "وثالثاً؟",
+   "start": 352.49,
+   "end": 354.17
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Drittens: Ich rufe an. Sofort. Nicht nach einer Stunde.",
+   "ar": "ثالثاً: أتصل. فوراً. لا بعد ساعة.",
+   "start": 354.52,
+   "end": 359.96
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "en": "Das ist die wichtigste Regel.",
+   "ar": "هذه أهم قاعدة.",
+   "start": 360.31,
+   "end": 362.71
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Ich habe eine Stunde gewartet, weil ich dachte: Vielleicht geht es wieder.",
+   "ar": "انتظرت ساعة لأنني فكرت: ربما تعمل مرة أخرى.",
+   "start": 363.06,
+   "end": 367.82
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Und?",
+   "ar": "وماذا؟",
+   "start": 368.17,
+   "end": 369.13
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Es ist nicht wieder gegangen. Autos warten nicht.",
+   "ar": "لم تعمل مرة أخرى. السيارات لا تنتظر.",
+   "start": 369.48,
+   "end": 373.2
+  },
+  {
+   "n": 99,
+   "speaker": "Jonas",
+   "en": "Und der Techniker war freundlich?",
+   "ar": "والفني كان لطيفاً؟",
+   "start": 373.55,
+   "end": 376.03
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Sehr freundlich. Er hat gesagt: «Das passiert oft. Kein Grund zur Panik.»",
+   "ar": "لطيفاً جداً. قال: «هذا يحدث كثيراً. لا داعي للذعر.»",
+   "start": 376.38,
+   "end": 382.14
+  },
+  {
+   "n": 101,
+   "speaker": "Jonas",
+   "en": "Kein Grund zur Panik. Das ist ein guter Satz.",
+   "ar": "لا داعي للذعر. هذه جملة جيدة.",
+   "start": 382.49,
+   "end": 386.53
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Ich habe ihn gefragt, ob ich das selbst prüfen kann. Nächstes Mal.",
+   "ar": "سألته إن كان يمكنني التحقق من ذلك بنفسي. في المرة القادمة.",
+   "start": 386.88,
+   "end": 391.08
+  },
+  {
+   "n": 103,
+   "speaker": "Jonas",
+   "en": "Und was hat er gesagt?",
+   "ar": "وماذا قال؟",
+   "start": 391.43,
+   "end": 393.35
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "«Lernen Sie drei Dinge: Weste, Dreieck, Telefonnummer.»",
+   "ar": "«تعلموا ثلاثة أشياء: السترة، والمثلث، ورقم الهاتف.»",
+   "start": 393.7,
+   "end": 399.06
+  },
+  {
+   "n": 105,
+   "speaker": "Jonas",
+   "en": "Er hat recht. Mehr braucht man nicht.",
+   "ar": "معك حق. لا حاجة لأكثر.",
+   "start": 399.41,
+   "end": 402.37
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Ich habe die Nummer jetzt im Handy. Und auf einem Zettel im Auto.",
+   "ar": "الآن الرقم في هاتفي. وعلى ورقة في السيارة.",
+   "start": 402.72,
+   "end": 407.48
+  },
+  {
+   "n": 107,
+   "speaker": "Jonas",
+   "en": "Zwei Mal. Sehr gut.",
+   "ar": "مرتين. جيد جداً.",
+   "start": 407.83,
+   "end": 410.79
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Aus einer Panne habe ich drei Regeln gemacht.",
+   "ar": "من عطل صنعت ثلاث قواعد.",
+   "start": 411.79,
+   "end": 415.35
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. الجمل المهمة مرة أخرى.",
+   "start": 415.7,
+   "end": 420.02
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Die Lichtmaschine war kaputt. Vierhundertzwanzig Euro.",
+   "ar": "كان المولّد معطلاً. أربعمئة وعشرون يورو.",
+   "start": 420.37,
+   "end": 425.01
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Jetzt läuft er wieder. Wie ein neues Auto.",
+   "ar": "تعمل الآن. مثل سيارة جديدة.",
+   "start": 425.36,
+   "end": 429.0
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Das Warndreieck gehört in den Kofferraum.",
+   "ar": "المثلث التحذيري مكانه في صندوق السيارة.",
+   "start": 429.35,
+   "end": 432.59
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Ich rufe an. Sofort. Nicht nach einer Stunde.",
+   "ar": "أتصل. فوراً. لا بعد ساعة.",
+   "start": 432.94,
+   "end": 437.1
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "«Kein Grund zur Panik.»",
+   "ar": "«لا داعي للذعر.»",
+   "start": 437.45,
+   "end": 439.45
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "«Kaputt» heißt: es funktioniert nicht mehr.",
+   "ar": "«kaputt» تعني: لم يعد يعمل.",
+   "start": 439.8,
+   "end": 443.16
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "«Der Kofferraum» ist hinten im Auto.",
+   "ar": "«der Kofferraum» هو صندوق السيارة الخلفي.",
+   "start": 443.51,
+   "end": 446.43
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Autos warten nicht.",
+   "ar": "السيارات لا تنتظر.",
+   "start": 446.78,
+   "end": 448.66
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Aus einer Panne habe ich drei Regeln gemacht.",
+   "ar": "من عطل صنعت ثلاث قواعد.",
+   "start": 449.66,
+   "end": 453.34
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Jetzt eine kurze Übung zum Hören. Zuerst langsam.",
+   "ar": "الآن تمرين قصير على الاستماع. أولاً ببطء.",
+   "start": 453.69,
+   "end": 458.73
+  },
+  {
+   "n": 120,
+   "speaker": "Jonas",
+   "en": "Was ist mit dem Auto passiert?",
+   "ar": "ماذا حدث للسيارة؟",
+   "start": 459.08,
+   "end": 461.36
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Der Motor ist ausgegangen.",
+   "ar": "توقف المحرك.",
+   "start": 461.71,
+   "end": 463.63
+  },
+  {
+   "n": 122,
+   "speaker": "Jonas",
+   "en": "Was war kaputt?",
+   "ar": "ما كان معطلاً؟",
+   "start": 463.98,
+   "end": 465.78
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Die Lichtmaschine und die Batterie.",
+   "ar": "المولّد والبطارية.",
+   "start": 466.13,
+   "end": 469.25
+  },
+  {
+   "n": 124,
+   "speaker": "Jonas",
+   "en": "Was kostet die Rechnung?",
+   "ar": "كم الفاتورة؟",
+   "start": 469.6,
+   "end": 471.52
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Vierhundertzwanzig Euro.",
+   "ar": "أربعمئة وعشرون يورو.",
+   "start": 472.52,
+   "end": 474.72
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Und jetzt noch einmal, etwas schneller.",
+   "ar": "والآن مرة أخرى، أسرع قليلاً.",
+   "start": 475.07,
+   "end": 477.91
+  },
+  {
+   "n": 127,
+   "speaker": "Jonas",
+   "en": "Was ist mit dem Auto passiert?",
+   "ar": "ماذا حدث للسيارة؟",
+   "start": 478.26,
+   "end": 480.86
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Der Motor ist ausgegangen.",
+   "ar": "توقف المحرك.",
+   "start": 481.21,
+   "end": 483.33
+  },
+  {
+   "n": 129,
+   "speaker": "Jonas",
+   "en": "Was war kaputt?",
+   "ar": "ما كان معطلاً؟",
+   "start": 483.68,
+   "end": 485.4
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Die Lichtmaschine und die Batterie.",
+   "ar": "المولّد والبطارية.",
+   "start": 485.75,
+   "end": 488.79
+  },
+  {
+   "n": 131,
+   "speaker": "Jonas",
+   "en": "Was kostet die Rechnung?",
+   "ar": "كم الفاتورة؟",
+   "start": 489.14,
+   "end": 491.22
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Vierhundertzwanzig Euro.",
+   "ar": "أربعمئة وعشرون يورو.",
+   "start": 492.22,
+   "end": 494.54
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und ihr antwortet laut.",
+   "ar": "تكرار سريع. أربعة أسئلة عن القصة، وأنتم تجيبون بصوت عالٍ.",
+   "start": 494.89,
+   "end": 500.49
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Wo steht Anna? Ihre Runde.",
+   "ar": "أين تقف آنا؟ دوركم.",
+   "start": 500.84,
+   "end": 503.72
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Am Rand der Straße, nach der Brücke.",
+   "ar": "على حافة الطريق، بعد الجسر.",
+   "start": 509.4,
+   "end": 512.84
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Was zieht sie zuerst an? Ihre Runde.",
+   "ar": "ماذا تلبس أولاً؟ دوركم.",
+   "start": 513.19,
+   "end": 516.75
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Die gelbe Warnweste.",
+   "ar": "السترة الصفراء التحذيرية.",
+   "start": 522.43,
+   "end": 524.67
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Wie lange hat sie gewartet, bevor sie anrief? Ihre Runde.",
+   "ar": "كم انتظرت قبل أن تتصل؟ دوركم.",
+   "start": 525.02,
+   "end": 529.74
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Eine Stunde.",
+   "ar": "ساعة.",
+   "start": 535.42,
+   "end": 537.14
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Was ist die wichtigste Regel? Ihre Runde.",
+   "ar": "ما أهم قاعدة؟ دوركم.",
+   "start": 537.49,
+   "end": 541.45
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Anrufen. Sofort.",
+   "ar": "الاتصال. فوراً.",
+   "start": 542.45,
+   "end": 544.61
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: «lassen» und «sich ärgern über». Hört die Beispiele.",
+   "ar": "نقطة أخيرة: «lassen» و«sich ärgern über». استمعوا إلى الأمثلة.",
+   "start": 544.96,
+   "end": 550.92
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Ich habe das Auto abschleppen lassen.",
+   "ar": "طلبت أن تُقطر السيارة.",
+   "start": 551.27,
+   "end": 553.83
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Ich habe es abholen lassen.",
+   "ar": "طلبت أن يُحضر.",
+   "start": 554.18,
+   "end": 556.46
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Ich habe mich über das Auto geärgert.",
+   "ar": "غضبت من السيارة.",
+   "start": 556.81,
+   "end": 559.69
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "«Lassen» mit Infinitiv heißt: jemand anderes macht es.",
+   "ar": "«lassen» مع المصدر تعني: شخص آخر يفعلها.",
+   "start": 560.04,
+   "end": 565.24
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "«Sich ärgern über» steht mit dem Akkusativ: über das Auto.",
+   "ar": "«sich ärgern über» تأتي مع حالة النصب: من السيارة.",
+   "start": 565.59,
+   "end": 571.11
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Achtung: Im Perfekt steht «lassen» mit «haben»: ich habe es machen lassen.",
+   "ar": "انتبهوا: في الماضي التام تأتي «lassen» مع «haben»: طلبت أن يفعلها.",
+   "start": 572.11,
+   "end": 578.11
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprecht nach, ohne zu lesen.",
+   "ar": "ثماني جمل في الختام. كرّروا دون أن تقرؤوا.",
+   "start": 578.46,
+   "end": 583.06
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Mein Auto ist stehen geblieben.",
+   "ar": "توقفت سيارتي.",
+   "start": 583.41,
+   "end": 585.89
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Der Motor ist ausgegangen.",
+   "ar": "توقف المحرك.",
+   "start": 586.24,
+   "end": 588.6
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Hast du die Warnblinkanlage an?",
+   "ar": "هل شغّلتِ أضواء التحذير؟",
+   "start": 588.95,
+   "end": 591.39
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Zieh die Warnweste an, bevor du aussteigst.",
+   "ar": "ألبسي السترة التحذيرية قبل أن تنزلي.",
+   "start": 591.74,
+   "end": 595.14
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Stell das Warndreieck fünfzig Meter hinter das Auto.",
+   "ar": "ضعي المثلث التحذيري خمسين متراً خلف السيارة.",
+   "start": 595.49,
+   "end": 599.85
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Ich habe das Auto abschleppen lassen.",
+   "ar": "طلبت أن تُقطر السيارة.",
+   "start": 600.2,
+   "end": 602.92
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Kein Grund zur Panik.",
+   "ar": "لا داعي للذعر.",
+   "start": 603.27,
+   "end": 605.35
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Ich rufe an. Sofort.",
+   "ar": "أتصل. فوراً.",
+   "start": 606.35,
+   "end": 608.59
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über eine Panne.",
+   "ar": "التمرين الأخير: ست جمل عن عطل.",
+   "start": 608.94,
+   "end": 613.02
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Wenn das Auto stehen bleibt, schalte ich die Warnblinkanlage an.",
+   "ar": "إذا توقفت السيارة، أشغّل أضواء التحذير.",
+   "start": 613.37,
+   "end": 617.93
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Dann ziehe ich die Warnweste an und steige aus.",
+   "ar": "ثم ألبس السترة التحذيرية وأنزل.",
+   "start": 618.28,
+   "end": 621.72
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Ich stelle das Warndreieck hinter das Auto.",
+   "ar": "أضع المثلث خلف السيارة.",
+   "start": 622.07,
+   "end": 625.55
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Danach rufe ich den Pannendienst an.",
+   "ar": "بعد ذلك أتصل بخدمة الأعطال.",
+   "start": 625.9,
+   "end": 628.98
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Ich warte hinter der Leitplanke.",
+   "ar": "أنتظر خلف الحاجز.",
+   "start": 629.33,
+   "end": 631.65
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Ich ärgere mich, aber ich bleibe ruhig.",
+   "ar": "أغضب، لكنني أبقى هادئاً.",
+   "start": 632.65,
+   "end": 635.69
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Zehn Sätze, und ihr sprecht jeden Satz zweimal nach. Zuerst langsam.",
+   "ar": "عشر جمل، وستكرّرون كل جملة مرتين. أولاً ببطء.",
+   "start": 636.04,
+   "end": 642.32
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Nummer eins. Mein Auto ist stehen geblieben.",
+   "ar": "الجملة الأولى: توقفت سيارتي.",
+   "start": 642.67,
+   "end": 646.35
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Noch einmal: Mein Auto ist stehen geblieben. Ihre Runde.",
+   "ar": "ومرة أخرى: توقفت سيارتي. دوركم.",
+   "start": 646.7,
+   "end": 652.06
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Der Motor ist ausgegangen.",
+   "ar": "الجملة الثانية: توقف المحرك.",
+   "start": 657.74,
+   "end": 661.3
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Noch einmal: Der Motor ist ausgegangen. Ihre Runde.",
+   "ar": "ومرة أخرى: توقف المحرك. دوركم.",
+   "start": 661.65,
+   "end": 666.13
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Nummer drei. Hast du die Warnblinkanlage an?",
+   "ar": "الجملة الثالثة: هل شغّلتِ أضواء التحذير؟",
+   "start": 671.81,
+   "end": 675.33
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Noch einmal: Hast du die Warnblinkanlage an? Ihre Runde.",
+   "ar": "ومرة أخرى: هل شغّلتِ أضواء التحذير؟ دوركم.",
+   "start": 675.68,
+   "end": 681.04
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Nummer vier. Zieh die Warnweste an.",
+   "ar": "الجملة الرابعة: ألبسي السترة التحذيرية.",
+   "start": 686.72,
+   "end": 690.0
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Noch einmal: Zieh die Warnweste an. Ihre Runde.",
+   "ar": "ومرة أخرى: ألبسي السترة التحذيرية. دوركم.",
+   "start": 690.35,
+   "end": 694.91
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Stell das Warndreieck hinter das Auto.",
+   "ar": "الجملة الخامسة: ضعي المثلث خلف السيارة.",
+   "start": 700.59,
+   "end": 705.15
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Noch einmal: Stell das Warndreieck hinter das Auto. Ihre Runde.",
+   "ar": "ومرة أخرى: ضعي المثلث خلف السيارة. دوركم.",
+   "start": 705.5,
+   "end": 711.58
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Ich habe den Pannendienst angerufen.",
+   "ar": "الجملة السادسة: اتصلت بخدمة الأعطال.",
+   "start": 717.26,
+   "end": 721.34
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe den Pannendienst angerufen. Ihre Runde.",
+   "ar": "ومرة أخرى: اتصلت بخدمة الأعطال. دوركم.",
+   "start": 721.69,
+   "end": 727.61
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Die Batterie ist leer.",
+   "ar": "الجملة السابعة: البطارية فارغة.",
+   "start": 733.29,
+   "end": 736.89
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Batterie ist leer. Ihre Runde.",
+   "ar": "ومرة أخرى: البطارية فارغة. دوركم.",
+   "start": 737.24,
+   "end": 741.96
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Nummer acht. Ich habe das Auto abschleppen lassen.",
+   "ar": "الجملة الثامنة: طلبت أن تُقطر السيارة.",
+   "start": 747.64,
+   "end": 751.52
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe das Auto abschleppen lassen. Ihre Runde.",
+   "ar": "ومرة أخرى: طلبت أن تُقطر السيارة. دوركم.",
+   "start": 751.87,
+   "end": 758.23
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ich habe mich über das Auto geärgert.",
+   "ar": "الجملة التاسعة: غضبت من السيارة.",
+   "start": 763.91,
+   "end": 768.03
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe mich über das Auto geärgert. Ihre Runde.",
+   "ar": "ومرة أخرى: غضبت من السيارة. دوركم.",
+   "start": 768.38,
+   "end": 774.42
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Kein Grund zur Panik.",
+   "ar": "الجملة العاشرة: لا داعي للذعر.",
+   "start": 780.1,
+   "end": 783.58
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Noch einmal: Kein Grund zur Panik. Ihre Runde.",
+   "ar": "ومرة أخرى: لا داعي للذعر. دوركم.",
+   "start": 784.58,
+   "end": 789.3
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Das sind eure Hausaufgaben für heute.",
+   "ar": "هذه واجباتكم لليوم.",
+   "start": 794.98,
+   "end": 797.7
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreibt fünf Sätze über ein Problem mit einem Auto oder einem Fahrrad.",
+   "ar": "المهمة الأولى: اكتبوا خمس جمل عن مشكلة مع سيارة أو دراجة.",
+   "start": 798.05,
+   "end": 805.61
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreibt drei Sätze mit «lassen» und Infinitiv.",
+   "ar": "المهمة الثانية: اكتبوا ثلاث جمل بـ«lassen» والمصدر.",
+   "start": 805.96,
+   "end": 811.68
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: übt den Satz «Kein Grund zur Panik» laut.",
+   "ar": "المهمة الثالثة: تدرّبوا على جملة «لا داعي للذعر» بصوت عالٍ.",
+   "start": 812.03,
+   "end": 818.55
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: hört diese Folge noch einmal, ohne den Text zu lesen.",
+   "ar": "المهمة الرابعة: استمعوا إلى هذه الحلقة مرة أخرى دون أن تقرؤوا النص.",
+   "start": 818.9,
+   "end": 824.9
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Sprecht eure Sätze heute dreimal laut. Laut ist wichtig.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي مهم.",
+   "start": 825.25,
+   "end": 830.21
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hört die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة غداً مرة أخرى.",
+   "start": 830.56,
+   "end": 835.4
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge fährt Anna mit ihrem Sohn zum ersten Mal mit dem Auto ans Meer.",
+   "ar": "في الحلقة القادمة تسافر آنا مع ابنها بالسيارة إلى البحر لأول مرة.",
+   "start": 835.75,
+   "end": 842.63
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil eurer Reise mit euren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 842.98,
+   "end": 848.22
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Seht euer Video jeden Tag, lernt eure Sätze und sprecht laut.",
+   "ar": "شاهدوا فيديوهاتكم كل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 848.57,
+   "end": 853.73
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werdet ihr Deutsch sprechen.",
+   "ar": "قطعة بعد قطعة، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 854.08,
+   "end": 858.76
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr «Deutsch Einfach» gehört habt, Niveau B1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المتوسط الأول.",
+   "start": 859.11,
+   "end": 863.75
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 864.1,
+   "end": 867.86
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 868.21,
+   "end": 873.85
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 874.2,
+   "end": 878.24
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة في «دويتش أينفاخ».",
+   "start": 878.59,
+   "end": 882.31
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 201,
+  "ver": "1b35d0ed",
+  "prefix": "de-b1-ep10"
+ }
+}

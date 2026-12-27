@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep10",
+ "order": 10,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Die Panne",
+ "titleAr": "العطل",
+ "durationSeconds": 882.31,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20767703,
+   "sha256": "c32d6b7b445eb3cf07f80538dd3017991bf68d8c766a3ae035502ca8ba7fca13"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14500544,
+   "sha256": "98e7ba2a8734f2a917975aaea43487e292996748f7b8d714321913df13c51f32"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11794853,
+   "sha256": "c5fd6f913b019777e7771aba526874da511bbdfe8b34609ef9e62d716482390f"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 201,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 201,
+  "ver": "1b35d0ed",
+  "prefix": "de-b1-ep10"
+ },
+ "arVtt": "ep10.ar.vtt",
+ "arVttBytes": 18332,
+ "arVttSha256": "09bd8aa6900068724822b04534d8065f2c735b03222585d89929d198480461ce",
+ "arabicLatinLines": []
+}
