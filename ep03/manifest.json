@@ -1,0 +1,41 @@
+{
+ "id": "de-b1-ep03",
+ "order": 3,
+ "level": "B1",
+ "language": "de",
+ "titleEn": "Das Protokoll",
+ "titleAr": "محضر الاجتماع",
+ "durationSeconds": 930.88,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21405653,
+   "sha256": "f0f15dc8d6b13ecccff34786f982539bea88262bcd59e2151c27dd98f5f6d6d5"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14849681,
+   "sha256": "09e47f7ec45aaee1e3567ad02e0200a09487d8d50259c21466340908d1f94b5d"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11956133,
+   "sha256": "86f544630b646025b93f08da81ca95e1570b99a6987f9716688260698985741b"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 200,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-b1/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "f1134937",
+  "prefix": "de-b1-ep03"
+ },
+ "arVtt": "ep03.ar.vtt",
+ "arVttBytes": 18939,
+ "arVttSha256": "0ea546b60c79d836014341b84ae396add68c43956b14bcd5c4a697be4fed34b5",
+ "arabicLatinLines": []
+}
